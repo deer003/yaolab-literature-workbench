@@ -727,6 +727,135 @@ def fetch_all(
     return payload
 
 
+def _sort_key_for_group(gid: str, item: dict[str, Any]) -> tuple[float, float, str]:
+    if gid == "cas" and item.get("tracked_scholar"):
+        prio = 4.5 if item.get("journal_priority", 1) >= 4 else max(float(item.get("journal_priority", 1)), 3.5)
+    else:
+        prio = float(item.get("journal_priority", 1))
+    return (prio, float(item.get("total_score", 0.0)), str(item.get("pub_date", "")))
+
+
+def _month_label_zh(month_str: str) -> str:
+    m = re.match(r"^(\d{4})-(\d{2})$", month_str)
+    if not m:
+        return month_str
+    return f"{m.group(1)}年{int(m.group(2))}月 归档"
+
+
+def update_monthly_archive(payload: dict[str, Any], output_root: Path) -> dict[str, Any]:
+    """Incrementally merge newly fetched papers into YYYY-MM archive shards (append-only / upsert)."""
+    meta = payload.get("meta") or {}
+    end_date = str(meta.get("window_end") or dt.date.today().strftime("%Y-%m-%d"))
+    archive_month = end_date[:7] if re.match(r"^\d{4}-\d{2}", end_date) else dt.date.today().strftime("%Y-%m")
+
+    data_arch_dir = output_root / "data" / "archive"
+    docs_arch_dir = output_root / "docs" / "data" / "archive"
+    data_arch_dir.mkdir(parents=True, exist_ok=True)
+    docs_arch_dir.mkdir(parents=True, exist_ok=True)
+
+    arch_file = data_arch_dir / f"{archive_month}.json"
+    existing_arch: dict[str, Any] = {}
+    if arch_file.exists():
+        try:
+            existing_arch = json.loads(arch_file.read_text(encoding="utf-8"))
+        except Exception:
+            existing_arch = {}
+
+    now_iso = meta.get("updated_at") or dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    existing_papers = existing_arch.get("papers") or {}
+    merged_papers: dict[str, list[dict[str, Any]]] = {}
+    counts: dict[str, int] = {}
+
+    for gid in SUBGROUPS:
+        by_id: dict[str, dict[str, Any]] = {}
+        for old_p in existing_papers.get(gid, []):
+            pid = old_p.get("id")
+            if pid:
+                by_id[pid] = dict(old_p)
+
+        for new_p in (payload.get("papers") or {}).get(gid, []):
+            pid = new_p.get("id")
+            if not pid:
+                continue
+            incoming = dict(new_p)
+            old_p = by_id.get(pid)
+            if old_p:
+                incoming["archived_at"] = old_p.get("archived_at") or now_iso
+                old_sum = old_p.get("zh_summary") or {}
+                new_sum = incoming.get("zh_summary") or {}
+                if old_sum.get("source") == "ai" and new_sum.get("source") != "ai":
+                    incoming["zh_summary"] = old_sum
+            else:
+                incoming["archived_at"] = now_iso
+            by_id[pid] = incoming
+
+        sorted_list = sorted(
+            by_id.values(),
+            key=lambda x: _sort_key_for_group(gid, x),
+            reverse=True,
+        )
+        merged_papers[gid] = sorted_list
+        counts[gid] = len(sorted_list)
+
+    arch_payload = {
+        "meta": {
+            "lab": meta.get("lab", "YAO LAB"),
+            "title": f"YAO LAB · {_month_label_zh(archive_month)}",
+            "archive_month": archive_month,
+            "window_start": existing_arch.get("meta", {}).get("window_start") or meta.get("window_start"),
+            "window_end": end_date,
+            "updated_at": now_iso,
+            "total_selected": sum(counts.values()),
+            "counts": counts,
+        },
+        "subgroups": payload.get("subgroups") or {},
+        "papers": merged_papers,
+    }
+
+    arch_serialized = json.dumps(arch_payload, ensure_ascii=False, indent=2)
+    arch_file.write_text(arch_serialized, encoding="utf-8")
+    (docs_arch_dir / f"{archive_month}.json").write_text(arch_serialized, encoding="utf-8")
+
+    # Rebuild archive_index.json across all YYYY-MM shards
+    months_entries: list[dict[str, Any]] = []
+    total_archived = 0
+    for shard_path in sorted(data_arch_dir.glob("*.json"), reverse=True):
+        m_name = shard_path.stem
+        if not re.match(r"^\d{4}-\d{2}$", m_name):
+            continue
+        try:
+            shard_data = json.loads(shard_path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        s_meta = shard_data.get("meta") or {}
+        s_counts = s_meta.get("counts") or {
+            gid: len((shard_data.get("papers") or {}).get(gid, []))
+            for gid in SUBGROUPS
+        }
+        s_total = sum(int(v) for v in s_counts.values())
+        total_archived += s_total
+        months_entries.append(
+            {
+                "month": m_name,
+                "label": _month_label_zh(m_name),
+                "file": f"data/archive/{m_name}.json",
+                "total": s_total,
+                "counts": s_counts,
+                "updated_at": s_meta.get("updated_at", ""),
+            }
+        )
+
+    archive_index = {
+        "updated_at": now_iso,
+        "total_archived": total_archived,
+        "months": months_entries,
+    }
+    idx_serialized = json.dumps(archive_index, ensure_ascii=False, indent=2)
+    (output_root / "data" / "archive_index.json").write_text(idx_serialized, encoding="utf-8")
+    (output_root / "docs" / "data" / "archive_index.json").write_text(idx_serialized, encoding="utf-8")
+    return archive_index
+
+
 def write_outputs(payload: dict[str, Any], output_root: Path) -> list[Path]:
     data_json = output_root / "data" / "papers.json"
     docs_json = output_root / "docs" / "data" / "papers.json"
@@ -735,15 +864,25 @@ def write_outputs(payload: dict[str, Any], output_root: Path) -> list[Path]:
     for p in (data_json, docs_json, docs_js):
         p.parent.mkdir(parents=True, exist_ok=True)
 
+    archive_index = update_monthly_archive(payload, output_root)
+
     serialized = json.dumps(payload, ensure_ascii=False, indent=2)
+    idx_serialized = json.dumps(archive_index, ensure_ascii=False, indent=2)
     data_json.write_text(serialized, encoding="utf-8")
     docs_json.write_text(serialized, encoding="utf-8")
     docs_js.write_text(
         "// Auto-generated by scripts/fetcher.py for file:// offline static viewing\n"
-        f"window.__YAOLAB_PAPERS__ = {serialized};\n",
+        f"window.__YAOLAB_PAPERS__ = {serialized};\n"
+        f"window.__YAOLAB_ARCHIVE_INDEX__ = {idx_serialized};\n",
         encoding="utf-8",
     )
-    return [data_json, docs_json, docs_js]
+    return [
+        data_json,
+        docs_json,
+        docs_js,
+        output_root / "data" / "archive_index.json",
+        output_root / "docs" / "data" / "archive_index.json",
+    ]
 
 
 def main() -> int:

@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import json
 import mimetypes
+import re
 import sys
 import urllib.parse
 from http import HTTPStatus
@@ -46,6 +47,7 @@ def save_user_state(state_obj: dict[str, Any]) -> dict[str, Any]:
         "starred": dict(state_obj.get("starred") or {}),
         "read": dict(state_obj.get("read") or {}),
         "notes": dict(state_obj.get("notes") or {}),
+        "starred_snapshots": dict(state_obj.get("starred_snapshots") or {}),
     }
     USER_STATE_FILE.write_text(
         json.dumps(clean_state, ensure_ascii=False, indent=2),
@@ -87,13 +89,18 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
 
         if req_path == "/api/data":
             papers = load_json_file(PAPERS_FILE, None)
+            archive_index = load_json_file(DATA_DIR / "archive_index.json", None)
             user_state = load_json_file(
                 USER_STATE_FILE,
-                {"starred": {}, "read": {}, "notes": {}},
+                {"starred": {}, "read": {}, "notes": {}, "starred_snapshots": {}},
             )
             self._send_json(
                 HTTPStatus.OK,
-                {"papers": papers, "user_state": user_state},
+                {
+                    "papers": papers,
+                    "archive_index": archive_index,
+                    "user_state": user_state,
+                },
             )
             return
 
@@ -101,6 +108,23 @@ class WorkbenchHandler(BaseHTTPRequestHandler):
             target = PAPERS_FILE
             if not target.exists():
                 self._send_json(HTTPStatus.NOT_FOUND, {"error": "papers.json not found"})
+                return
+            self._serve_file(target)
+            return
+
+        if req_path == "/data/archive_index.json":
+            target = DATA_DIR / "archive_index.json"
+            if not target.exists():
+                self._send_json(HTTPStatus.NOT_FOUND, {"error": "archive_index.json not found"})
+                return
+            self._serve_file(target)
+            return
+
+        arch_match = re.match(r"^/data/archive/(\d{4}-\d{2})\.json$", req_path)
+        if arch_match:
+            target = DATA_DIR / "archive" / f"{arch_match.group(1)}.json"
+            if not target.is_file():
+                self._send_json(HTTPStatus.NOT_FOUND, {"error": "archive month not found"})
                 return
             self._serve_file(target)
             return

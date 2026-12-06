@@ -4093,3 +4093,22 @@ window.__YAOLAB_PAPERS__ = {
     ]
   }
 };
+window.__YAOLAB_ARCHIVE_INDEX__ = {
+  "updated_at": "2026-12-06 16:12:10",
+  "total_archived": 80,
+  "months": [
+    {
+      "month": "2026-12",
+      "label": "2026年12月 归档",
+      "file": "data/archive/2026-12.json",
+      "total": 80,
+      "counts": {
+        "cell": 20,
+        "protein": 20,
+        "probe": 20,
+        "cas": 20
+      },
+      "updated_at": "2026-12-06 16:12:10"
+    }
+  ]
+};

@@ -136,12 +136,50 @@ html, body {
   color: #854d0e;
 }
 
-.search-box {
-  position: relative;
-  flex: 1 1 320px;
-  max-width: 520px;
+.search-group {
   display: flex;
   align-items: center;
+  gap: 8px;
+  flex: 1 1 380px;
+  max-width: 640px;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  position: relative;
+  flex: 1 1 260px;
+  display: flex;
+  align-items: center;
+}
+
+.history-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-canvas);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+  transition: all 0.15s;
+}
+
+.history-toggle:has(input:checked) {
+  background: var(--brand-sage);
+  border-color: var(--brand-green);
+  color: var(--brand-green);
+  font-weight: 600;
+}
+
+.history-toggle input {
+  margin: 0;
+  accent-color: var(--brand-green);
+  cursor: pointer;
 }
 
 .icon-search {

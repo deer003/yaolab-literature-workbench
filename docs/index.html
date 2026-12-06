@@ -24,13 +24,19 @@
       </div>
 
       <div class="topbar-controls">
-        <div class="search-box">
-          <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-          <input id="searchInput" type="search" placeholder="检索标题、摘要、期刊、作者或技术关键词..." />
-          <button id="clearSearchBtn" class="icon-clear hidden" title="清空检索">&times;</button>
+        <div class="search-group">
+          <div class="search-box">
+            <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="searchInput" type="search" placeholder="检索标题、摘要、期刊、作者或技术关键词..." />
+            <button id="clearSearchBtn" class="icon-clear hidden" title="清空检索">&times;</button>
+          </div>
+          <label class="history-toggle" title="勾选后将在全部历史月度归档中联合检索">
+            <input type="checkbox" id="searchAllHistoryToggle" />
+            <span>含全部历史</span>
+          </label>
         </div>
 
         <div class="action-buttons">
@@ -59,6 +65,11 @@
           <button class="focus-tab" data-group="cas">Cas 组</button>
         </div>
         <div class="filter-right-controls">
+          <label class="sort-select-wrap">期次：
+            <select id="periodSelect" class="sort-select">
+              <option value="latest" selected>最新一周 (默认)</option>
+            </select>
+          </label>
           <label class="sort-select-wrap">排序：
             <select id="sortSelect" class="sort-select">
               <option value="journal" selected>重点期刊优先 (CNS/JACS/Angew/ACS)</option>

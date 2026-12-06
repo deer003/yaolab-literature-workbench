@@ -55,9 +55,8 @@
 
 ---
 
-## 自定义检索词、期刊权重与三段式中文深度总结
-
-- 每篇文献自动附带**详细三段式中文总结（不限字数）**（**做了什么** / **创新点** / **课题帮助**），结果缓存于 `data/summaries_cache.json`。
+- **按月分片永久归档（只增不删）**：每天抓取的最新一周文献默认展示于首屏（`papers.json` 保持轻量化），同时自动去重合并至 `data/archive/YYYY-MM.json` 与 `docs/data/archive/YYYY-MM.json`，并维护 `archive_index.json` 索引。前端顶栏支持一键切换历史月份归档，或勾选「含全部历史」跨月联合检索；收藏的文献会自动保存快照永不沉底。
+- **自定义检索词、期刊权重与三段式中文深度总结**（不限字数，结果缓存于 `data/summaries_cache.json`）：
 - 如需后续每日自动抓取时调用大模型生成深度中文总结：
   - **本地模式**：复制 `.env.example` 为 `.env`，填入 `GEMINI_API_KEY` 或 `DEEPSEEK_API_KEY` / `OPENAI_API_KEY` 即可；
   - **GitHub Actions 模式**：在仓库 `Settings -> Secrets and variables -> Actions` 添加同名 Secret 即可；未配置 Key 时会自动使用结构化规则摘要兜底。
