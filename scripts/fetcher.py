@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import json
+import os
 import re
 import sys
 import time
@@ -41,14 +42,17 @@ from config import (
     CELL_REQUIRED_CONTEXT,
     NEGATIVE_KEYWORDS,
     PREPRINT_HINTS,
+    PROTEIN_REQUIRED_ANCHORS,
     SUBGROUPS,
     TIER_A_EXCLUDE,
     TIER_A_JOURNALS,
     TIER_A_PREFIXES,
     TIER_S_JOURNALS,
     TIER_S_SUBSTRINGS,
+    YAOLAB_ALLOWED_JOURNALS,
+    YAOLAB_ALLOWED_PREPRINTS,
 )
-from summarizer import enrich_payload_with_summaries
+from summarizer import enrich_payload_with_summaries, load_dotenv
 
 USER_AGENT = "YaolabLiteratureWorkbench/1.0 (Hunan University YAO LAB; mailto:yaolab-monitor@example.org)"
 OPENALEX_MAILTO = "yaolab-monitor@example.org"
@@ -68,6 +72,12 @@ def http_get(url: str, timeout: int = 25, retries: int = 2) -> bytes:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read()
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429:
+                raise RuntimeError(f"HTTP 429 rate-limited for {url[:100]}") from exc
+            last_err = exc
+            if attempt < retries:
+                time.sleep(1.2 * (attempt + 1))
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             last_err = exc
             if attempt < retries:
@@ -139,12 +149,12 @@ def tier_label_zh(tier: str) -> str:
     }.get(tier, "专业期刊")
 
 
-def passes_cas_journal_allowlist(journal: str, is_preprint: bool = False) -> bool:
+def passes_core_journal_allowlist(journal: str, is_preprint: bool = False) -> bool:
     raw_j = (journal or "").strip().lower()
     j = _normalize_journal_name(journal)
-    if any(p in raw_j for p in CAS_ALLOWED_PREPRINTS):
+    if any(p in raw_j for p in YAOLAB_ALLOWED_PREPRINTS):
         return True
-    if j in CAS_ALLOWED_JOURNALS or any(sub in j for sub in TIER_S_SUBSTRINGS):
+    if j in YAOLAB_ALLOWED_JOURNALS or any(sub in j for sub in TIER_S_SUBSTRINGS):
         return True
     return False
 
@@ -162,7 +172,7 @@ def is_correction_or_retraction(rec: dict[str, Any]) -> bool:
     ))
 
 
-def is_non_research_for_cas(rec: dict[str, Any]) -> bool:
+def is_non_research_article(rec: dict[str, Any]) -> bool:
     if is_correction_or_retraction(rec):
         return True
     pub_types = [pt.lower() for pt in (rec.get("pub_types") or [])]
@@ -183,6 +193,11 @@ def is_non_research_for_cas(rec: dict[str, Any]) -> bool:
     return False
 
 
+# Backwards-compatible aliases
+passes_cas_journal_allowlist = passes_core_journal_allowlist
+is_non_research_for_cas = is_non_research_article
+
+
 def passes_cell_gate(title: str, abstract: str) -> bool:
     """Require both a nucleic-acid/aptamer/DNA-logic anchor and a cell/membrane/receptor context."""
     combined = f"{title} {abstract}".lower()
@@ -190,6 +205,12 @@ def passes_cell_gate(title: str, abstract: str) -> bool:
     if not has_anchor:
         return False
     return any(_kw_in_text(c, combined) for c in CELL_REQUIRED_CONTEXT)
+
+
+def passes_protein_gate(title: str, abstract: str) -> bool:
+    """Require at least one protein/peptide/enzyme/metalloprotein anchor."""
+    combined = f"{title} {abstract}".lower()
+    return any(_kw_in_text(a, combined) for a in PROTEIN_REQUIRED_ANCHORS)
 
 
 def reconstruct_openalex_abstract(inv_index: dict[str, list[int]] | None) -> str:
@@ -396,6 +417,117 @@ def _openalex_work_to_record(work: dict[str, Any], fallback_date: str) -> dict[s
     }
 
 
+def _strip_tags(text: str | None) -> str:
+    if not text:
+        return ""
+    return clean_whitespace(re.sub(r"<[^>]+>", " ", text))
+
+
+def _match_tracked_scholar_by_authors(author_objs: list[dict[str, Any]], title: str, abstract: str) -> tuple[dict[str, Any], str] | tuple[None, str]:
+    if not author_objs or not is_design_oriented_paper(title, abstract):
+        return None, ""
+    endpoints: list[tuple[dict[str, Any], str]] = []
+    if len(author_objs) >= 1:
+        endpoints.append((author_objs[0], "一作"))
+    if len(author_objs) >= 2:
+        endpoints.append((author_objs[-1], "通讯/末作"))
+
+    for au, role in endpoints:
+        full_name = clean_whitespace(au.get("fullName") or "").lower()
+        last_name = clean_whitespace(au.get("lastName") or "").lower()
+        first_name = clean_whitespace(au.get("firstName") or "").lower()
+        aff = clean_whitespace(au.get("affiliation") or "").lower()
+        for sch in CAS_TRACKED_SCHOLARS:
+            en = sch["name_en"].lower()
+            parts = en.split()
+            sch_last = parts[-1]
+            sch_first = parts[0]
+            name_hit = (
+                en == full_name
+                or (last_name == sch_last and first_name and sch_first and first_name[0] == sch_first[0])
+            )
+            if not name_hit:
+                continue
+            hint = sch.get("institution_hint", "").lower()
+            if hint and aff and hint not in aff:
+                continue
+            if not sch.get("openalex_id") and (not aff or hint not in aff):
+                continue
+            return sch, role
+    return None, ""
+
+
+def fetch_epmc_preprints(query: str, start_date: str, end_date: str, page_size: int = 20) -> list[dict[str, Any]]:
+    full_q = f"({query}) AND FIRST_PDATE:[{start_date} TO {end_date}]"
+    url = "https://www.ebi.ac.uk/europepmc/webservices/rest/search?" + urllib.parse.urlencode(
+        {
+            "query": full_q,
+            "resultType": "core",
+            "pageSize": str(page_size),
+            "format": "json",
+            "sort": "P_PDATE_D desc",
+        }
+    )
+    raw = http_get(url, timeout=25)
+    data = json.loads(raw.decode("utf-8", errors="replace"))
+    records: list[dict[str, Any]] = []
+
+    for item in (data.get("resultList") or {}).get("result", []):
+        title = _strip_tags(item.get("title"))
+        if not title:
+            continue
+        abstract = _strip_tags(item.get("abstractText"))
+        doi = normalize_doi(item.get("doi"))
+        publisher = clean_whitespace(
+            (item.get("bookOrReportDetails") or {}).get("publisher")
+            or item.get("journalTitle")
+            or "Preprint"
+        )
+        author_objs = ((item.get("authorList") or {}).get("author") or [])
+        authors = [
+            clean_whitespace(a.get("fullName") or f"{a.get('lastName', '')} {a.get('initials', '')}")
+            for a in author_objs[:8]
+            if a.get("fullName") or a.get("lastName")
+        ]
+        pdf_url = ""
+        for ft in ((item.get("fullTextUrlList") or {}).get("fullTextUrl") or []):
+            if (ft.get("documentStyle") or "").lower() == "pdf":
+                pdf_url = ft.get("url") or ""
+                break
+        pub_date = item.get("firstPublicationDate") or end_date
+        ppr_id = item.get("id") or normalize_title(title)[:24]
+        link = f"https://doi.org/{doi}" if doi else f"https://europepmc.org/article/PPR/{ppr_id}"
+        rec: dict[str, Any] = {
+            "id": f"doi:{doi}" if doi else f"ppr:{ppr_id}",
+            "pmid": "",
+            "doi": doi,
+            "title": title.rstrip("."),
+            "abstract": abstract,
+            "authors": authors,
+            "journal": publisher,
+            "pub_date": pub_date,
+            "pub_types": [clean_whitespace(item.get("pubType") or "preprint").lower()],
+            "oa_type": "preprint",
+            "source": "EuropePMC(预印本)",
+            "is_preprint": True,
+            "url": link,
+            "pdf_url": pdf_url,
+        }
+        matched_sch, role = _match_tracked_scholar_by_authors(author_objs, rec["title"], rec["abstract"])
+        if matched_sch:
+            rec["source"] = "EuropePMC(学者追踪)"
+            rec["force_group"] = "cas"
+            rec["tracked_scholar"] = {
+                "name_zh": matched_sch["name_zh"],
+                "name_en": matched_sch["name_en"],
+                "institution": matched_sch["institution"],
+                "line": matched_sch["line"],
+                "role": role,
+            }
+        records.append(rec)
+    return records
+
+
 def fetch_openalex_query(query: str, start_date: str, end_date: str, per_page: int = 25) -> list[dict[str, Any]]:
     params = {
         "filter": f"from_publication_date:{start_date},to_publication_date:{end_date},title_and_abstract.search:{query}",
@@ -403,6 +535,9 @@ def fetch_openalex_query(query: str, start_date: str, end_date: str, per_page: i
         "sort": "publication_date:desc",
         "mailto": OPENALEX_MAILTO,
     }
+    oa_key = os.environ.get("OPENALEX_API_KEY", "").strip()
+    if oa_key:
+        params["api_key"] = oa_key
     url = "https://api.openalex.org/works?" + urllib.parse.urlencode(params)
     raw = http_get(url, timeout=25)
     data = json.loads(raw.decode("utf-8", errors="replace"))
@@ -436,6 +571,9 @@ def fetch_cas_tracked_scholars(start_date: str, end_date: str) -> list[dict[str,
             "sort": "publication_date:desc",
             "mailto": OPENALEX_MAILTO,
         }
+        oa_key = os.environ.get("OPENALEX_API_KEY", "").strip()
+        if oa_key:
+            params["api_key"] = oa_key
         url = "https://api.openalex.org/works?" + urllib.parse.urlencode(params)
         raw = http_get(url, timeout=25)
         data = json.loads(raw.decode("utf-8", errors="replace"))
@@ -585,19 +723,23 @@ def fetch_all(
     max_per_group: int = 20,
     min_score: float = 4.0,
 ) -> dict[str, Any]:
+    load_dotenv(REPO_ROOT / ".env")
     raw_pool: list[dict[str, Any]] = []
     source_stats: dict[str, Any] = {
         "pubmed_queries": 0,
+        "epmc_preprint_queries": 0,
         "openalex_queries": 0,
         "cas_scholar_hits": 0,
+        "openalex_rate_limited": False,
         "errors": [],
     }
+    openalex_rate_limited = False
 
     for gid, gcfg in SUBGROUPS.items():
-        safe_print(f"[{gid}] Querying PubMed & OpenAlex for {start_date} .. {end_date} ...")
+        safe_print(f"[{gid}] Querying PubMed, EuropePMC Preprints & OpenAlex for {start_date} .. {end_date} ...")
         for q in gcfg["pubmed_queries"]:
             try:
-                recs = fetch_pubmed_query(q, start_date, end_date, retmax=30)
+                recs = fetch_pubmed_query(q, start_date, end_date, retmax=40)
                 raw_pool.extend(recs)
                 source_stats["pubmed_queries"] += 1
                 time.sleep(0.38)
@@ -606,27 +748,52 @@ def fetch_all(
                 safe_print("  ! " + msg)
                 source_stats["errors"].append(msg)
 
-        for q in gcfg["openalex_queries"]:
+        epmc_q = gcfg.get("epmc_preprint_query")
+        if epmc_q:
             try:
-                recs = fetch_openalex_query(q, start_date, end_date, per_page=25)
+                recs = fetch_epmc_preprints(epmc_q, start_date, end_date, page_size=20)
                 raw_pool.extend(recs)
-                source_stats["openalex_queries"] += 1
-                time.sleep(0.2)
+                source_stats["epmc_preprint_queries"] += 1
+                time.sleep(0.3)
             except Exception as exc:
-                msg = f"OpenAlex error ({gid}): {exc}"
+                msg = f"EuropePMC preprint error ({gid}): {exc}"
                 safe_print("  ! " + msg)
                 source_stats["errors"].append(msg)
 
-    safe_print(f"[cas-scholars] Querying 31 tracked protein-design scholars for {start_date} .. {end_date} ...")
-    try:
-        scholar_recs = fetch_cas_tracked_scholars(start_date, end_date)
-        raw_pool.extend(scholar_recs)
-        source_stats["cas_scholar_hits"] = len(scholar_recs)
-        safe_print(f"  -> Matched {len(scholar_recs)} design-oriented papers from tracked scholars")
-    except Exception as exc:
-        msg = f"Cas scholar tracker error: {exc}"
-        safe_print("  ! " + msg)
-        source_stats["errors"].append(msg)
+        if not openalex_rate_limited:
+            for q in gcfg["openalex_queries"]:
+                try:
+                    recs = fetch_openalex_query(q, start_date, end_date, per_page=25)
+                    raw_pool.extend(recs)
+                    source_stats["openalex_queries"] += 1
+                    time.sleep(0.35)
+                except Exception as exc:
+                    msg = f"OpenAlex error ({gid}): {exc}"
+                    safe_print("  ! " + msg)
+                    source_stats["errors"].append(msg)
+                    if "429" in str(exc):
+                        openalex_rate_limited = True
+                        source_stats["openalex_rate_limited"] = True
+                        safe_print("  ! OpenAlex daily limit reached; skipping remaining OpenAlex queries (PubMed + EuropePMC active).")
+                        break
+
+    if not openalex_rate_limited:
+        safe_print(f"[cas-scholars] Querying 31 tracked protein-design scholars for {start_date} .. {end_date} ...")
+        try:
+            scholar_recs = fetch_cas_tracked_scholars(start_date, end_date)
+            raw_pool.extend(scholar_recs)
+            source_stats["cas_scholar_hits"] = len(scholar_recs)
+            safe_print(f"  -> Matched {len(scholar_recs)} design-oriented papers from tracked scholars")
+        except Exception as exc:
+            msg = f"Cas scholar tracker error: {exc}"
+            safe_print("  ! " + msg)
+            source_stats["errors"].append(msg)
+            if "429" in str(exc):
+                source_stats["openalex_rate_limited"] = True
+    else:
+        epmc_scholars = sum(1 for r in raw_pool if r.get("tracked_scholar"))
+        source_stats["cas_scholar_hits"] = epmc_scholars
+        safe_print(f"[cas-scholars] Matched {epmc_scholars} tracked-scholar preprints via EuropePMC fallback")
 
     unique_records = deduplicate_records(raw_pool)
     safe_print(f"Deduplicated raw papers: {len(raw_pool)} -> {len(unique_records)}")
@@ -640,13 +807,10 @@ def fetch_all(
             continue
         if rec.get("journal") in ("OpenAlex", "Preprint", "") and not rec.get("doi") and not abstract:
             continue
-        if is_correction_or_retraction(rec):
+        if is_non_research_article(rec):
             continue
-
-        cas_eligible = (
-            passes_cas_journal_allowlist(rec.get("journal", ""), bool(rec.get("is_preprint")))
-            and not is_non_research_for_cas(rec)
-        )
+        if not passes_core_journal_allowlist(rec.get("journal", ""), bool(rec.get("is_preprint"))):
+            continue
 
         scores: dict[str, float] = {}
         matched_map: dict[str, list[str]] = {}
@@ -655,14 +819,14 @@ def fetch_all(
             if gid == "cell" and not passes_cell_gate(title, abstract):
                 sc = 0.0
                 kws = []
-            if gid == "cas" and not cas_eligible:
+            if gid == "protein" and not passes_protein_gate(title, abstract):
                 sc = 0.0
                 kws = []
             scores[gid] = sc
             matched_map[gid] = kws
 
-        # Route directed evolution papers in Cas allowlist journals preferentially to Cas 组
-        if cas_eligible and "directed evolution" in f"{title} {abstract}".lower():
+        # Route directed evolution papers preferentially to Cas 组 (unless Lanmodulin/uranyl/crystal)
+        if "directed evolution" in f"{title} {abstract}".lower():
             if not any(m in f"{title} {abstract}".lower() for m in ("lanmodulin", "uranyl", "rare earth", "protein crystal")):
                 scores["cas"] = max(scores["cas"], scores["protein"] + 2.0)
 
@@ -671,7 +835,7 @@ def fetch_all(
         tier_bonus = {"S": 10.0, "A": 5.0, "preprint": 0.5, "standard": 0.0}[tier]
 
         ts = rec.get("tracked_scholar")
-        if rec.get("force_group") == "cas" and ts and cas_eligible:
+        if rec.get("force_group") == "cas" and ts:
             primary_gid = "cas"
             primary_score = max(scores["cas"], scores["protein"], 8.0) + 12.0
             total_score = round(primary_score + tier_bonus, 2)

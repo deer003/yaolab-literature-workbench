@@ -7,6 +7,61 @@ noise-filtering penalties, and journal tier rules.
 
 from __future__ import annotations
 
+# Shared 36 flagship peer-reviewed journals + 4 preprint servers for ALL 4 Yao Lab subgroups
+PUBMED_CORE_JOURNAL_FILTER = (
+    '("Nature"[Journal] OR "Nat Biotechnol"[Journal] OR "Nat Methods"[Journal] OR '
+    '"Nat Chem Biol"[Journal] OR "Nat Chem"[Journal] OR "Nat Mater"[Journal] OR '
+    '"Nat Biomed Eng"[Journal] OR "Nat Commun"[Journal] OR "Nat Catal"[Journal] OR '
+    '"Nat Food"[Journal] OR "Nat Cell Biol"[Journal] OR "Nat Metab"[Journal] OR '
+    '"Nat Microbiol"[Journal] OR "Nat Water"[Journal] OR "Nat Sensors"[Journal] OR '
+    '"Nature Sensors"[Journal] OR "Nat Sustain"[Journal] OR '
+    '"Science"[Journal] OR "Sci Adv"[Journal] OR "Sci Transl Med"[Journal] OR "Sci Signal"[Journal] OR '
+    '"Cell"[Journal] OR "Cell Chem Biol"[Journal] OR "Mol Cell"[Journal] OR '
+    '"Cell Rep"[Journal] OR "Chem"[Journal] OR "Cell Syst"[Journal] OR '
+    '"J Am Chem Soc"[Journal] OR "Angew Chem Int Ed Engl"[Journal] OR "Angew Chem Int Ed"[Journal] OR '
+    '"Proc Natl Acad Sci U S A"[Journal] OR "ACS Nano"[Journal] OR "Nano Lett"[Journal] OR '
+    '"ACS Cent Sci"[Journal] OR "Adv Mater"[Journal] OR "Adv Funct Mater"[Journal] OR '
+    '"Anal Chem"[Journal] OR "Nucleic Acids Res"[Journal])'
+)
+
+PUBMED_RESEARCH_ONLY_FILTER = (
+    'NOT ("Review"[Publication Type] OR "Editorial"[Publication Type] OR '
+    '"Published Erratum"[Publication Type] OR "News"[Publication Type] OR '
+    '"Comment"[Publication Type] OR "Retracted Publication"[Publication Type] OR '
+    '"Case Reports"[Publication Type])'
+)
+
+YAOLAB_ALLOWED_JOURNALS = {
+    # Nature series (16)
+    "nature", "nature biotechnology", "nature methods", "nature chemical biology",
+    "nature chemistry", "nature materials", "nature biomedical engineering",
+    "nature communications", "nature catalysis", "nature food",
+    "nature cell biology", "nature metabolism", "nature microbiology",
+    "nature water", "nature sensors", "nature sustainability",
+    # Science series (4)
+    "science", "science advances", "science translational medicine", "science signaling",
+    # Cell series (6)
+    "cell", "cell chemical biology", "molecular cell", "cell reports",
+    "chem", "cell systems",
+    # Chemistry & Multidisciplinary flagship (10)
+    "journal of the american chemical society", "j am chem soc", "jacs",
+    "angewandte chemie", "angewandte chemie international edition",
+    "proceedings of the national academy of sciences",
+    "proceedings of the national academy of sciences of the united states of america",
+    "pnas",
+    "acs nano", "nano letters", "acs central science",
+    "advanced materials", "advanced functional materials",
+    "analytical chemistry", "nucleic acids research",
+}
+
+YAOLAB_ALLOWED_PREPRINTS = (
+    "biorxiv", "chemrxiv", "research square", "arxiv",
+)
+
+# Backwards-compatible aliases
+CAS_ALLOWED_JOURNALS = YAOLAB_ALLOWED_JOURNALS
+CAS_ALLOWED_PREPRINTS = YAOLAB_ALLOWED_PREPRINTS
+
 SUBGROUPS = {
     "cell": {
         "id": "cell",
@@ -37,17 +92,14 @@ SUBGROUPS = {
             "Erik Winfree", "Yamuna Krishnan", "谭蔚泓", "刘郑",
         ],
         "pubmed_queries": [
-            '("aptamer"[Title/Abstract] OR "DNA logic"[Title/Abstract] OR "strand displacement"[Title/Abstract] OR "DNA circuit"[Title/Abstract] OR "DNA nanomachine"[Title/Abstract] OR "DNA nanorobot"[Title/Abstract] OR "DNAzyme"[Title/Abstract]) AND ("cell surface"[Title/Abstract] OR "receptor"[Title/Abstract] OR "cell signaling"[Title/Abstract] OR "cell regulation"[Title/Abstract] OR "cell function"[Title/Abstract] OR "membrane"[Title/Abstract] OR "T cell"[Title/Abstract] OR "immune cell"[Title/Abstract] OR "cancer cell"[Title/Abstract] OR "degradation"[Title/Abstract]) NOT ("case report"[Publication Type] OR "review"[Publication Type])',
-            '("DNA nanotechnology"[Title/Abstract] OR "DNA origami"[Title/Abstract] OR "DNA tetrahedron"[Title/Abstract] OR "DNA framework"[Title/Abstract] OR "DNA scaffold"[Title/Abstract] OR "DNA-PAINT"[Title/Abstract] OR "DNA tension"[Title/Abstract]) AND ("cell"[Title/Abstract] OR "membrane"[Title/Abstract] OR "receptor"[Title/Abstract]) NOT ("case report"[Publication Type])',
+            f'(("aptamer"[Title/Abstract] OR "DNA logic"[Title/Abstract] OR "strand displacement"[Title/Abstract] OR "DNA circuit"[Title/Abstract] OR "DNA nanomachine"[Title/Abstract] OR "DNA nanorobot"[Title/Abstract] OR "DNAzyme"[Title/Abstract]) AND ("cell surface"[Title/Abstract] OR "receptor"[Title/Abstract] OR "cell signaling"[Title/Abstract] OR "cell regulation"[Title/Abstract] OR "cell function"[Title/Abstract] OR "membrane"[Title/Abstract] OR "T cell"[Title/Abstract] OR "immune cell"[Title/Abstract] OR "cancer cell"[Title/Abstract] OR "degradation"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("DNA nanotechnology"[Title/Abstract] OR "DNA origami"[Title/Abstract] OR "DNA tetrahedron"[Title/Abstract] OR "DNA framework"[Title/Abstract] OR "DNA scaffold"[Title/Abstract] OR "DNA-PAINT"[Title/Abstract] OR "DNA tension"[Title/Abstract]) AND ("cell"[Title/Abstract] OR "membrane"[Title/Abstract] OR "receptor"[Title/Abstract] OR "immune"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
         "openalex_queries": [
             "aptamer cell receptor",
-            "aptamer logic cell",
-            "DNA tetrahedron cell",
             "DNA origami membrane",
-            "DNA scaffold cell",
-            "aptamer membrane",
         ],
+        "epmc_preprint_query": 'SRC:PPR AND ("aptamer" OR "DNA origami" OR "DNA logic" OR "DNA tetrahedron" OR "DNA scaffold" OR "DNA-PAINT" OR "DNA tension") AND ("cell" OR "membrane" OR "receptor")',
         "keywords": {
             "aptamer": 5.5,
             "aptamer-gated": 6.0,
@@ -118,15 +170,14 @@ SUBGROUPS = {
             "David Baker", "Joseph Cotruvo", "Akif Tezcan", "Chuan He",
         ],
         "pubmed_queries": [
-            '("de novo protein design"[Title/Abstract] OR "RFdiffusion"[Title/Abstract] OR "ProteinMPNN"[Title/Abstract] OR "protein design"[Title/Abstract]) AND ("binding"[Title/Abstract] OR "enzyme"[Title/Abstract] OR "structure"[Title/Abstract] OR "AlphaFold"[Title/Abstract]) NOT ("case report"[Publication Type])',
-            '("lanmodulin"[Title/Abstract] OR "lanthanide binding"[Title/Abstract] OR "uranyl"[Title/Abstract] OR "protein crystal"[Title/Abstract] OR "protein assembly"[Title/Abstract]) AND ("protein"[Title/Abstract] OR "peptide"[Title/Abstract]) NOT ("case report"[Publication Type])',
+            f'(("de novo protein"[Title/Abstract] OR "protein design"[Title/Abstract] OR "protein engineering"[Title/Abstract] OR "RFdiffusion"[Title/Abstract] OR "ProteinMPNN"[Title/Abstract] OR "protein binder"[Title/Abstract] OR "enzyme design"[Title/Abstract] OR "AlphaFold"[Title/Abstract] OR "ligand-binding protein"[Title/Abstract] OR "protein-ligand"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("lanmodulin"[Title/Abstract] OR "lanthanide"[Title/Abstract] OR "rare earth"[Title/Abstract] OR "uranyl"[Title/Abstract] OR "metalloprotein"[Title/Abstract] OR "protein crystal"[Title/Abstract] OR "protein assembly"[Title/Abstract] OR "protein self-assembly"[Title/Abstract] OR "protein hydrogel"[Title/Abstract]) AND ("protein"[Title/Abstract] OR "peptide"[Title/Abstract] OR "enzyme"[Title/Abstract] OR "binder"[Title/Abstract] OR "hydrogel"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
         "openalex_queries": [
-            "de novo protein design RFdiffusion binder",
-            "lanmodulin lanthanide separation protein",
-            "de novo enzyme design luciferase protein",
-            "protein self-assembly 2D 3D crystal",
+            "de novo protein design",
+            "lanmodulin lanthanide protein",
         ],
+        "epmc_preprint_query": 'SRC:PPR AND ("de novo protein" OR "protein design" OR "RFdiffusion" OR "ProteinMPNN" OR "lanmodulin" OR "protein binder" OR "protein assembly")',
         "keywords": {
             "de novo protein": 5.0,
             "protein design": 4.5,
@@ -192,15 +243,14 @@ SUBGROUPS = {
             "Doron Shabat", "Matthew Disney", "Robert Singer", "张凡", "李乐乐",
         ],
         "pubmed_queries": [
-            '("fluorescent RNA"[Title/Abstract] OR "fluorogenic RNA"[Title/Abstract] OR "RNA aptamer"[Title/Abstract] OR "RNA imaging"[Title/Abstract]) AND ("live cell"[Title/Abstract] OR "fluorescence"[Title/Abstract] OR "imaging"[Title/Abstract] OR "condensate"[Title/Abstract]) NOT ("case report"[Publication Type])',
-            '("bioluminescence"[Title/Abstract] OR "chemiluminescence"[Title/Abstract] OR "afterglow"[Title/Abstract] OR "fluorescent probe"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "amyloid"[Title/Abstract] OR "near-infrared"[Title/Abstract] OR "super-resolution"[Title/Abstract]) NOT ("case report"[Publication Type])',
+            f'(("fluorescent RNA"[Title/Abstract] OR "fluorogenic"[Title/Abstract] OR "RNA aptamer"[Title/Abstract] OR "RNA imaging"[Title/Abstract] OR "RNA condensate"[Title/Abstract] OR "phase separation"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "fluorescence"[Title/Abstract] OR "live cell"[Title/Abstract] OR "condensate"[Title/Abstract] OR "probe"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("bioluminescence"[Title/Abstract] OR "chemiluminescence"[Title/Abstract] OR "afterglow"[Title/Abstract] OR "fluorescent probe"[Title/Abstract] OR "near-infrared"[Title/Abstract] OR "super-resolution"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "probe"[Title/Abstract] OR "sensor"[Title/Abstract] OR "amyloid"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
         "openalex_queries": [
-            "fluorogenic RNA aptamer live-cell imaging",
-            "bioluminescence chemiluminescence afterglow imaging probe",
-            "RNA condensates phase separation mammalian cells",
-            "near-infrared fluorescent probe amyloid beta imaging",
+            "fluorogenic RNA aptamer",
+            "bioluminescence afterglow probe",
         ],
+        "epmc_preprint_query": 'SRC:PPR AND ("fluorescent RNA" OR "fluorogenic" OR "RNA aptamer" OR "RNA condensate" OR "bioluminescence" OR "chemiluminescence" OR "afterglow" OR "near-infrared" OR "fluorescent probe")',
         "keywords": {
             "fluorescent rna": 5.0,
             "fluorogenic rna": 5.5,
@@ -270,17 +320,15 @@ SUBGROUPS = {
             "David Baker", "卢培龙", "曹龙兴", "吴边", "Brian Kuhlman", "Bruno Correia",
         ],
         "pubmed_queries": [
-            '("protein design"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "de novo protein"[Title/Abstract] OR "enzyme engineering"[Title/Abstract] OR "PAM variant"[Title/Abstract]) AND ("Nature"[Journal] OR "Science"[Journal] OR "Cell"[Journal] OR "Nat Biotechnol"[Journal] OR "Nat Methods"[Journal] OR "Nat Chem Biol"[Journal] OR "Nat Chem"[Journal] OR "Nat Mater"[Journal] OR "Nat Commun"[Journal] OR "Nat Catal"[Journal] OR "Sci Adv"[Journal] OR "Cell Chem Biol"[Journal] OR "Mol Cell"[Journal] OR "Cell Syst"[Journal] OR "J Am Chem Soc"[Journal] OR "Angew Chem Int Ed Engl"[Journal] OR "Proc Natl Acad Sci U S A"[Journal] OR "ACS Cent Sci"[Journal] OR "Nucleic Acids Res"[Journal]) NOT ("Review"[Publication Type] OR "Editorial"[Publication Type] OR "Published Erratum"[Publication Type] OR "News"[Publication Type] OR "Comment"[Publication Type] OR "Retracted Publication"[Publication Type])',
-            '("biosensor"[Title/Abstract] OR "biosensing"[Title/Abstract] OR "CRISPR"[Title/Abstract] OR "Cas12a"[Title/Abstract] OR "Cas13a"[Title/Abstract] OR "cell-free biosensor"[Title/Abstract] OR "aptasensor"[Title/Abstract] OR "point-of-care"[Title/Abstract]) AND ("Nature"[Journal] OR "Science"[Journal] OR "Cell"[Journal] OR "Nat Biotechnol"[Journal] OR "Nat Methods"[Journal] OR "Nat Biomed Eng"[Journal] OR "Nat Chem Biol"[Journal] OR "Nat Commun"[Journal] OR "Nat Food"[Journal] OR "Nat Water"[Journal] OR "Nat Sustain"[Journal] OR "Sci Adv"[Journal] OR "Sci Transl Med"[Journal] OR "J Am Chem Soc"[Journal] OR "Angew Chem Int Ed Engl"[Journal] OR "Proc Natl Acad Sci U S A"[Journal] OR "ACS Nano"[Journal] OR "Nano Lett"[Journal] OR "ACS Cent Sci"[Journal] OR "Adv Mater"[Journal] OR "Adv Funct Mater"[Journal] OR "Anal Chem"[Journal] OR "Nucleic Acids Res"[Journal]) NOT ("Review"[Publication Type] OR "Editorial"[Publication Type] OR "Published Erratum"[Publication Type] OR "News"[Publication Type] OR "Comment"[Publication Type] OR "Retracted Publication"[Publication Type])',
-            '("bioanalysis"[Title/Abstract] OR "bioanalytical"[Title/Abstract] OR "biodetection"[Title/Abstract] OR "molecular diagnostics"[Title/Abstract] OR "nucleic acid detection"[Title/Abstract] OR "single-molecule detection"[Title/Abstract] OR "liquid biopsy"[Title/Abstract] OR "biomarker detection"[Title/Abstract]) AND ("Nature"[Journal] OR "Science"[Journal] OR "Cell"[Journal] OR "Nat Biotechnol"[Journal] OR "Nat Methods"[Journal] OR "Nat Biomed Eng"[Journal] OR "Nat Commun"[Journal] OR "Sci Adv"[Journal] OR "Sci Transl Med"[Journal] OR "J Am Chem Soc"[Journal] OR "Angew Chem Int Ed Engl"[Journal] OR "Proc Natl Acad Sci U S A"[Journal] OR "ACS Nano"[Journal] OR "Nano Lett"[Journal] OR "ACS Cent Sci"[Journal] OR "Adv Mater"[Journal] OR "Anal Chem"[Journal] OR "Nucleic Acids Res"[Journal]) NOT ("Review"[Publication Type] OR "Editorial"[Publication Type] OR "Published Erratum"[Publication Type] OR "News"[Publication Type] OR "Comment"[Publication Type] OR "Retracted Publication"[Publication Type])',
+            f'(("protein design"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "de novo protein"[Title/Abstract] OR "enzyme engineering"[Title/Abstract] OR "PAM variant"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("biosensor"[Title/Abstract] OR "biosensing"[Title/Abstract] OR "CRISPR"[Title/Abstract] OR "Cas12a"[Title/Abstract] OR "Cas13a"[Title/Abstract] OR "cell-free biosensor"[Title/Abstract] OR "aptasensor"[Title/Abstract] OR "point-of-care"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("bioanalysis"[Title/Abstract] OR "bioanalytical"[Title/Abstract] OR "biodetection"[Title/Abstract] OR "molecular diagnostics"[Title/Abstract] OR "nucleic acid detection"[Title/Abstract] OR "single-molecule detection"[Title/Abstract] OR "liquid biopsy"[Title/Abstract] OR "biomarker detection"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
         "openalex_queries": [
             "directed evolution protein",
             "biosensor CRISPR",
-            "biosensor detection",
-            "bioanalysis detection",
-            "molecular diagnostics nucleic acid",
         ],
+        "epmc_preprint_query": 'SRC:PPR AND ("CRISPR" OR "Cas12a" OR "Cas13a" OR "biosensor" OR "directed evolution" OR "cell-free biosensor" OR "molecular diagnostics")',
         "keywords": {
             "directed evolution": 5.5,
             "protein design": 4.5,
@@ -444,7 +492,17 @@ NEGATIVE_KEYWORDS = {
     "fusarium": -8.0,
     "consciousness": -10.0,
     "world war": -10.0,
+    "lithium-oxygen": -10.0,
+    "proton conductor": -10.0,
+    "carbonatite": -10.0,
+    "magmatism": -10.0,
 }
+
+PROTEIN_REQUIRED_ANCHORS = (
+    "protein", "peptide", "enzyme", "lanmodulin", "binder", "antibody",
+    "nanobody", "rfdiffusion", "rosettafold", "proteinmpnn", "alphafold",
+    "luciferase", "de novo", "metalloprotein", "uranyl", "crystal",
+)
 
 # Journal tier matching (normalized lowercase without trailing parentheticals or subtitles)
 TIER_S_JOURNALS = {
@@ -470,34 +528,6 @@ TIER_S_JOURNALS = {
     "journal of the american chemical society", "j am chem soc", "jacs",
     "angewandte chemie", "angewandte chemie international edition",
 }
-
-# Strict journal allowlist for Cas 组 (from Cas PI prompt)
-CAS_ALLOWED_JOURNALS = {
-    # Nature series
-    "nature", "nature biotechnology", "nature methods", "nature chemical biology",
-    "nature chemistry", "nature materials", "nature biomedical engineering",
-    "nature communications", "nature catalysis", "nature food",
-    "nature cell biology", "nature metabolism", "nature microbiology",
-    "nature water", "nature sensors", "nature sustainability",
-    # Science series
-    "science", "science advances", "science translational medicine", "science signaling",
-    # Cell series
-    "cell", "cell chemical biology", "molecular cell", "cell reports",
-    "chem", "cell systems",
-    # Chemistry & Multidisciplinary flagship
-    "journal of the american chemical society", "j am chem soc", "jacs",
-    "angewandte chemie", "angewandte chemie international edition",
-    "proceedings of the national academy of sciences",
-    "proceedings of the national academy of sciences of the united states of america",
-    "pnas",
-    "acs nano", "nano letters", "acs central science",
-    "advanced materials", "advanced functional materials",
-    "analytical chemistry", "nucleic acids research",
-}
-
-CAS_ALLOWED_PREPRINTS = (
-    "biorxiv", "chemrxiv", "research square", "arxiv",
-)
 
 TIER_S_SUBSTRINGS = (
     "angewandte chemie",
