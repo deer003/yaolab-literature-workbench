@@ -1,0 +1,796 @@
+"""Literature fetcher for Yao Lab Literature Workbench.
+
+Queries PubMed E-utilities and OpenAlex across a configurable date window,
+deduplicates, scores and classifies articles into Yao Lab's 4 subgroups
+(细胞组, 蛋白组, 探针组, Cas组), detects cross-group overlaps, and outputs:
+  - data/papers.json
+  - docs/data/papers.json
+  - docs/data/papers.js
+
+Uses pure Python standard library so it runs identically on Windows and GitHub Actions.
+"""
+
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from pathlib import Path
+from typing import Any
+
+# Ensure local imports work regardless of current working directory
+SCRIPT_DIR = Path(__file__).resolve().parent
+REPO_ROOT = SCRIPT_DIR.parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from config import (
+    CAS_DESIGN_ORIENTED_KEYWORDS,
+    CAS_PURE_STRUCTURE_PREDICTION_TERMS,
+    CAS_TRACKED_SCHOLARS,
+    CELL_REQUIRED_ANCHORS,
+    CELL_REQUIRED_CONTEXT,
+    NEGATIVE_KEYWORDS,
+    PREPRINT_HINTS,
+    SUBGROUPS,
+    TIER_A_EXCLUDE,
+    TIER_A_JOURNALS,
+    TIER_A_PREFIXES,
+    TIER_S_JOURNALS,
+    TIER_S_SUBSTRINGS,
+)
+from summarizer import enrich_payload_with_summaries
+
+USER_AGENT = "YaolabLiteratureWorkbench/1.0 (Hunan University YAO LAB; mailto:yaolab-monitor@example.org)"
+OPENALEX_MAILTO = "yaolab-monitor@example.org"
+
+
+def safe_print(msg: str) -> None:
+    try:
+        print(msg)
+    except UnicodeEncodeError:
+        print(msg.encode("ascii", "replace").decode("ascii"))
+
+
+def http_get(url: str, timeout: int = 25, retries: int = 2) -> bytes:
+    last_err: Exception | None = None
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_err = exc
+            if attempt < retries:
+                time.sleep(1.2 * (attempt + 1))
+    raise RuntimeError(f"HTTP GET failed for {url[:120]}: {last_err}")
+
+
+def normalize_doi(doi: str | None) -> str:
+    if not doi:
+        return ""
+    d = doi.strip().lower()
+    for prefix in ("https://doi.org/", "http://doi.org/", "doi:"):
+        if d.startswith(prefix):
+            d = d[len(prefix):]
+    return d.strip()
+
+
+def normalize_title(title: str | None) -> str:
+    if not title:
+        return ""
+    return re.sub(r"[^a-z0-9]+", "", title.lower())
+
+
+def clean_whitespace(text: str | None) -> str:
+    if not text:
+        return ""
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _normalize_journal_name(journal: str) -> str:
+    j = (journal or "").strip().lower()
+    # Strip trailing parentheticals such as "(cambridge, england)" or "(international ed. in english)"
+    j = re.sub(r"\s*\([^)]*\)\s*", " ", j).strip()
+    # Strip subtitle after " : " (common in PubMed titles)
+    if " : " in j:
+        j = j.split(" : ", 1)[0].strip()
+    return re.sub(r"\s+", " ", j)
+
+
+def classify_journal_tier(journal: str, is_preprint: bool = False) -> str:
+    raw_j = (journal or "").strip().lower()
+    j = _normalize_journal_name(journal)
+    if is_preprint or any(h in raw_j for h in PREPRINT_HINTS):
+        return "preprint"
+    if j in TIER_S_JOURNALS or any(sub in j for sub in TIER_S_SUBSTRINGS):
+        return "S"
+    if (
+        j.startswith("nature ")
+        and any(k in j for k in ("biotech", "method", "chem", "nanotech", "biomed", "commun", "struct", "mater", "cell", "immun", "med", "metab", "catal", "synth", "photon", "phys"))
+    ):
+        return "S"
+    if any(ex in j for ex in TIER_A_EXCLUDE):
+        return "standard"
+    if j in TIER_A_JOURNALS or j.startswith(TIER_A_PREFIXES):
+        return "A"
+    return "standard"
+
+
+def journal_priority(tier: str) -> int:
+    return {"S": 4, "A": 3, "preprint": 2, "standard": 1}.get(tier, 1)
+
+
+def tier_label_zh(tier: str) -> str:
+    return {
+        "S": "CNS / JACS / Angew",
+        "A": "ACS / 高分子 / 权威",
+        "preprint": "预印本",
+        "standard": "专业期刊",
+    }.get(tier, "专业期刊")
+
+
+def passes_cell_gate(title: str, abstract: str) -> bool:
+    """Require both a nucleic-acid/aptamer/DNA-logic anchor and a cell/membrane/receptor context."""
+    combined = f"{title} {abstract}".lower()
+    has_anchor = any(_kw_in_text(a, combined) for a in CELL_REQUIRED_ANCHORS)
+    if not has_anchor:
+        return False
+    return any(_kw_in_text(c, combined) for c in CELL_REQUIRED_CONTEXT)
+
+
+def reconstruct_openalex_abstract(inv_index: dict[str, list[int]] | None) -> str:
+    if not inv_index or not isinstance(inv_index, dict):
+        return ""
+    positions: list[tuple[int, str]] = []
+    for word, pos_list in inv_index.items():
+        if not isinstance(pos_list, list):
+            continue
+        for pos in pos_list:
+            positions.append((pos, word))
+    if not positions:
+        return ""
+    positions.sort(key=lambda x: x[0])
+    return clean_whitespace(" ".join(w for _, w in positions))
+
+
+def fetch_pubmed_query(query: str, start_date: str, end_date: str, retmax: int = 35) -> list[dict[str, Any]]:
+    s_pm = start_date.replace("-", "/")
+    e_pm = end_date.replace("-", "/")
+    full_term = f"({query}) AND ({s_pm}:{e_pm}[CRDT])"
+    esearch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + urllib.parse.urlencode(
+        {
+            "db": "pubmed",
+            "term": full_term,
+            "retmax": str(retmax),
+            "sort": "date",
+            "retmode": "json",
+        }
+    )
+    raw = http_get(esearch_url)
+    data = json.loads(raw.decode("utf-8", errors="replace"))
+    pmids = data.get("esearchresult", {}).get("idlist", [])
+    if not pmids:
+        return []
+
+    time.sleep(0.38)
+    efetch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?" + urllib.parse.urlencode(
+        {
+            "db": "pubmed",
+            "id": ",".join(pmids),
+            "retmode": "xml",
+        }
+    )
+    xml_bytes = http_get(efetch_url, timeout=30)
+    root = ET.fromstring(xml_bytes)
+
+    records: list[dict[str, Any]] = []
+    for article_node in root.findall(".//PubmedArticle"):
+        pmid = clean_whitespace(article_node.findtext(".//MedlineCitation/PMID"))
+        title_el = article_node.find(".//Article/ArticleTitle")
+        title = clean_whitespace("".join(title_el.itertext())) if title_el is not None else ""
+        if not title:
+            continue
+
+        abstract_parts: list[str] = []
+        for ab_el in article_node.findall(".//Article/Abstract/AbstractText"):
+            part_txt = clean_whitespace("".join(ab_el.itertext()))
+            if not part_txt:
+                continue
+            label = ab_el.attrib.get("Label")
+            if label:
+                abstract_parts.append(f"{label}: {part_txt}")
+            else:
+                abstract_parts.append(part_txt)
+        abstract = " ".join(abstract_parts)
+
+        journal = clean_whitespace(
+            article_node.findtext(".//Article/Journal/Title")
+            or article_node.findtext(".//MedlineCitation/MedlineJournalInfo/MedlineTA")
+            or "PubMed"
+        )
+
+        # Publication date resolution
+        pub_date = _parse_pubmed_date(article_node, fallback=end_date)
+
+        # Authors
+        authors: list[str] = []
+        for au in article_node.findall(".//Article/AuthorList/Author"):
+            last = clean_whitespace(au.findtext("LastName"))
+            ini = clean_whitespace(au.findtext("Initials"))
+            coll = clean_whitespace(au.findtext("CollectiveName"))
+            if last:
+                authors.append(f"{last} {ini}".strip())
+            elif coll:
+                authors.append(coll)
+
+        doi = ""
+        for aid in article_node.findall(".//PubmedData/ArticleIdList/ArticleId"):
+            if aid.attrib.get("IdType") == "doi":
+                doi = normalize_doi(aid.text)
+                break
+
+        url = f"https://doi.org/{doi}" if doi else f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/"
+        records.append(
+            {
+                "id": f"doi:{doi}" if doi else f"pmid:{pmid}",
+                "pmid": pmid,
+                "doi": doi,
+                "title": title.rstrip("."),
+                "abstract": abstract,
+                "authors": authors[:8],
+                "journal": journal,
+                "pub_date": pub_date,
+                "source": "PubMed",
+                "is_preprint": "preprint" in journal.lower() or "biorxiv" in journal.lower() or "medrxiv" in journal.lower(),
+                "url": url,
+                "pdf_url": "",
+            }
+        )
+    return records
+
+
+def _parse_pubmed_date(article_node: ET.Element, fallback: str) -> str:
+    month_map = {
+        "jan": "01", "feb": "02", "mar": "03", "apr": "04",
+        "may": "05", "jun": "06", "jul": "07", "aug": "08",
+        "sep": "09", "oct": "10", "nov": "11", "dec": "12",
+    }
+    # Prefer electronic / article date if present
+    for path in (
+        ".//Article/ArticleDate",
+        ".//PubmedData/History/PubMedPubDate[@PubStatus='entrez']",
+        ".//Article/Journal/JournalIssue/PubDate",
+    ):
+        node = article_node.find(path)
+        if node is None:
+            continue
+        y = clean_whitespace(node.findtext("Year"))
+        m = clean_whitespace(node.findtext("Month"))
+        d = clean_whitespace(node.findtext("Day")) or "01"
+        if y and y.isdigit():
+            m_num = month_map.get(m.lower()[:3], m.zfill(2) if m.isdigit() else "01")
+            d_num = d.zfill(2) if d.isdigit() else "01"
+            return f"{y}-{m_num}-{d_num}"
+    return fallback
+
+
+def is_design_oriented_paper(title: str, abstract: str) -> bool:
+    """Filter for protein design work and exclude pure structure prediction."""
+    combined = f"{title} {abstract}".lower()
+    has_design_kw = any(kw in combined for kw in CAS_DESIGN_ORIENTED_KEYWORDS)
+    if not has_design_kw:
+        return False
+    is_pure_struct = any(term in combined for term in CAS_PURE_STRUCTURE_PREDICTION_TERMS)
+    if is_pure_struct:
+        explicit_design = any(
+            kw in combined
+            for kw in ("design", "binder", "de novo", "generative", "engineer", "scaffold", "switch")
+        )
+        if not explicit_design:
+            return False
+    return True
+
+
+def _openalex_work_to_record(work: dict[str, Any], fallback_date: str) -> dict[str, Any] | None:
+    title = clean_whitespace(work.get("display_name") or work.get("title"))
+    if not title:
+        return None
+    abstract = reconstruct_openalex_abstract(work.get("abstract_inverted_index"))
+    doi = normalize_doi(work.get("doi"))
+    loc = work.get("primary_location") or {}
+    src = loc.get("source") or {}
+    journal = clean_whitespace(src.get("display_name") or "")
+    if not journal:
+        journal = "Preprint" if work.get("type") == "preprint" else "OpenAlex"
+    is_preprint = (
+        work.get("type") == "preprint"
+        or any(h in journal.lower() for h in PREPRINT_HINTS)
+    )
+    authors: list[str] = []
+    for auth in (work.get("authorships") or [])[:8]:
+        name = ((auth or {}).get("author") or {}).get("display_name")
+        if name:
+            authors.append(clean_whitespace(name))
+    oa = work.get("open_access") or {}
+    pdf_url = oa.get("oa_url") or loc.get("pdf_url") or ""
+    landing = loc.get("landing_page_url") or ""
+    link = f"https://doi.org/{doi}" if doi else (landing or work.get("id") or "")
+    pub_date = work.get("publication_date") or fallback_date
+    oa_id = (work.get("id") or "").rsplit("/", 1)[-1]
+    return {
+        "id": f"doi:{doi}" if doi else f"oa:{oa_id}",
+        "pmid": "",
+        "doi": doi,
+        "title": title.rstrip("."),
+        "abstract": abstract,
+        "authors": authors,
+        "journal": journal,
+        "pub_date": pub_date,
+        "source": "OpenAlex",
+        "is_preprint": is_preprint,
+        "url": link,
+        "pdf_url": pdf_url,
+    }
+
+
+def fetch_openalex_query(query: str, start_date: str, end_date: str, per_page: int = 25) -> list[dict[str, Any]]:
+    params = {
+        "filter": f"from_publication_date:{start_date},to_publication_date:{end_date},title_and_abstract.search:{query}",
+        "per-page": str(per_page),
+        "sort": "publication_date:desc",
+        "mailto": OPENALEX_MAILTO,
+    }
+    url = "https://api.openalex.org/works?" + urllib.parse.urlencode(params)
+    raw = http_get(url, timeout=25)
+    data = json.loads(raw.decode("utf-8", errors="replace"))
+
+    records: list[dict[str, Any]] = []
+    for work in data.get("results", []):
+        rec = _openalex_work_to_record(work, end_date)
+        if rec:
+            records.append(rec)
+    return records
+
+
+def fetch_cas_tracked_scholars(start_date: str, end_date: str) -> list[dict[str, Any]]:
+    """Fetch first/corresponding-author design-oriented papers for the 31 tracked scholars."""
+    by_oaid = {
+        s["openalex_id"]: s
+        for s in CAS_TRACKED_SCHOLARS
+        if s.get("openalex_id")
+    }
+    id_list = list(by_oaid.keys())
+    records: list[dict[str, Any]] = []
+    seen_work_ids: set[str] = set()
+
+    # Batch OpenAlex author IDs in chunks of 15
+    for idx in range(0, len(id_list), 15):
+        chunk = id_list[idx : idx + 15]
+        author_filter = "|".join(chunk)
+        params = {
+            "filter": f"from_publication_date:{start_date},to_publication_date:{end_date},authorships.author.id:{author_filter}",
+            "per-page": "50",
+            "sort": "publication_date:desc",
+            "mailto": OPENALEX_MAILTO,
+        }
+        url = "https://api.openalex.org/works?" + urllib.parse.urlencode(params)
+        raw = http_get(url, timeout=25)
+        data = json.loads(raw.decode("utf-8", errors="replace"))
+
+        for work in data.get("results", []):
+            wid = work.get("id") or ""
+            if wid in seen_work_ids:
+                continue
+            seen_work_ids.add(wid)
+
+            # Check if a tracked scholar is first or last/corresponding author
+            matched_scholar = None
+            role = ""
+            for auth in work.get("authorships") or []:
+                aid_raw = ((auth or {}).get("author") or {}).get("id") or ""
+                aid = aid_raw.rsplit("/", 1)[-1]
+                if aid not in by_oaid:
+                    continue
+                pos = (auth.get("author_position") or "").lower()
+                is_corr = bool(auth.get("is_corresponding"))
+                if pos == "first":
+                    matched_scholar = by_oaid[aid]
+                    role = "一作"
+                    break
+                if pos == "last" or is_corr:
+                    matched_scholar = by_oaid[aid]
+                    role = "通讯/末作"
+                    break
+            if not matched_scholar:
+                continue
+
+            rec = _openalex_work_to_record(work, end_date)
+            if not rec:
+                continue
+            if not is_design_oriented_paper(rec["title"], rec["abstract"]):
+                continue
+
+            rec["source"] = "OpenAlex(学者追踪)"
+            rec["force_group"] = "cas"
+            rec["tracked_scholar"] = {
+                "name_zh": matched_scholar["name_zh"],
+                "name_en": matched_scholar["name_en"],
+                "institution": matched_scholar["institution"],
+                "line": matched_scholar["line"],
+                "role": role,
+            }
+            records.append(rec)
+        time.sleep(0.2)
+    return records
+
+
+def _kw_in_text(kw: str, text_low: str) -> bool:
+    if len(kw) <= 5 and kw.isalpha():
+        return re.search(rf"\b{re.escape(kw)}\b", text_low) is not None
+    return kw in text_low
+
+
+def score_paper_for_group(title: str, abstract: str, group_cfg: dict[str, Any]) -> tuple[float, list[str]]:
+    t_low = (title or "").lower()
+    a_low = (abstract or "").lower()
+    score = 0.0
+    matched: list[str] = []
+
+    for kw, weight in group_cfg["keywords"].items():
+        in_title = _kw_in_text(kw, t_low)
+        in_abs = _kw_in_text(kw, a_low)
+        if in_title or in_abs:
+            matched.append(kw)
+            if in_title:
+                score += weight * 2.5
+            if in_abs:
+                score += weight * 1.0
+
+    # Negative filter penalties
+    combined = f"{t_low} {a_low}"
+    for neg, penalty in NEGATIVE_KEYWORDS.items():
+        if neg in combined:
+            score += penalty
+
+    return round(score, 2), matched
+
+
+def infer_subtopics(title: str, abstract: str, group_cfg: dict[str, Any]) -> list[str]:
+    text = f"{title} {abstract}".lower()
+    hits: list[str] = []
+    for label, triggers in group_cfg.get("subtopic_rules", []):
+        if any(_kw_in_text(trg, text) for trg in triggers):
+            hits.append(label)
+    if not hits:
+        hits.append(group_cfg["name"] + "核心相关")
+    return hits[:3]
+
+
+def build_zh_reason(
+    primary_cfg: dict[str, Any],
+    matched_kws: list[str],
+    subtopics: list[str],
+    cross_names: list[str],
+    tier: str,
+) -> str:
+    kw_preview = "、".join(matched_kws[:4]) if matched_kws else "核心主题词"
+    topic_str = " / ".join(subtopics[:2])
+    tier_str = tier_label_zh(tier)
+    cross_str = f"；同时交叉关联{'、'.join(cross_names)}" if cross_names else ""
+    return f"【{tier_str}】契合{primary_cfg['name']}「{topic_str}」方向，命中关键技术/靶点：{kw_preview}{cross_str}。"
+
+
+def deduplicate_records(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    by_key: dict[str, dict[str, Any]] = {}
+    for rec in records:
+        doi = normalize_doi(rec.get("doi"))
+        ntitle = normalize_title(rec.get("title"))
+        key = f"doi:{doi}" if doi else f"title:{ntitle}"
+        if not ntitle:
+            continue
+        existing = by_key.get(key)
+        if not existing:
+            by_key[key] = rec
+        else:
+            # Merge richer fields (prefer PubMed abstract/authors + OpenAlex PDF link)
+            if len(rec.get("abstract", "")) > len(existing.get("abstract", "")):
+                existing["abstract"] = rec["abstract"]
+            if not existing.get("pmid") and rec.get("pmid"):
+                existing["pmid"] = rec["pmid"]
+            if not existing.get("pdf_url") and rec.get("pdf_url"):
+                existing["pdf_url"] = rec["pdf_url"]
+            if existing.get("journal") in ("OpenAlex", "Preprint", "PubMed") and rec.get("journal") not in ("OpenAlex", "Preprint", "PubMed"):
+                existing["journal"] = rec["journal"]
+            if rec.get("source") not in existing.get("source", ""):
+                existing["source"] = f"{existing['source']}+{rec['source']}"
+            if len(rec.get("authors", [])) > len(existing.get("authors", [])):
+                existing["authors"] = rec["authors"]
+            if rec.get("tracked_scholar") and not existing.get("tracked_scholar"):
+                existing["tracked_scholar"] = rec["tracked_scholar"]
+            if rec.get("force_group") and not existing.get("force_group"):
+                existing["force_group"] = rec["force_group"]
+    return list(by_key.values())
+
+
+def fetch_all(
+    start_date: str,
+    end_date: str,
+    max_per_group: int = 20,
+    min_score: float = 4.0,
+) -> dict[str, Any]:
+    raw_pool: list[dict[str, Any]] = []
+    source_stats: dict[str, Any] = {
+        "pubmed_queries": 0,
+        "openalex_queries": 0,
+        "cas_scholar_hits": 0,
+        "errors": [],
+    }
+
+    for gid, gcfg in SUBGROUPS.items():
+        safe_print(f"[{gid}] Querying PubMed & OpenAlex for {start_date} .. {end_date} ...")
+        for q in gcfg["pubmed_queries"]:
+            try:
+                recs = fetch_pubmed_query(q, start_date, end_date, retmax=30)
+                raw_pool.extend(recs)
+                source_stats["pubmed_queries"] += 1
+                time.sleep(0.38)
+            except Exception as exc:
+                msg = f"PubMed error ({gid}): {exc}"
+                safe_print("  ! " + msg)
+                source_stats["errors"].append(msg)
+
+        for q in gcfg["openalex_queries"]:
+            try:
+                recs = fetch_openalex_query(q, start_date, end_date, per_page=25)
+                raw_pool.extend(recs)
+                source_stats["openalex_queries"] += 1
+                time.sleep(0.2)
+            except Exception as exc:
+                msg = f"OpenAlex error ({gid}): {exc}"
+                safe_print("  ! " + msg)
+                source_stats["errors"].append(msg)
+
+    safe_print(f"[cas-scholars] Querying 31 tracked protein-design scholars for {start_date} .. {end_date} ...")
+    try:
+        scholar_recs = fetch_cas_tracked_scholars(start_date, end_date)
+        raw_pool.extend(scholar_recs)
+        source_stats["cas_scholar_hits"] = len(scholar_recs)
+        safe_print(f"  -> Matched {len(scholar_recs)} design-oriented papers from tracked scholars")
+    except Exception as exc:
+        msg = f"Cas scholar tracker error: {exc}"
+        safe_print("  ! " + msg)
+        source_stats["errors"].append(msg)
+
+    unique_records = deduplicate_records(raw_pool)
+    safe_print(f"Deduplicated raw papers: {len(raw_pool)} -> {len(unique_records)}")
+
+    buckets: dict[str, list[dict[str, Any]]] = {gid: [] for gid in SUBGROUPS}
+
+    for rec in unique_records:
+        title = rec.get("title", "")
+        abstract = rec.get("abstract", "")
+        if not abstract and len(title) < 20:
+            continue
+        if rec.get("journal") in ("OpenAlex", "Preprint", "") and not rec.get("doi") and not abstract:
+            continue
+
+        scores: dict[str, float] = {}
+        matched_map: dict[str, list[str]] = {}
+        for gid, gcfg in SUBGROUPS.items():
+            sc, kws = score_paper_for_group(title, abstract, gcfg)
+            if gid == "cell" and not passes_cell_gate(title, abstract):
+                sc = 0.0
+                kws = []
+            scores[gid] = sc
+            matched_map[gid] = kws
+
+        tier = classify_journal_tier(rec.get("journal", ""), bool(rec.get("is_preprint")))
+        j_prio = journal_priority(tier)
+        tier_bonus = {"S": 10.0, "A": 5.0, "preprint": 0.5, "standard": 0.0}[tier]
+
+        ts = rec.get("tracked_scholar")
+        if rec.get("force_group") == "cas" and ts:
+            primary_gid = "cas"
+            primary_score = max(scores["cas"], scores["protein"], 8.0) + 12.0
+            total_score = round(primary_score + tier_bonus, 2)
+            cross_groups = [
+                gid for gid, sc in scores.items()
+                if gid != "cas" and sc >= 4.5
+            ]
+            if "protein" not in cross_groups and scores["protein"] >= 2.0:
+                cross_groups.insert(0, "protein")
+            cross_names = [SUBGROUPS[g]["name"] for g in cross_groups]
+            primary_cfg = SUBGROUPS["cas"]
+            subtopics = [f"蛋白设计·{ts['line']}"] + [
+                s for s in infer_subtopics(title, abstract, primary_cfg)
+                if not s.startswith("蛋白设计·")
+            ]
+            subtopics = subtopics[:3]
+            matched_kws = list(dict.fromkeys(matched_map["cas"] + matched_map["protein"]))[:8]
+            zh_reason = (
+                f"【{tier_label_zh(tier)}】命中 Cas 组追踪学者 {ts['name_zh']}（{ts['institution']}·{ts['line']}·{ts['role']}），"
+                f"方向契合「{' / '.join(subtopics[:2])}」。"
+            )
+        else:
+            ranked = sorted(scores.items(), key=lambda kv: kv[1], reverse=True)
+            primary_gid, primary_score = ranked[0]
+            if primary_score < min_score:
+                continue
+
+            total_score = round(primary_score + tier_bonus, 2)
+            cross_groups = [
+                gid for gid, sc in ranked[1:]
+                if sc >= max(4.5, primary_score * 0.55)
+            ]
+            cross_names = [SUBGROUPS[g]["name"] for g in cross_groups]
+
+            primary_cfg = SUBGROUPS[primary_gid]
+            subtopics = infer_subtopics(title, abstract, primary_cfg)
+            matched_kws = matched_map[primary_gid][:8]
+            zh_reason = build_zh_reason(
+                primary_cfg,
+                matched_map[primary_gid],
+                subtopics,
+                cross_names,
+                tier,
+            )
+
+        enriched = {
+            **rec,
+            "primary_group": primary_gid,
+            "cross_groups": cross_groups,
+            "scores": scores,
+            "total_score": total_score,
+            "matched_keywords": matched_kws,
+            "zh_subtopics": subtopics,
+            "zh_reason": zh_reason,
+            "journal_tier": tier,
+            "journal_priority": j_prio,
+            "journal_tier_label": tier_label_zh(tier),
+        }
+        buckets[primary_gid].append(enriched)
+
+    # Sort each bucket with priority journals first (CNS/JACS/Angew -> ACS/Polymer/Top -> Preprint -> Standard)
+    groups_payload: dict[str, list[dict[str, Any]]] = {}
+    counts: dict[str, int] = {}
+    for gid in SUBGROUPS:
+        sorted_items = sorted(
+            buckets[gid],
+            key=lambda x: (
+                4.5 if (x.get("tracked_scholar") and x["journal_priority"] >= 4)
+                else (3.5 if x.get("tracked_scholar") else x["journal_priority"]),
+                x["total_score"],
+                x.get("pub_date", ""),
+            ),
+            reverse=True,
+        )
+        if gid == "cas":
+            scholar_items = [x for x in sorted_items if x.get("tracked_scholar")][:10]
+            scholar_ids = {x["id"] for x in scholar_items}
+            other_items = [x for x in sorted_items if x["id"] not in scholar_ids]
+            items = sorted(
+                (scholar_items + other_items)[:max_per_group],
+                key=lambda x: (
+                    4.5 if (x.get("tracked_scholar") and x["journal_priority"] >= 4)
+                    else (3.5 if x.get("tracked_scholar") else x["journal_priority"]),
+                    x["total_score"],
+                    x.get("pub_date", ""),
+                ),
+                reverse=True,
+            )
+        else:
+            items = sorted_items[:max_per_group]
+        groups_payload[gid] = items
+        counts[gid] = len(items)
+        safe_print(f"  -> {SUBGROUPS[gid]['name']} ({gid}): {len(items)} papers")
+
+    now_iso = dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    payload = {
+        "meta": {
+            "lab": "YAO LAB",
+            "title": "YAO LAB 文献情报工作台",
+            "updated_at": now_iso,
+            "window_start": start_date,
+            "window_end": end_date,
+            "total_raw": len(raw_pool),
+            "total_unique": len(unique_records),
+            "total_selected": sum(counts.values()),
+            "counts": counts,
+            "source_stats": source_stats,
+        },
+        "subgroups": {
+            gid: {
+                "id": cfg["id"],
+                "name": cfg["name"],
+                "full_name": cfg["full_name"],
+                "pi": cfg["pi"],
+                "accent": cfg["accent"],
+                "accent_soft": cfg["accent_soft"],
+                "tagline": cfg["tagline"],
+                "positioning": cfg["positioning"],
+                "sub_directions": cfg["sub_directions"],
+                "core_tools": cfg["core_tools"],
+                "benchmark_labs": cfg["benchmark_labs"],
+            }
+            for gid, cfg in SUBGROUPS.items()
+        },
+        "papers": groups_payload,
+    }
+    return payload
+
+
+def write_outputs(payload: dict[str, Any], output_root: Path) -> list[Path]:
+    data_json = output_root / "data" / "papers.json"
+    docs_json = output_root / "docs" / "data" / "papers.json"
+    docs_js = output_root / "docs" / "data" / "papers.js"
+
+    for p in (data_json, docs_json, docs_js):
+        p.parent.mkdir(parents=True, exist_ok=True)
+
+    serialized = json.dumps(payload, ensure_ascii=False, indent=2)
+    data_json.write_text(serialized, encoding="utf-8")
+    docs_json.write_text(serialized, encoding="utf-8")
+    docs_js.write_text(
+        "// Auto-generated by scripts/fetcher.py for file:// offline static viewing\n"
+        f"window.__YAOLAB_PAPERS__ = {serialized};\n",
+        encoding="utf-8",
+    )
+    return [data_json, docs_json, docs_js]
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Fetch latest literature for Yao Lab's 4 subgroups.")
+    parser.add_argument("--days", type=int, default=7, help="Lookback days ending today (default: 7)")
+    parser.add_argument("--start", type=str, default="", help="Explicit start date YYYY-MM-DD")
+    parser.add_argument("--end", type=str, default="", help="Explicit end date YYYY-MM-DD")
+    parser.add_argument("--max-per-group", type=int, default=20, help="Max papers per subgroup (default: 20)")
+    parser.add_argument("--min-score", type=float, default=4.0, help="Minimum relevance score (default: 4.0)")
+    parser.add_argument("--output-root", type=str, default=str(REPO_ROOT), help="Output repository root")
+    parser.add_argument("--refresh-summaries-only", action="store_true", help="Re-apply summaries to existing data/papers.json without fetching")
+    args = parser.parse_args()
+
+    out_root = Path(args.output_root)
+    if args.refresh_summaries_only:
+        existing_path = out_root / "data" / "papers.json"
+        if not existing_path.exists():
+            raise FileNotFoundError(f"Missing {existing_path}")
+        payload = json.loads(existing_path.read_text(encoding="utf-8"))
+        enrich_payload_with_summaries(payload, out_root)
+        written = write_outputs(payload, out_root)
+        safe_print("Refreshed summaries and written files:")
+        for path in written:
+            safe_print(f"  - {path}")
+        return 0
+
+    today = dt.date.today()
+    end_date = args.end or today.strftime("%Y-%m-%d")
+    if args.start:
+        start_date = args.start
+    else:
+        end_dt = dt.date.fromisoformat(end_date)
+        start_date = (end_dt - dt.timedelta(days=args.days)).strftime("%Y-%m-%d")
+
+    payload = fetch_all(
+        start_date=start_date,
+        end_date=end_date,
+        max_per_group=args.max_per_group,
+        min_score=args.min_score,
+    )
+    enrich_payload_with_summaries(payload, out_root)
+    written = write_outputs(payload, out_root)
+    safe_print("Written files:")
+    for path in written:
+        safe_print(f"  - {path}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

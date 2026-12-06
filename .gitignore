@@ -1,0 +1,16 @@
+# Secrets & local user state
+.env
+data/user_state.json
+data/last_export.md
+data/summaries_cell.json
+data/summaries_protein.json
+data/summaries_probe.json
+data/summaries_cas.json
+data/summaries_new*.json
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

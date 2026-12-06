@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YAO LAB · 文献情报工作台</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Command Bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand">
+          <img src="assets/yaolab_logo_header.png" alt="YAO LAB" class="brand-logo" />
+          <div class="brand-text">
+            <div class="brand-title-row">
+              <h1>YAO LAB · 文献情报工作台</h1>
+              <span id="modeBadge" class="mode-badge mode-checking">检测运行模式...</span>
+            </div>
+            <p class="brand-sub" id="metaSummary">正在加载文献窗口与更新状态...</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="search-box">
+          <svg class="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="searchInput" type="search" placeholder="检索标题、摘要、期刊、作者或技术关键词..." />
+          <button id="clearSearchBtn" class="icon-clear hidden" title="清空检索">&times;</button>
+        </div>
+
+        <div class="action-buttons">
+          <button id="viewToggleBtn" class="btn btn-secondary" title="切换工作台 / 单组专注视图">
+            <span id="viewToggleLabel">四象限工作台</span>
+          </button>
+          <button id="profilesBtn" class="btn btn-secondary">四组领域画像</button>
+          <button id="exportMdBtn" class="btn btn-secondary">导出子刊分析 MD</button>
+          <button id="fetchModalBtn" class="btn btn-primary">立即抓取更新</button>
+        </div>
+      </div>
+
+      <div class="filter-strip">
+        <div class="filter-chips" id="globalFilterChips">
+          <button class="chip active" data-filter="all">全部文献</button>
+          <button class="chip" data-filter="top">CNS / JACS / Angew / ACS顶刊</button>
+          <button class="chip" data-filter="preprint">预印本</button>
+          <button class="chip" data-filter="cross">跨组交叉</button>
+          <button class="chip" data-filter="starred">★ 子刊候选 (<span id="starredCount">0</span>)</button>
+          <button class="chip" data-filter="unread">未读</button>
+        </div>
+        <div class="group-focus-tabs hidden" id="groupFocusTabs">
+          <button class="focus-tab active" data-group="cell">细胞组</button>
+          <button class="focus-tab" data-group="protein">蛋白组</button>
+          <button class="focus-tab" data-group="probe">探针组</button>
+          <button class="focus-tab" data-group="cas">Cas 组</button>
+        </div>
+        <div class="filter-right-controls">
+          <label class="sort-select-wrap">排序：
+            <select id="sortSelect" class="sort-select">
+              <option value="journal" selected>重点期刊优先 (CNS/JACS/Angew/ACS)</option>
+              <option value="score">领域相关度优先</option>
+              <option value="date">最新发布优先</option>
+            </select>
+          </label>
+          <div class="filter-stats" id="filterStats"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main 4-Quadrant Workbench -->
+    <main id="workbenchGrid" class="workbench-grid"></main>
+  </div>
+
+  <!-- Right Slide-Over Paper Detail Drawer -->
+  <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
+  <aside id="detailDrawer" class="detail-drawer hidden" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-header-meta" id="drawerMetaBadges"></div>
+      <button id="closeDrawerBtn" class="drawer-close" title="关闭详情">&times;</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <!-- Subgroup Profiles Modal -->
+  <div id="profilesModal" class="modal-backdrop hidden">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <div>
+          <h2>Yao Lab 四大研究方向领域画像</h2>
+          <p class="modal-sub">基于腾讯 ima「Yaolab」知识库（2,444 篇沉淀资料与子刊分析范式）构建</p>
+        </div>
+        <button class="modal-close" data-close-modal="profilesModal">&times;</button>
+      </div>
+      <div class="modal-body" id="profilesModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Local Fetch Modal -->
+  <div id="fetchModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2>抓取最新文献（PubMed + OpenAlex）</h2>
+          <p class="modal-sub" id="fetchModalModeTip">选择日期区间后，将实时检索并更新四组工作台数据</p>
+        </div>
+        <button class="modal-close" data-close-modal="fetchModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="fetchStaticNotice" class="notice-banner hidden">
+          当前处于 <strong>GitHub Pages 静态模式</strong>，浏览器端无法直接执行后端爬虫。
+          <br />日常已配置 <code>GitHub Actions</code> 每日北京时间 08:30 自动更新；如需手动实时抓新，请运行本地工作台（<code>start_local_workbench.bat</code>）或在 GitHub Actions 手动触发 <code>Run workflow</code>。
+        </div>
+        <form id="fetchForm" class="fetch-form">
+          <div class="form-row">
+            <label>起始日期<input type="date" id="fetchStartDate" required /></label>
+            <label>结束日期<input type="date" id="fetchEndDate" required /></label>
+          </div>
+          <div class="form-presets">
+            <span>快捷区间：</span>
+            <button type="button" class="chip-mini" data-days="7">近 7 天</button>
+            <button type="button" class="chip-mini" data-days="14">近 14 天</button>
+            <button type="button" class="chip-mini" data-days="30">近 30 天</button>
+          </div>
+          <div id="fetchStatusBox" class="fetch-status hidden"></div>
+          <div class="form-actions">
+            <button type="button" class="btn btn-secondary" data-close-modal="fetchModal">取消</button>
+            <button type="submit" id="fetchSubmitBtn" class="btn btn-primary">开始抓取并刷新</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export Markdown Modal -->
+  <div id="exportModal" class="modal-backdrop hidden">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <div>
+          <h2>导出组会 / ima 子刊分析 Markdown</h2>
+          <p class="modal-sub" id="exportModalSub">可直接复制粘贴至腾讯 ima「Yaolab」知识库或组会汇报提纲</p>
+        </div>
+        <button class="modal-close" data-close-modal="exportModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="export-toolbar">
+          <label class="export-scope-label">
+            导出范围：
+            <select id="exportScopeSelect">
+              <option value="starred">仅导出已收藏（★ 子刊候选）</option>
+              <option value="filtered">导出当前筛选结果（每组前 8 篇）</option>
+              <option value="all">导出全部四组 Top 文献（每组前 5 篇）</option>
+            </select>
+          </label>
+          <div class="export-btns">
+            <button id="copyExportBtn" class="btn btn-secondary">复制到剪贴板</button>
+            <button id="downloadExportBtn" class="btn btn-primary">下载 .md 文件</button>
+          </div>
+        </div>
+        <textarea id="exportTextarea" class="export-textarea" readonly></textarea>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Optional offline fallback script generated alongside papers.json -->
+  <script src="data/papers.js" onerror="window.__YAOLAB_PAPERS__=window.__YAOLAB_PAPERS__||null"></script>
+  <script src="app.js"></script>
+</body>
+</html>
