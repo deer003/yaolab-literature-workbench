@@ -32,6 +32,8 @@ if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 
 from config import (
+    CAS_ALLOWED_JOURNALS,
+    CAS_ALLOWED_PREPRINTS,
     CAS_DESIGN_ORIENTED_KEYWORDS,
     CAS_PURE_STRUCTURE_PREDICTION_TERMS,
     CAS_TRACKED_SCHOLARS,
@@ -137,6 +139,50 @@ def tier_label_zh(tier: str) -> str:
     }.get(tier, "专业期刊")
 
 
+def passes_cas_journal_allowlist(journal: str, is_preprint: bool = False) -> bool:
+    raw_j = (journal or "").strip().lower()
+    j = _normalize_journal_name(journal)
+    if any(p in raw_j for p in CAS_ALLOWED_PREPRINTS):
+        return True
+    if j in CAS_ALLOWED_JOURNALS or any(sub in j for sub in TIER_S_SUBSTRINGS):
+        return True
+    return False
+
+
+def is_correction_or_retraction(rec: dict[str, Any]) -> bool:
+    pub_types = [pt.lower() for pt in (rec.get("pub_types") or [])]
+    if any(pt in ("published erratum", "retracted publication", "retraction of publication") for pt in pub_types):
+        return True
+    if (rec.get("oa_type") or "").lower() in ("erratum", "retraction"):
+        return True
+    t = (rec.get("title") or "").strip().lower()
+    return t.startswith((
+        "correction to", "correction for", "corrigendum", "erratum",
+        "retraction:", "retraction note", "author correction", "publisher correction",
+    ))
+
+
+def is_non_research_for_cas(rec: dict[str, Any]) -> bool:
+    if is_correction_or_retraction(rec):
+        return True
+    pub_types = [pt.lower() for pt in (rec.get("pub_types") or [])]
+    if any(pt in ("review", "systematic review", "editorial", "news", "comment", "biography", "interview") for pt in pub_types):
+        return True
+    if (rec.get("oa_type") or "").lower() in ("review", "editorial", "paratext"):
+        return True
+    t = (rec.get("title") or "").strip().lower()
+    if any(
+        marker in t
+        for marker in (
+            ": a review", "a comprehensive review", "recent advances in",
+            "progress and prospects", "principles, engineering, applications",
+            "news & views", "editorial:", "commentary:",
+        )
+    ) or t.startswith("review:"):
+        return True
+    return False
+
+
 def passes_cell_gate(title: str, abstract: str) -> bool:
     """Require both a nucleic-acid/aptamer/DNA-logic anchor and a cell/membrane/receptor context."""
     combined = f"{title} {abstract}".lower()
@@ -237,6 +283,11 @@ def fetch_pubmed_query(query: str, start_date: str, end_date: str, retmax: int =
                 doi = normalize_doi(aid.text)
                 break
 
+        pub_types = [
+            clean_whitespace(pt.text).lower()
+            for pt in article_node.findall(".//Article/PublicationTypeList/PublicationType")
+            if pt.text
+        ]
         url = f"https://doi.org/{doi}" if doi else f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/"
         records.append(
             {
@@ -248,6 +299,8 @@ def fetch_pubmed_query(query: str, start_date: str, end_date: str, retmax: int =
                 "authors": authors[:8],
                 "journal": journal,
                 "pub_date": pub_date,
+                "pub_types": pub_types,
+                "oa_type": "",
                 "source": "PubMed",
                 "is_preprint": "preprint" in journal.lower() or "biorxiv" in journal.lower() or "medrxiv" in journal.lower(),
                 "url": url,
@@ -334,6 +387,8 @@ def _openalex_work_to_record(work: dict[str, Any], fallback_date: str) -> dict[s
         "authors": authors,
         "journal": journal,
         "pub_date": pub_date,
+        "pub_types": [],
+        "oa_type": (work.get("type") or "").lower(),
         "source": "OpenAlex",
         "is_preprint": is_preprint,
         "url": link,
@@ -517,6 +572,10 @@ def deduplicate_records(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 existing["tracked_scholar"] = rec["tracked_scholar"]
             if rec.get("force_group") and not existing.get("force_group"):
                 existing["force_group"] = rec["force_group"]
+            if rec.get("pub_types") and not existing.get("pub_types"):
+                existing["pub_types"] = rec["pub_types"]
+            if rec.get("oa_type") and not existing.get("oa_type"):
+                existing["oa_type"] = rec["oa_type"]
     return list(by_key.values())
 
 
@@ -581,6 +640,13 @@ def fetch_all(
             continue
         if rec.get("journal") in ("OpenAlex", "Preprint", "") and not rec.get("doi") and not abstract:
             continue
+        if is_correction_or_retraction(rec):
+            continue
+
+        cas_eligible = (
+            passes_cas_journal_allowlist(rec.get("journal", ""), bool(rec.get("is_preprint")))
+            and not is_non_research_for_cas(rec)
+        )
 
         scores: dict[str, float] = {}
         matched_map: dict[str, list[str]] = {}
@@ -589,15 +655,23 @@ def fetch_all(
             if gid == "cell" and not passes_cell_gate(title, abstract):
                 sc = 0.0
                 kws = []
+            if gid == "cas" and not cas_eligible:
+                sc = 0.0
+                kws = []
             scores[gid] = sc
             matched_map[gid] = kws
+
+        # Route directed evolution papers in Cas allowlist journals preferentially to Cas 组
+        if cas_eligible and "directed evolution" in f"{title} {abstract}".lower():
+            if not any(m in f"{title} {abstract}".lower() for m in ("lanmodulin", "uranyl", "rare earth", "protein crystal")):
+                scores["cas"] = max(scores["cas"], scores["protein"] + 2.0)
 
         tier = classify_journal_tier(rec.get("journal", ""), bool(rec.get("is_preprint")))
         j_prio = journal_priority(tier)
         tier_bonus = {"S": 10.0, "A": 5.0, "preprint": 0.5, "standard": 0.0}[tier]
 
         ts = rec.get("tracked_scholar")
-        if rec.get("force_group") == "cas" and ts:
+        if rec.get("force_group") == "cas" and ts and cas_eligible:
             primary_gid = "cas"
             primary_score = max(scores["cas"], scores["protein"], 8.0) + 12.0
             total_score = round(primary_score + tier_bonus, 2)

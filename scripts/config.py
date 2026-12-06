@@ -248,40 +248,44 @@ SUBGROUPS = {
         "pi": "雷春阳",
         "accent": "#D97706",
         "accent_soft": "#FFFBEB",
-        "tagline": "CRISPR-Cas生物传感 · 无细胞诊断回路 · Cas/蛋白设计31学者追踪",
+        "tagline": "蛋白质设计/定向进化 · 生物传感/传感器 · 生物分析/检测（顶刊及预印本白名单）",
         "positioning": (
-            "围绕 CRISPR-Cas 生物分析与分子诊断以及无细胞（Cell-Free）生物传感器两条主线，"
-            "深入挖掘 Cas12a / Cas13a / Cas9 / Cas6 的顺式/反式切割机制、蛋白与 PAM 理性工程改造，"
-            "结合等温扩增、DNA 链置换与微流控/纸基平台，实现高灵敏、免扩增、便携式（POCT）与实际复杂样品检测；"
-            "同时叠加蛋白质设计领域 31 位核心学者（A线方法与生成模型 / B线应用与验证）的一作/通讯设计导向进展追踪。"
+            "严格对标 Cas 组三主题——「蛋白质设计/定向进化」「生物传感/生物传感器」「生物分析/生物检测」，"
+            "仅纳入 Nature / Science / Cell 系列、JACS、Angew、PNAS、ACS Nano、Nano Letters、ACS Central Science、"
+            "Adv Mater / AFM、Analytical Chemistry、Nucleic Acids Research 及 bioRxiv / ChemRxiv / Research Square / arXiv 原创研究论文，"
+            "同时叠加 31 位蛋白质设计核心学者一作/通讯追踪并自动剔除综述、社论、新闻、勘误与撤稿。"
         ),
         "sub_directions": [
-            "CRISPR-Cas12a/13a 核酸超敏诊断与实际样品（POCT / 免扩增 / 一锅法）",
-            "非核酸靶标拓展与力/酶耦合传感（小分子 / 酶活性 / MCATS）",
-            "无细胞生物传感器与信号放大回路（Cell-Free / ROSALIND / 核糖开关）",
-            "Cas 蛋白、PAM 变体与变构开关的 AI/蛋白质工程改造",
-            "AI 蛋白质设计核心学者定向追踪（31位 A线方法与生成模型 / B线应用与验证）",
+            "蛋白质设计 / 定向进化（De novo设计、酶与Cas改造、定向进化、31学者追踪）",
+            "生物传感 / 生物传感器（CRISPR-Cas传感、无细胞传感、光电/电化学/荧光传感、POCT）",
+            "生物分析 / 生物检测（超敏核酸与标志物检测、单分子/微流控/等温扩增、液态活检）",
         ],
         "core_tools": [
-            "Cas12a / Cas13a / Cas9", "Trans-cleavage 反式切割",
-            "DETECTR / SHERLOCK", "RPA / LAMP 等温扩增",
-            "Cell-Free Biosensor", "PAM Engineering", "AI蛋白设计 (31学者追踪)",
+            "蛋白质设计 / 定向进化", "Cas12a / Cas13a / Cas9",
+            "CRISPR & Cell-Free Biosensor", "生物分析 / 分子诊断",
+            "31学者定向追踪", "顶刊白名单 (宁缺毋滥)",
         ],
         "benchmark_labs": [
             "Jennifer Doudna", "Feng Zhang", "Julius Lucks", "Yingfu Li", "Feng Li",
             "David Baker", "卢培龙", "曹龙兴", "吴边", "Brian Kuhlman", "Bruno Correia",
         ],
         "pubmed_queries": [
-            '("CRISPR"[Title/Abstract] OR "Cas12a"[Title/Abstract] OR "Cas13a"[Title/Abstract]) AND ("biosensor"[Title/Abstract] OR "detection"[Title/Abstract] OR "diagnostics"[Title/Abstract] OR "trans-cleavage"[Title/Abstract] OR "point-of-care"[Title/Abstract]) NOT ("case report"[Publication Type])',
-            '("cell-free biosensor"[Title/Abstract] OR "cell-free transcription"[Title/Abstract] OR "PAM variant"[Title/Abstract] OR "Cas9 engineering"[Title/Abstract] OR "amplification-free"[Title/Abstract]) AND ("CRISPR"[Title/Abstract] OR "biosensor"[Title/Abstract] OR "Cas"[Title/Abstract]) NOT ("case report"[Publication Type])',
+            '("protein design"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "de novo protein"[Title/Abstract] OR "enzyme engineering"[Title/Abstract] OR "PAM variant"[Title/Abstract]) AND ("Nature"[Journal] OR "Science"[Journal] OR "Cell"[Journal] OR "Nat Biotechnol"[Journal] OR "Nat Methods"[Journal] OR "Nat Chem Biol"[Journal] OR "Nat Chem"[Journal] OR "Nat Mater"[Journal] OR "Nat Commun"[Journal] OR "Nat Catal"[Journal] OR "Sci Adv"[Journal] OR "Cell Chem Biol"[Journal] OR "Mol Cell"[Journal] OR "Cell Syst"[Journal] OR "J Am Chem Soc"[Journal] OR "Angew Chem Int Ed Engl"[Journal] OR "Proc Natl Acad Sci U S A"[Journal] OR "ACS Cent Sci"[Journal] OR "Nucleic Acids Res"[Journal]) NOT ("Review"[Publication Type] OR "Editorial"[Publication Type] OR "Published Erratum"[Publication Type] OR "News"[Publication Type] OR "Comment"[Publication Type] OR "Retracted Publication"[Publication Type])',
+            '("biosensor"[Title/Abstract] OR "biosensing"[Title/Abstract] OR "CRISPR"[Title/Abstract] OR "Cas12a"[Title/Abstract] OR "Cas13a"[Title/Abstract] OR "cell-free biosensor"[Title/Abstract] OR "aptasensor"[Title/Abstract] OR "point-of-care"[Title/Abstract]) AND ("Nature"[Journal] OR "Science"[Journal] OR "Cell"[Journal] OR "Nat Biotechnol"[Journal] OR "Nat Methods"[Journal] OR "Nat Biomed Eng"[Journal] OR "Nat Chem Biol"[Journal] OR "Nat Commun"[Journal] OR "Nat Food"[Journal] OR "Nat Water"[Journal] OR "Nat Sustain"[Journal] OR "Sci Adv"[Journal] OR "Sci Transl Med"[Journal] OR "J Am Chem Soc"[Journal] OR "Angew Chem Int Ed Engl"[Journal] OR "Proc Natl Acad Sci U S A"[Journal] OR "ACS Nano"[Journal] OR "Nano Lett"[Journal] OR "ACS Cent Sci"[Journal] OR "Adv Mater"[Journal] OR "Adv Funct Mater"[Journal] OR "Anal Chem"[Journal] OR "Nucleic Acids Res"[Journal]) NOT ("Review"[Publication Type] OR "Editorial"[Publication Type] OR "Published Erratum"[Publication Type] OR "News"[Publication Type] OR "Comment"[Publication Type] OR "Retracted Publication"[Publication Type])',
+            '("bioanalysis"[Title/Abstract] OR "bioanalytical"[Title/Abstract] OR "biodetection"[Title/Abstract] OR "molecular diagnostics"[Title/Abstract] OR "nucleic acid detection"[Title/Abstract] OR "single-molecule detection"[Title/Abstract] OR "liquid biopsy"[Title/Abstract] OR "biomarker detection"[Title/Abstract]) AND ("Nature"[Journal] OR "Science"[Journal] OR "Cell"[Journal] OR "Nat Biotechnol"[Journal] OR "Nat Methods"[Journal] OR "Nat Biomed Eng"[Journal] OR "Nat Commun"[Journal] OR "Sci Adv"[Journal] OR "Sci Transl Med"[Journal] OR "J Am Chem Soc"[Journal] OR "Angew Chem Int Ed Engl"[Journal] OR "Proc Natl Acad Sci U S A"[Journal] OR "ACS Nano"[Journal] OR "Nano Lett"[Journal] OR "ACS Cent Sci"[Journal] OR "Adv Mater"[Journal] OR "Anal Chem"[Journal] OR "Nucleic Acids Res"[Journal]) NOT ("Review"[Publication Type] OR "Editorial"[Publication Type] OR "Published Erratum"[Publication Type] OR "News"[Publication Type] OR "Comment"[Publication Type] OR "Retracted Publication"[Publication Type])',
         ],
         "openalex_queries": [
-            "CRISPR Cas12a Cas13a biosensor diagnostics trans-cleavage",
-            "cell-free biosensor transcription genetic circuit",
-            "CRISPR Cas9 PAM engineering protein variant",
-            "amplification-free CRISPR point-of-care diagnostics",
+            "directed evolution protein",
+            "biosensor CRISPR",
+            "biosensor detection",
+            "bioanalysis detection",
+            "molecular diagnostics nucleic acid",
         ],
         "keywords": {
+            "directed evolution": 5.5,
+            "protein design": 4.5,
+            "de novo protein": 4.5,
+            "enzyme engineering": 4.5,
             "cas12a": 5.0,
             "cas12": 4.0,
             "cas13a": 5.0,
@@ -291,7 +295,17 @@ SUBGROUPS = {
             "crispr": 3.0,
             "trans-cleavage": 5.5,
             "collateral cleavage": 5.0,
-            "biosensor": 3.5,
+            "biosensor": 4.5,
+            "biosensing": 4.5,
+            "aptasensor": 4.5,
+            "bioanalysis": 4.5,
+            "bioanalytical": 4.0,
+            "biodetection": 4.5,
+            "molecular diagnostics": 4.0,
+            "nucleic acid detection": 4.5,
+            "single-molecule": 3.5,
+            "liquid biopsy": 3.5,
+            "biomarker detection": 4.0,
             "diagnostics": 2.5,
             "point-of-care": 3.5,
             "amplification-free": 4.5,
@@ -308,16 +322,14 @@ SUBGROUPS = {
             "lateral flow": 3.0,
             "microfluidic": 2.5,
             "electrochemical": 2.5,
+            "photoelectrochemical": 3.0,
             "microrna": 2.5,
             "allosteric": 2.5,
         },
         "subtopic_rules": [
-            ("CRISPR诊断/反式切割", ["cas12a", "cas13a", "cas12", "cas13", "trans-cleavage", "collateral cleavage", "detectr", "sherlock", "amplification-free", "one-pot"]),
-            ("POCT/等温扩增与实际样品", ["point-of-care", "rpa", "lamp", "isothermal amplification", "lateral flow", "microfluidic", "electrochemical", "diagnostics"]),
-            ("无细胞生物传感/回路", ["cell-free", "riboswitch", "biosensor", "microrna"]),
-            ("Cas蛋白与PAM/变构工程", ["pam", "crrna", "cas6", "cas9", "allosteric"]),
-            ("蛋白设计·A线方法/生成", ["generative", "diffusion", "rfdiffusion", "proteinmpnn", "inverse folding", "language model", "sequence design"]),
-            ("蛋白设计·B线应用/验证", ["binder", "antibody design", "enzyme design", "de novo", "protein design", "miniprotein", "nanomaterial"]),
+            ("蛋白质设计/定向进化", ["directed evolution", "protein design", "de novo protein", "enzyme engineering", "pam", "allosteric", "generative", "rfdiffusion", "proteinmpnn", "language model"]),
+            ("生物传感/生物传感器", ["biosensor", "biosensing", "aptasensor", "cell-free", "cas12a", "cas13a", "trans-cleavage", "collateral cleavage", "electrochemical", "photoelectrochemical", "point-of-care"]),
+            ("生物分析/生物检测", ["bioanalysis", "bioanalytical", "biodetection", "molecular diagnostics", "nucleic acid detection", "single-molecule", "liquid biopsy", "biomarker detection", "microfluidic", "rpa", "lamp", "amplification-free", "one-pot"]),
         ],
     },
 }
@@ -445,9 +457,12 @@ TIER_S_JOURNALS = {
     "nature immunology", "nature medicine", "nature metabolism",
     "nature catalysis", "nature synthesis", "nature photonics",
     "nature physics", "nature communications",
+    "nature food", "nature microbiology", "nature water",
+    "nature sensors", "nature sustainability",
     "science advances", "science translational medicine", "science immunology",
-    "molecular cell", "cell chemical biology", "cell systems", "immunity",
-    "chem", "matter", "joule",
+    "science signaling",
+    "molecular cell", "cell chemical biology", "cell systems", "cell reports",
+    "immunity", "chem", "matter", "joule",
     "proceedings of the national academy of sciences",
     "proceedings of the national academy of sciences of the united states of america",
     "pnas",
@@ -455,6 +470,34 @@ TIER_S_JOURNALS = {
     "journal of the american chemical society", "j am chem soc", "jacs",
     "angewandte chemie", "angewandte chemie international edition",
 }
+
+# Strict journal allowlist for Cas 组 (from Cas PI prompt)
+CAS_ALLOWED_JOURNALS = {
+    # Nature series
+    "nature", "nature biotechnology", "nature methods", "nature chemical biology",
+    "nature chemistry", "nature materials", "nature biomedical engineering",
+    "nature communications", "nature catalysis", "nature food",
+    "nature cell biology", "nature metabolism", "nature microbiology",
+    "nature water", "nature sensors", "nature sustainability",
+    # Science series
+    "science", "science advances", "science translational medicine", "science signaling",
+    # Cell series
+    "cell", "cell chemical biology", "molecular cell", "cell reports",
+    "chem", "cell systems",
+    # Chemistry & Multidisciplinary flagship
+    "journal of the american chemical society", "j am chem soc", "jacs",
+    "angewandte chemie", "angewandte chemie international edition",
+    "proceedings of the national academy of sciences",
+    "proceedings of the national academy of sciences of the united states of america",
+    "pnas",
+    "acs nano", "nano letters", "acs central science",
+    "advanced materials", "advanced functional materials",
+    "analytical chemistry", "nucleic acids research",
+}
+
+CAS_ALLOWED_PREPRINTS = (
+    "biorxiv", "chemrxiv", "research square", "arxiv",
+)
 
 TIER_S_SUBSTRINGS = (
     "angewandte chemie",
