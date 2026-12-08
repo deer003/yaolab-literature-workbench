@@ -5,13 +5,13 @@
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
     "window_end": "2026-12-08",
-    "updated_at": "2026-12-08 12:33:21",
-    "total_selected": 81,
+    "updated_at": "2026-12-08 11:08:09",
+    "total_selected": 85,
     "counts": {
       "cell": 15,
-      "protein": 16,
-      "probe": 26,
-      "cas": 24
+      "protein": 17,
+      "probe": 27,
+      "cas": 26
     }
   },
   "subgroups": {
@@ -1028,6 +1028,65 @@
           "source": "ai"
         },
         "archived_at": "2026-12-08 09:33:04"
+      },
+      {
+        "id": "doi:10.1038/s41592-026-03340-2",
+        "pmid": "43149754",
+        "doi": "10.1038/s41592-026-03340-2",
+        "title": "De novo design of RNA and nucleoprotein complexes",
+        "abstract": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein-nucleic acid complexes.",
+        "authors": [
+          "Favor A",
+          "Quijano R",
+          "Chernova E",
+          "Kubaney A",
+          "Weidle C",
+          "Esler MA",
+          "McHugh L",
+          "Carr A"
+        ],
+        "journal": "Nature methods",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41592-026-03340-2",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 16.2,
+          "probe": 0.0,
+          "cas": 9.0
+        },
+        "total_score": 26.2,
+        "matched_keywords": [
+          "de novo protein",
+          "protein design",
+          "rosettafold",
+          "generative"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：de novo protein、protein design、rosettafold、generative；同时交叉关联Cas 组。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature methods》的论文《De novo design of RNA and nucleoprotein complexes》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 de novo protein、protein design、rosettafold、generative 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-08 11:08:09"
       },
       {
         "id": "doi:10.1126/sciadv.ady1529",
@@ -2064,6 +2123,59 @@
         "archived_at": "2026-12-08 09:33:04"
       },
       {
+        "id": "doi:10.1038/s41589-026-02404-w",
+        "pmid": "43149845",
+        "doi": "10.1038/s41589-026-02404-w",
+        "title": "Transcriptional pausing creates kinetic checkpoints for riboswitch regulation",
+        "abstract": "Transcriptional riboswitches typically regulate gene expression by sensing small metabolites or ions that cannot be fluorophore-labeled without perturbing recognition, limiting direct observation of ligand binding during transcription. The glyQS T-box riboswitch instead senses the uncharged 3' end of a macromolecular ligand, tRNAGly, enabling visualization of co-transcriptional ligand binding. Here we show that, using single-molecule fluorescence microscopy, tRNAGly dynamically samples discrete structural domains of the nascent riboswitch as transcription proceeds. Productive recognition depends on a hierarchical 5'-to-3' folding pathway shaped by transcription rate and pausing. Pausing enhances tRNA anchoring, stabilizes the riboswitch-tRNA complex and selectively promotes RNA polymerase readthrough when an uncharged 3' end is presented. These results support a kinetic checkpoint model in which early recruitment increases local ligand concentration, while pause-mediated stabilization converts transient encounters into committed regulatory decisions. More broadly, our findings identify directional co-transcriptional folding and transcriptional pausing as principles synergistically enabling selective and robust riboswitch function. A schematic contrasts early tRNA capture with efficient tRNA capture as a RNA polymerase moves along a DNA matrice toward a decision point. RNA structures are shown in multiple conformations, with tRNA interacting with them. Arrows indicate RNA polymerase movement and readthrough beyond the decision point.",
+        "authors": [
+          "Chauvier A",
+          "Cabello-Villegas J",
+          "Nikonowicz EP",
+          "Walter NG"
+        ],
+        "journal": "Nature chemical biology",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41589-026-02404-w",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 17.75,
+          "cas": 11.75
+        },
+        "total_score": 27.75,
+        "matched_keywords": [
+          "riboswitch"
+        ],
+        "zh_subtopics": [
+          "荧光RNA发现与改造",
+          "荧光RNA/RNA探针应用"
+        ],
+        "zh_reason": "【RNA探针/荧光RNA专项】【CNS / JACS / Angew】契合探针组「荧光RNA发现与改造 / 荧光RNA/RNA探针应用」方向，命中关键技术/靶点：riboswitch；同时交叉关联Cas 组。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": true,
+        "zh_summary": {
+          "what": "发表于《Nature chemical biology》的论文《Transcriptional pausing creates kinetic checkpoints for riboswitch regulation》围绕荧光RNA发现与改造方向开展研究，核心聚焦：Transcriptional riboswitches typically regulate gene expression by sensing small metabolites or ions that cannot be fluorophore-labeled without perturbing recog。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 riboswitch 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接为探针组提供新型点亮型荧光 RNA（FLAPs）筛选、结构解析、生色团氢键工程、修饰核苷（如 m1Ψ）适配及亮度/光稳定性提升的设计范式。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-08 11:08:09"
+      },
+      {
         "id": "doi:10.1021/jacs.6c18265",
         "pmid": "43123076",
         "doi": "10.1021/jacs.6c18265",
@@ -2178,14 +2290,14 @@
         "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy",
         "abstract": "Foundation models (FM) have dramatically increased the potential and power of deep learning algorithms through general capacities over a variety of tasks; however, their application in specialized fields like biomedical imaging and fluorescence microscopy remains difficult due to distribution shifts, dataset size and annotation scarcity. To overcome these challenges, we introduce STED-FM, a foundation model tailored for super-resolution stimulated emission depletion (STED) microscopy. STED-FM uses a vision transformer architecture trained via masked autoencoding on a new dataset of nearly 1 million STED images. Without requiring extensive manual annotations, it learns expressive and discriminative latent representations that lead to strong performance across a wide array of downstream tasks. We demonstrate that STED-FM considerably reduces supervision requirements for fully supervised classification and segmentation. Furthermore, its representations enhance deep learning-based image denoising and improve generative quality in diffusion models, enabling latent attribute manipulation for the discovery of subtle nanostructures and phenotypes. Finally, we integrate STED-FM's powerful structure retrieval capabilities directly into automated STED acquisition pipelines, establishing a robust, scalable foundation for state-of-the-art algorithms in super-resolution microscopy.",
         "authors": [
-          "Anthony B",
-          "Frédéric B",
-          "Julia C",
-          "Kamylle T",
-          "Andréanne D",
-          "Jean-Michel B",
-          "Koraly L",
-          "Renaud B"
+          "Bilodeau A",
+          "Beaupré F",
+          "Chabbert J",
+          "Thériault K",
+          "Deschênes A",
+          "Bellavance JM",
+          "Lessard K",
+          "Bernatchez R"
         ],
         "journal": "Nature methods",
         "pub_date": "2026-12-02",
@@ -3251,6 +3363,57 @@
     ],
     "cas": [
       {
+        "id": "doi:10.1038/s41592-026-03365-7",
+        "pmid": "43149757",
+        "doi": "10.1038/s41592-026-03365-7",
+        "title": "Directed evolution of an m6A eraser for site-selective epitranscriptome editing",
+        "abstract": "N6-methyladenosine (m6A) is a critical RNA modification, but tools to manipulate it in cells remain limited. Current m6A demethylases (FTO and ALKBH5) exhibit low catalytic efficiencies, hindering their applications in epitranscriptomic research and biotechnology. Here we develop a fluorescence-based directed evolution platform that enables rapid screening of m6A demethylases with enhanced activities. Using this platform, we developed FTO-818, an evolved FTO variant with 13-fold increased catalytic efficiency compared with wild-type FTO. FTO-818 demonstrates enhanced demethylation performance both on biological RNAs in vitro and when overexpressed in human cells. Furthermore, we constructed a targeted m6A editor dCas13b-FTO-818 that achieves site-specific demethylation of m6A from individual messenger RNAs and long noncoding RNA with greater efficiency than the wild-type FTO-based editor. Targeted m6A demethylation by dCas13b-FTO-818 shows more pronounced functional modulations on m6A-mediated processes including RNA stability and alternative splicing. This directed evolution platform and the resulting FTO-818 enzyme expand the toolkit for investigating m6A biology and potentially advancing epitranscriptomic biotechnology.",
+        "authors": [
+          "Wang CH",
+          "Teng C",
+          "Bao JL",
+          "Zhou H"
+        ],
+        "journal": "Nature methods",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41592-026-03365-7",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 23.25
+        },
+        "total_score": 33.25,
+        "matched_keywords": [
+          "directed evolution",
+          "cas13"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution、cas13。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature methods》的论文《Directed evolution of an m6A eraser for site-selective epitranscriptome editing》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：N6-methyladenosine (m6A) is a critical RNA modification, but tools to manipulate it in cells remain limited。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution、cas13 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-08 11:08:09"
+      },
+      {
         "id": "doi:10.1038/s41467-026-79183-4",
         "pmid": "43113646",
         "doi": "10.1038/s41467-026-79183-4",
@@ -3564,6 +3727,58 @@
           "source": "ai"
         },
         "archived_at": "2026-12-08 09:33:04"
+      },
+      {
+        "id": "doi:10.1038/s41557-026-02279-3",
+        "pmid": "43149766",
+        "doi": "10.1038/s41557-026-02279-3",
+        "title": "Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres",
+        "abstract": "Despite rapid advances in new-to-nature biocatalysis, trimolecular enzymatic reactions generating previously inaccessible molecular entities, particularly those bearing well-defined, congested stereochemical dyads, remain exceedingly rare. Here we report a diastereo- and enantioselective photobiocatalytic three-component radical coupling enabled by cooperative catalysis employing an evolved pyridoxal biocatalyst and a transition-metal photosensitizer. Directed evolution using high-throughput photobiocatalysis furnished two threonine aldolase variants, enabling the stereoselective assembly of contiguous tri- and tetrasubstituted stereocentres as well as vicinal tetrasubstituted stereocentres, a long-standing challenge in stereoselective radical chemistry and asymmetric catalysis. Furthermore, we transformed α-iodoesters, α-iodoamides, α-iodoketones and α-iodonitriles into structurally diverse, densely substituted non-canonical amino-acid derivatives via C-H functionalization with excellent stereocontrol. Leveraging the broad substrate compatibility of engineered pyridoxal biocatalysts, we achieved combinatorial biocatalysis by simultaneously varying all three coupling partners, delivering products with a 98% success rate. Collectively, this diversity-generating multicomponent photobiocatalytic radical coupling afforded a powerful strategy for addressing long-standing challenges in asymmetric catalysis while enabling access to valuable stereochemically complex small molecules for medicinal chemistry.",
+        "authors": [
+          "Hu Q",
+          "Zheng CX",
+          "Mai BK",
+          "Wang TC",
+          "Liu P",
+          "Yang Y"
+        ],
+        "journal": "Nature chemistry",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41557-026-02279-3",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 5.5
+        },
+        "total_score": 15.5,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature chemistry》的论文《Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Despite rapid advances in new-to-nature biocatalysis, trimolecular enzymatic reactions generating previously inaccessible molecular entities, particularly those。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-08 11:08:09"
       },
       {
         "id": "doi:10.1021/jacs.6c15449",

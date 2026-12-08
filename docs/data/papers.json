@@ -2,15 +2,15 @@
   "meta": {
     "lab": "YAO LAB",
     "title": "YAO LAB 文献情报工作台",
-    "updated_at": "2026-12-08 12:33:21",
+    "updated_at": "2026-12-08 11:08:09",
     "window_start": "2026-12-01",
     "window_end": "2026-12-08",
-    "total_raw": 227,
-    "total_unique": 202,
-    "total_selected": 66,
+    "total_raw": 233,
+    "total_unique": 207,
+    "total_selected": 67,
     "counts": {
       "cell": 14,
-      "protein": 12,
+      "protein": 13,
       "probe": 20,
       "cas": 20
     },
@@ -969,6 +969,64 @@
         }
       },
       {
+        "id": "doi:10.1038/s41592-026-03340-2",
+        "pmid": "43149754",
+        "doi": "10.1038/s41592-026-03340-2",
+        "title": "De novo design of RNA and nucleoprotein complexes",
+        "abstract": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein-nucleic acid complexes.",
+        "authors": [
+          "Favor A",
+          "Quijano R",
+          "Chernova E",
+          "Kubaney A",
+          "Weidle C",
+          "Esler MA",
+          "McHugh L",
+          "Carr A"
+        ],
+        "journal": "Nature methods",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41592-026-03340-2",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 16.2,
+          "probe": 0.0,
+          "cas": 9.0
+        },
+        "total_score": 26.2,
+        "matched_keywords": [
+          "de novo protein",
+          "protein design",
+          "rosettafold",
+          "generative"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：de novo protein、protein design、rosettafold、generative；同时交叉关联Cas 组。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature methods》的论文《De novo design of RNA and nucleoprotein complexes》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 de novo protein、protein design、rosettafold、generative 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+          "source": "rule"
+        }
+      },
+      {
         "id": "doi:10.1126/sciadv.ady1529",
         "pmid": "43124186",
         "doi": "10.1126/sciadv.ady1529",
@@ -1668,6 +1726,58 @@
         }
       },
       {
+        "id": "doi:10.1038/s41589-026-02404-w",
+        "pmid": "43149845",
+        "doi": "10.1038/s41589-026-02404-w",
+        "title": "Transcriptional pausing creates kinetic checkpoints for riboswitch regulation",
+        "abstract": "Transcriptional riboswitches typically regulate gene expression by sensing small metabolites or ions that cannot be fluorophore-labeled without perturbing recognition, limiting direct observation of ligand binding during transcription. The glyQS T-box riboswitch instead senses the uncharged 3' end of a macromolecular ligand, tRNAGly, enabling visualization of co-transcriptional ligand binding. Here we show that, using single-molecule fluorescence microscopy, tRNAGly dynamically samples discrete structural domains of the nascent riboswitch as transcription proceeds. Productive recognition depends on a hierarchical 5'-to-3' folding pathway shaped by transcription rate and pausing. Pausing enhances tRNA anchoring, stabilizes the riboswitch-tRNA complex and selectively promotes RNA polymerase readthrough when an uncharged 3' end is presented. These results support a kinetic checkpoint model in which early recruitment increases local ligand concentration, while pause-mediated stabilization converts transient encounters into committed regulatory decisions. More broadly, our findings identify directional co-transcriptional folding and transcriptional pausing as principles synergistically enabling selective and robust riboswitch function. A schematic contrasts early tRNA capture with efficient tRNA capture as a RNA polymerase moves along a DNA matrice toward a decision point. RNA structures are shown in multiple conformations, with tRNA interacting with them. Arrows indicate RNA polymerase movement and readthrough beyond the decision point.",
+        "authors": [
+          "Chauvier A",
+          "Cabello-Villegas J",
+          "Nikonowicz EP",
+          "Walter NG"
+        ],
+        "journal": "Nature chemical biology",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41589-026-02404-w",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 17.75,
+          "cas": 11.75
+        },
+        "total_score": 27.75,
+        "matched_keywords": [
+          "riboswitch"
+        ],
+        "zh_subtopics": [
+          "荧光RNA发现与改造",
+          "荧光RNA/RNA探针应用"
+        ],
+        "zh_reason": "【RNA探针/荧光RNA专项】【CNS / JACS / Angew】契合探针组「荧光RNA发现与改造 / 荧光RNA/RNA探针应用」方向，命中关键技术/靶点：riboswitch；同时交叉关联Cas 组。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": true,
+        "zh_summary": {
+          "what": "发表于《Nature chemical biology》的论文《Transcriptional pausing creates kinetic checkpoints for riboswitch regulation》围绕荧光RNA发现与改造方向开展研究，核心聚焦：Transcriptional riboswitches typically regulate gene expression by sensing small metabolites or ions that cannot be fluorophore-labeled without perturbing recog。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 riboswitch 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接为探针组提供新型点亮型荧光 RNA（FLAPs）筛选、结构解析、生色团氢键工程、修饰核苷（如 m1Ψ）适配及亮度/光稳定性提升的设计范式。",
+          "source": "rule"
+        }
+      },
+      {
         "id": "doi:10.1021/jacs.6c18490",
         "pmid": "43123053",
         "doi": "10.1021/jacs.6c18490",
@@ -1890,14 +2000,14 @@
         "title": "A self-supervised foundation model for robust and generalizable representation learning in STED microscopy",
         "abstract": "Foundation models (FM) have dramatically increased the potential and power of deep learning algorithms through general capacities over a variety of tasks; however, their application in specialized fields like biomedical imaging and fluorescence microscopy remains difficult due to distribution shifts, dataset size and annotation scarcity. To overcome these challenges, we introduce STED-FM, a foundation model tailored for super-resolution stimulated emission depletion (STED) microscopy. STED-FM uses a vision transformer architecture trained via masked autoencoding on a new dataset of nearly 1 million STED images. Without requiring extensive manual annotations, it learns expressive and discriminative latent representations that lead to strong performance across a wide array of downstream tasks. We demonstrate that STED-FM considerably reduces supervision requirements for fully supervised classification and segmentation. Furthermore, its representations enhance deep learning-based image denoising and improve generative quality in diffusion models, enabling latent attribute manipulation for the discovery of subtle nanostructures and phenotypes. Finally, we integrate STED-FM's powerful structure retrieval capabilities directly into automated STED acquisition pipelines, establishing a robust, scalable foundation for state-of-the-art algorithms in super-resolution microscopy.",
         "authors": [
-          "Anthony B",
-          "Frédéric B",
-          "Julia C",
-          "Kamylle T",
-          "Andréanne D",
-          "Jean-Michel B",
-          "Koraly L",
-          "Renaud B"
+          "Bilodeau A",
+          "Beaupré F",
+          "Chabbert J",
+          "Thériault K",
+          "Deschênes A",
+          "Bellavance JM",
+          "Lessard K",
+          "Bernatchez R"
         ],
         "journal": "Nature methods",
         "pub_date": "2026-12-02",
@@ -2521,57 +2631,6 @@
         }
       },
       {
-        "id": "doi:10.1021/acs.analchem.6c04949",
-        "pmid": "43124312",
-        "doi": "10.1021/acs.analchem.6c04949",
-        "title": "Chiral Metasurface-Based Chirality Matching Effect for Boosting Circularly Polarized Electrochemiluminescence Biosensing",
-        "abstract": "Herein, a novel chirality matching effect-modulating electrochemiluminescence (CM-ECL) strategy was developed based on the right-hand titanium nanoclusters (D-TiNCs) with a chiral plasmonic metasurface. On the one hand, the D-TiNCs were synthesized via a stereoselective coordination-driven self-assembly strategy, which exhibited excellent circularly polarized electrochemiluminescence (CPECL) properties. On the other hand, the chiral plasmonic metasurface was constructed based on the right-hand gold nanorod vertical array (L-AuNRs-metasurface). The L-AuNRs-metasurface provided strong localized surface plasmon resonance (LSPR) effects and localized electromagnetic fields to provide the main contribution for ECL enhancement. The chirality matching of the plasmonic metasurface and D-TiNCs further enhanced localized electromagnetic fields, which resulted in an additional 15% ECL enhancement. Based on the chiral plasmonic metasurface, the CM-ECL sensor achieved CPECL detection of low-abundance miRNA-181b-5p in extracellular vesicles from gastric cancer ascites with a detection limit as low as 64.10 aM. This research not only provided a new insight into the regulation of chiral optical signal with the LSPR effect and chirality matching strategy but also opened a new pathway for the development of high-performance chiral biosensing platforms.",
-        "authors": [
-          "Liu M",
-          "Wang P",
-          "Li Y",
-          "Ma Q"
-        ],
-        "journal": "Analytical chemistry",
-        "pub_date": "2026-11-18",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.analchem.6c04949",
-        "pdf_url": "",
-        "primary_group": "probe",
-        "cross_groups": [
-          "cas"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 15.75,
-          "cas": 15.75
-        },
-        "total_score": 20.75,
-        "matched_keywords": [
-          "chemiluminescence"
-        ],
-        "zh_subtopics": [
-          "生物/化学发光与余辉成像"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合探针组「生物/化学发光与余辉成像」方向，命中关键技术/靶点：chemiluminescence；同时交叉关联Cas 组。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "作者提出了基于手性等离激元超表面手性匹配效应的圆偏振电化学发光（CPECL）传感策略。通过立体选择性配位自组装合成具有优异CPECL性能的右旋钛纳米簇（D-TiNCs），并与金纳米棒垂直阵列手性等离激元超表面集成：超表面的强局域表面等离激元共振（LSPR）与局域电磁场主导ECL增强，而两者手性匹配进一步增强局域电磁场，带来额外15%的ECL增益，最终对胃癌腹水细胞外囊泡中miRNA-181b-5p实现64.10 aM的CPECL检测。",
-          "innovation": "将立体配位手性纳米簇CPECL发射与手性等离激元超表面“手性匹配电磁场增强”结合，在传统LSPR增强基础上额外解锁手性调控增益维度，提升超低丰度生物标志物检测灵敏度。",
-          "help": "贴合探针组（旷实）“生物/化学发光与余辉成像”方向，提示除修饰发色团本身外，还可引入“LSPR局域场增效+手性圆偏振选通”协同机制抑制杂散背景，助力开发高信噪比细胞外囊泡及复杂样本发光成像探针。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.64898/2026.11.29.770059",
         "pmid": "",
         "doi": "10.64898/2026.11.29.770059",
@@ -2628,6 +2687,56 @@
       }
     ],
     "cas": [
+      {
+        "id": "doi:10.1038/s41592-026-03365-7",
+        "pmid": "43149757",
+        "doi": "10.1038/s41592-026-03365-7",
+        "title": "Directed evolution of an m6A eraser for site-selective epitranscriptome editing",
+        "abstract": "N6-methyladenosine (m6A) is a critical RNA modification, but tools to manipulate it in cells remain limited. Current m6A demethylases (FTO and ALKBH5) exhibit low catalytic efficiencies, hindering their applications in epitranscriptomic research and biotechnology. Here we develop a fluorescence-based directed evolution platform that enables rapid screening of m6A demethylases with enhanced activities. Using this platform, we developed FTO-818, an evolved FTO variant with 13-fold increased catalytic efficiency compared with wild-type FTO. FTO-818 demonstrates enhanced demethylation performance both on biological RNAs in vitro and when overexpressed in human cells. Furthermore, we constructed a targeted m6A editor dCas13b-FTO-818 that achieves site-specific demethylation of m6A from individual messenger RNAs and long noncoding RNA with greater efficiency than the wild-type FTO-based editor. Targeted m6A demethylation by dCas13b-FTO-818 shows more pronounced functional modulations on m6A-mediated processes including RNA stability and alternative splicing. This directed evolution platform and the resulting FTO-818 enzyme expand the toolkit for investigating m6A biology and potentially advancing epitranscriptomic biotechnology.",
+        "authors": [
+          "Wang CH",
+          "Teng C",
+          "Bao JL",
+          "Zhou H"
+        ],
+        "journal": "Nature methods",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41592-026-03365-7",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 23.25
+        },
+        "total_score": 33.25,
+        "matched_keywords": [
+          "directed evolution",
+          "cas13"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution、cas13。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature methods》的论文《Directed evolution of an m6A eraser for site-selective epitranscriptome editing》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：N6-methyladenosine (m6A) is a critical RNA modification, but tools to manipulate it in cells remain limited。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution、cas13 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        }
+      },
       {
         "id": "doi:10.1038/s41586-026-11360-3",
         "pmid": "43127054",
@@ -2828,6 +2937,57 @@
           "innovation": "以“多毒株标准化平行全基因组CRISPR筛选+跨数据集荟萃整合”消除技术批次偏差，将分散的宿主筛选结果统一为可比对的泛毒株依赖资源库，并挖掘出RPRD1B等抗病毒宿主靶标。",
           "help": "契合Cas组CRISPR高通量筛选与病原分子诊断方向：一方面其多条件平行筛选去偏倚设计可为本组Cas文库筛选或活性验证提供质控范式；另一方面图谱中的保守宿主/感染相关节点可启发新型抗病毒分子检测靶标选择。",
           "source": "ai"
+        }
+      },
+      {
+        "id": "doi:10.1038/s41557-026-02279-3",
+        "pmid": "43149766",
+        "doi": "10.1038/s41557-026-02279-3",
+        "title": "Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres",
+        "abstract": "Despite rapid advances in new-to-nature biocatalysis, trimolecular enzymatic reactions generating previously inaccessible molecular entities, particularly those bearing well-defined, congested stereochemical dyads, remain exceedingly rare. Here we report a diastereo- and enantioselective photobiocatalytic three-component radical coupling enabled by cooperative catalysis employing an evolved pyridoxal biocatalyst and a transition-metal photosensitizer. Directed evolution using high-throughput photobiocatalysis furnished two threonine aldolase variants, enabling the stereoselective assembly of contiguous tri- and tetrasubstituted stereocentres as well as vicinal tetrasubstituted stereocentres, a long-standing challenge in stereoselective radical chemistry and asymmetric catalysis. Furthermore, we transformed α-iodoesters, α-iodoamides, α-iodoketones and α-iodonitriles into structurally diverse, densely substituted non-canonical amino-acid derivatives via C-H functionalization with excellent stereocontrol. Leveraging the broad substrate compatibility of engineered pyridoxal biocatalysts, we achieved combinatorial biocatalysis by simultaneously varying all three coupling partners, delivering products with a 98% success rate. Collectively, this diversity-generating multicomponent photobiocatalytic radical coupling afforded a powerful strategy for addressing long-standing challenges in asymmetric catalysis while enabling access to valuable stereochemically complex small molecules for medicinal chemistry.",
+        "authors": [
+          "Hu Q",
+          "Zheng CX",
+          "Mai BK",
+          "Wang TC",
+          "Liu P",
+          "Yang Y"
+        ],
+        "journal": "Nature chemistry",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41557-026-02279-3",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 5.5
+        },
+        "total_score": 15.5,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature chemistry》的论文《Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Despite rapid advances in new-to-nature biocatalysis, trimolecular enzymatic reactions generating previously inaccessible molecular entities, particularly those。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
         }
       },
       {
@@ -3600,120 +3760,6 @@
           "what": "针对单管多靶标RNA的同步高通量检测难题，提出了表面微球固定化一锅法Cas13a检测平台（SurfCas）。该体系将向导RNA（gRNA）与报告RNA共固定于编码微球表面，通过多尺度解析纳米尺度酶动力学、微尺度传质扩散限制及宏观反应参数，在复杂生物基质中实现了灵敏度接近均相体相反应的多重可溶性RNA一锅法荧光解码。",
           "innovation": "突破了均相Cas13a体系因共享反式切割而难以单管区分多个RNA靶标的瓶颈，通过“微球表面局域化固定gRNA+报告分子”实现空间编码的物理隔离，并首次建立了指导固液界面CRISPR传感优化的多尺度定量设计理论框架。",
           "help": "对本组开发多重Cas13a检测与解决界面传质受限极具指导意义：其多尺度动力学-扩散耦合模型可帮助我们定量优化微球/微流控电极表面探针密度与间隔臂长度，避免非特异扩散串扰，实现单管高重数正交RNA传感。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1021/acs.analchem.6c06668",
-        "pmid": "43117243",
-        "doi": "10.1021/acs.analchem.6c06668",
-        "title": "Rapid and Ultrasensitive CRISPR-SERS Biosensing of Circulating Tumor Cell mRNAs for Molecular Metastatic Risk Assessment",
-        "abstract": "Metastatic recurrence remains a major cause of poor prognosis in hepatocellular carcinoma (HCC), yet sensitive molecular assessment of metastatic risk is still limited. Circulating tumor cell (CTC)-derived transcripts offer a direct readout of tumor dissemination programs, but their rapid multiplex analysis remains challenging because of low-input rare-cell samples, low transcript abundance, and handling-associated molecular loss. Here, we report the Flexible LAMP-assisted Raman-CRISPR Engine for CTC mRNA analysis (FLARE-CTC) for multiplex transcript profiling and molecular metastatic risk assessment in HCC. Built on a flexible hierarchical surface-enhanced Raman scattering interface fabricated by a reverse-assembly peel-off transfer process, FLARE-CTC integrated rapid isothermal amplification, CRISPR-Cas12a recognition, and single-stranded DNA linker-mediated Raman-active nanoprobes to establish an anchoring-to-release Raman readout. Following CTC enrichment and on-chip lysis, this design enabled parallel quantification of seven HCC CTC-associated transcripts and β-actin within 30 min at attomolar-level sensitivity. In 58 clinical samples, integrated HCC identity-related transcripts distinguished HCC patients from healthy controls with an AUC of 0.972. Further integration of epithelial-mesenchymal transition- and stemness-associated transcripts generated a metastasis score that assessed metastatic risk with an AUC of 0.892, sensitivity of 0.947, and specificity of 0.857. A two-dimensional risk map combining diagnostic and metastatic scores further visualized patient-level molecular heterogeneity and identified imaging-negative individuals with high-risk molecular profiles. Overall, FLARE-CTC provides a rapid, ultrasensitive, and scalable biosensing strategy for multiplex CTC mRNA analysis and molecular metastatic risk assessment in HCC.",
-        "authors": [
-          "Li H",
-          "Xia R",
-          "Li W",
-          "Han X",
-          "Sun J",
-          "Zhu H"
-        ],
-        "journal": "Analytical chemistry",
-        "pub_date": "2026-12-01",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.analchem.6c06668",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 41.75
-        },
-        "total_score": 46.75,
-        "matched_keywords": [
-          "cas12a",
-          "cas12",
-          "crispr",
-          "biosensing",
-          "lamp",
-          "isothermal amplification"
-        ],
-        "zh_subtopics": [
-          "生物传感/生物传感器",
-          "生物分析/生物检测"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：cas12a、cas12、crispr、biosensing。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对肝细胞癌（HCC）循环肿瘤细胞（CTC）转录本丰度低、多重快速定量与转移评估难的问题，作者构建了柔性表面增强拉曼散射（SERS）芯片分析引擎FLARE-CTC。该平台经反组装剥离转移制备柔性分级SERS基底，整合LAMP等温扩增、CRISPR-Cas12a识别及单链DNA连接臂介导的拉曼探针，形成“锚定-释放”读出机制。经CTC富集与片上裂解后，30分钟内可以aM级灵敏度并行定量7种HCC转录本及β-肌动蛋白；在58例临床样本中，HCC诊断AUC达0.972，联合EMT与干性转录本的转移评分AUC为0.892（灵敏度0.947、特异性0.857），并能识别影像学阴性高危个体。",
-          "innovation": "将柔性分级SERS界面与LAMP-Cas12a“锚定-释放”探针构型集成，克服稀少CTC样本损失及荧光通道有限的瓶颈，实现超灵敏并行液体活检与转移分层。",
-          "help": "紧扣Cas组（雷春阳）“生物传感/生物检测”方向：在开发多重CRISPR-Cas12a诊断平台时，可借鉴其“等温扩增+Cas12a切割单链连接臂释放拉曼探针”的多重信号转导架构，拓展多靶标肿瘤标志物高灵敏联合检测。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1021/acs.analchem.6c06309",
-        "pmid": "43124329",
-        "doi": "10.1021/acs.analchem.6c06309",
-        "title": "A Self-Powered Triboelectric Nanogenerator-Driven Biosensing Platform Integrating Aptamer- or CRISPR-Based Nanohydrogels for Circulating Tumor Biomarker Detection",
-        "abstract": "Effective and specific detection of circulating tumor biomarkers (CTBs) is of great significance for tumor prevention. Herein, we report a self-powered biosensing platform based on a vertical contact separation triboelectric nanogenerator (TENG) for the detection of CTBs. The platform integrates aptamer- or CRISPR-based nanohydrogels as biorecognition elements and incorporates MWCNTs and NiPt NPs for electrical signal modulation, with the TENG serving as a stable, self-sustained voltage signal source. Therefore, the platform enables the specific detection of CTBs through quantitative measurement of voltage differentials generated by the biosensor. This self-powered biosensing platform enables detection of CTCs down to an experimentally distinguishable concentration of 10 cells/mL within the validated concentration range and achieves a statistically calculated miR-21 limit of detection of 4.12 × 10-13 M. Additionally, TENG-generated voltage can be monitored using a commercially available digital multimeter, demonstrating the feasibility of simple voltage observation, while quantitative biomarker analysis was performed using laboratory electrical acquisition equipment. Preliminary matrix-spiking experiments further demonstrate measurable analytical responses in human whole blood and serum. These results establish a proof-of-concept TENG-driven sensing strategy for circulating tumor biomarkers and provide a basis for further development of portable biosensing systems.",
-        "authors": [
-          "Xu L",
-          "Luo C",
-          "Zhang Z",
-          "Liu K",
-          "Liu W",
-          "Liu Y",
-          "Wang F",
-          "Qi D"
-        ],
-        "journal": "Analytical chemistry",
-        "pub_date": "2026-11-25",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.analchem.6c06309",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 19.25,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 40.75
-        },
-        "total_score": 45.75,
-        "matched_keywords": [
-          "crispr",
-          "biosensor",
-          "biosensing",
-          "biomarker detection"
-        ],
-        "zh_subtopics": [
-          "生物传感/生物传感器",
-          "生物分析/生物检测"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：crispr、biosensor、biosensing、biomarker detection。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对循环肿瘤标志物（CTBs）便携式高敏检测需求，作者构建了基于垂直接触-分离模式摩擦纳米发电机（TENG）的自供能生物传感平台。该平台集成适体或CRISPR响应型DNA纳米水凝胶作为分子识别单元，并引入多壁碳纳米管（MWCNTs）和NiPt纳米颗粒调节界面电信号，将靶标识别引起的电压差通过数字万用表或采集设备输出，实现10 cells/mL CTC与4.12×10^-13 M miR-21检测，并在人全血与血清加标中验证响应。",
-          "innovation": "将适体/CRISPR纳米水凝胶的特异性生化识别与MWCNTs/NiPt电学调制及TENG自供能电压源直接集成，在无需外部电源条件下完成肿瘤细胞与核酸标志物的高敏电学定量。",
-          "help": "为细胞组“适体识别与跨尺度信号转导”提供交叉参考，组内基于适体门控或CRISPR响应的细胞膜/外泌体识别水凝胶模块，可探索与自供能微器件耦合，拓展临床全血样本中靶细胞的便携捕获与读出。",
           "source": "ai"
         }
       }
