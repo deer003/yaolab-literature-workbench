@@ -43,6 +43,12 @@ from config import (
     NEGATIVE_KEYWORDS,
     PREPRINT_HINTS,
     PROTEIN_REQUIRED_ANCHORS,
+    RNA_PROBE_APPLICATION_TRIGGERS,
+    RNA_PROBE_CONTEXT_TERMS,
+    RNA_PROBE_DISCOVERY_ENG_TRIGGERS,
+    RNA_PROBE_EXCLUDE_TERMS,
+    RNA_PROBE_FAMILY_TERMS,
+    RNA_PROBE_STRONG_PHRASES,
     SUBGROUPS,
     TIER_A_EXCLUDE,
     TIER_A_JOURNALS,
@@ -213,6 +219,38 @@ def passes_protein_gate(title: str, abstract: str) -> bool:
     return any(_kw_in_text(a, combined) for a in PROTEIN_REQUIRED_ANCHORS)
 
 
+def is_rna_probe_paper(title: str, abstract: str) -> bool:
+    """Detect genuine RNA-as-probe / fluorescent-RNA discovery, engineering, and application work."""
+    combined = f"{title} {abstract}".lower()
+    if any(ex in combined for ex in RNA_PROBE_EXCLUDE_TERMS):
+        unambiguous_overrides = (
+            "fluorogenic rna", "fluorescent rna", "light-up aptamer",
+            "light-up rna", "rhobast", "pepper-binding", "dfhbi",
+        )
+        if not any(ov in combined for ov in unambiguous_overrides):
+            return False
+
+    if any(ph in combined for ph in RNA_PROBE_STRONG_PHRASES):
+        return True
+
+    has_rna = re.search(r"\brna\b", combined) is not None
+    if not has_rna:
+        return False
+
+    matched_family = [t for t in RNA_PROBE_FAMILY_TERMS if _kw_in_text(t, combined)]
+    if not matched_family:
+        return False
+
+    if matched_family == ["rna aptamer"] or all(t in ("rna aptamer", "riboswitch") for t in matched_family):
+        probe_ctx = (
+            "fluorescen", "fluorogen", "fluorophore", "light-up",
+            "biosensor", "sensor", "probe", "imaging", "proximity labeling",
+        )
+        return any(ctx in combined for ctx in probe_ctx)
+
+    return any(ctx in combined for ctx in RNA_PROBE_CONTEXT_TERMS)
+
+
 def reconstruct_openalex_abstract(inv_index: dict[str, list[int]] | None) -> str:
     if not inv_index or not isinstance(inv_index, dict):
         return ""
@@ -228,10 +266,19 @@ def reconstruct_openalex_abstract(inv_index: dict[str, list[int]] | None) -> str
     return clean_whitespace(" ".join(w for _, w in positions))
 
 
-def fetch_pubmed_query(query: str, start_date: str, end_date: str, retmax: int = 35) -> list[dict[str, Any]]:
+def fetch_pubmed_query(
+    query: str,
+    start_date: str,
+    end_date: str,
+    retmax: int = 35,
+    include_pdat: bool = False,
+) -> list[dict[str, Any]]:
     s_pm = start_date.replace("-", "/")
     e_pm = end_date.replace("-", "/")
-    full_term = f"({query}) AND ({s_pm}:{e_pm}[CRDT])"
+    if include_pdat:
+        full_term = f"({query}) AND (({s_pm}:{e_pm}[CRDT]) OR ({s_pm}:{e_pm}[DP]))"
+    else:
+        full_term = f"({query}) AND ({s_pm}:{e_pm}[CRDT])"
     esearch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + urllib.parse.urlencode(
         {
             "db": "pubmed",
@@ -760,6 +807,29 @@ def fetch_all(
                 safe_print("  ! " + msg)
                 source_stats["errors"].append(msg)
 
+        for q in gcfg.get("rna_probe_pubmed_queries", []):
+            try:
+                recs = fetch_pubmed_query(q, start_date, end_date, retmax=30, include_pdat=True)
+                raw_pool.extend(recs)
+                source_stats["pubmed_queries"] += 1
+                time.sleep(0.38)
+            except Exception as exc:
+                msg = f"PubMed RNA-probe error ({gid}): {exc}"
+                safe_print("  ! " + msg)
+                source_stats["errors"].append(msg)
+
+        rna_epmc_q = gcfg.get("rna_probe_epmc_query")
+        if rna_epmc_q:
+            try:
+                recs = fetch_epmc_preprints(rna_epmc_q, start_date, end_date, page_size=20)
+                raw_pool.extend(recs)
+                source_stats["epmc_preprint_queries"] += 1
+                time.sleep(0.3)
+            except Exception as exc:
+                msg = f"EuropePMC RNA-probe error ({gid}): {exc}"
+                safe_print("  ! " + msg)
+                source_stats["errors"].append(msg)
+
         if not openalex_rate_limited:
             for q in gcfg["openalex_queries"]:
                 try:
@@ -830,11 +900,19 @@ def fetch_all(
             if not any(m in f"{title} {abstract}".lower() for m in ("lanmodulin", "uranyl", "rare earth", "protein crystal")):
                 scores["cas"] = max(scores["cas"], scores["protein"] + 2.0)
 
+        rna_probe_hit = is_rna_probe_paper(title, abstract)
+        if rna_probe_hit:
+            scores["probe"] = round(
+                max(scores["probe"] + 6.0, scores["cas"] + 3.0, scores["cell"] + 3.0, 10.0),
+                2,
+            )
+
         tier = classify_journal_tier(rec.get("journal", ""), bool(rec.get("is_preprint")))
         j_prio = journal_priority(tier)
         tier_bonus = {"S": 10.0, "A": 5.0, "preprint": 0.5, "standard": 0.0}[tier]
 
         ts = rec.get("tracked_scholar")
+        is_probe_rna_focus = False
         if rec.get("force_group") == "cas" and ts:
             primary_gid = "cas"
             primary_score = max(scores["cas"], scores["protein"], 8.0) + 12.0
@@ -872,6 +950,19 @@ def fetch_all(
 
             primary_cfg = SUBGROUPS[primary_gid]
             subtopics = infer_subtopics(title, abstract, primary_cfg)
+            if primary_gid == "probe" and rna_probe_hit:
+                is_probe_rna_focus = True
+                combined_low = f"{title} {abstract}".lower()
+                rna_subs: list[str] = []
+                if any(trg in combined_low for trg in RNA_PROBE_DISCOVERY_ENG_TRIGGERS):
+                    rna_subs.append("荧光RNA发现与改造")
+                if any(trg in combined_low for trg in RNA_PROBE_APPLICATION_TRIGGERS):
+                    rna_subs.append("荧光RNA/RNA探针应用")
+                if not rna_subs:
+                    rna_subs = ["荧光RNA发现与改造"]
+                merged_subs = list(dict.fromkeys(rna_subs + [s for s in subtopics if s != "探针组核心相关"]))
+                subtopics = merged_subs[:3]
+
             matched_kws = matched_map[primary_gid][:8]
             zh_reason = build_zh_reason(
                 primary_cfg,
@@ -880,6 +971,8 @@ def fetch_all(
                 cross_names,
                 tier,
             )
+            if is_probe_rna_focus:
+                zh_reason = f"【RNA探针/荧光RNA专项】{zh_reason}"
 
         enriched = {
             **rec,
@@ -893,37 +986,42 @@ def fetch_all(
             "journal_tier": tier,
             "journal_priority": j_prio,
             "journal_tier_label": tier_label_zh(tier),
+            "rna_probe_focus": is_probe_rna_focus,
         }
         buckets[primary_gid].append(enriched)
 
     # Sort each bucket with priority journals first (CNS/JACS/Angew -> ACS/Polymer/Top -> Preprint -> Standard)
+    def _bucket_sort_key(item: dict[str, Any]) -> tuple[float, float, str]:
+        jp = item["journal_priority"]
+        if item.get("tracked_scholar"):
+            eff = 4.5 if jp >= 4 else 3.5
+        elif item.get("rna_probe_focus"):
+            if jp >= 4:
+                eff = 4.3
+            elif jp == 3:
+                eff = 3.3
+            elif jp == 2:
+                eff = 2.5
+            else:
+                eff = 1.5
+        else:
+            eff = float(jp)
+        return (eff, item["total_score"], item.get("pub_date", ""))
+
     groups_payload: dict[str, list[dict[str, Any]]] = {}
     counts: dict[str, int] = {}
     for gid in SUBGROUPS:
-        sorted_items = sorted(
-            buckets[gid],
-            key=lambda x: (
-                4.5 if (x.get("tracked_scholar") and x["journal_priority"] >= 4)
-                else (3.5 if x.get("tracked_scholar") else x["journal_priority"]),
-                x["total_score"],
-                x.get("pub_date", ""),
-            ),
-            reverse=True,
-        )
+        sorted_items = sorted(buckets[gid], key=_bucket_sort_key, reverse=True)
         if gid == "cas":
             scholar_items = [x for x in sorted_items if x.get("tracked_scholar")][:10]
             scholar_ids = {x["id"] for x in scholar_items}
             other_items = [x for x in sorted_items if x["id"] not in scholar_ids]
-            items = sorted(
-                (scholar_items + other_items)[:max_per_group],
-                key=lambda x: (
-                    4.5 if (x.get("tracked_scholar") and x["journal_priority"] >= 4)
-                    else (3.5 if x.get("tracked_scholar") else x["journal_priority"]),
-                    x["total_score"],
-                    x.get("pub_date", ""),
-                ),
-                reverse=True,
-            )
+            items = sorted((scholar_items + other_items)[:max_per_group], key=_bucket_sort_key, reverse=True)
+        elif gid == "probe":
+            rna_items = [x for x in sorted_items if x.get("rna_probe_focus")][:8]
+            rna_ids = {x["id"] for x in rna_items}
+            other_items = [x for x in sorted_items if x["id"] not in rna_ids]
+            items = sorted((rna_items + other_items)[:max_per_group], key=_bucket_sort_key, reverse=True)
         else:
             items = sorted_items[:max_per_group]
         groups_payload[gid] = items

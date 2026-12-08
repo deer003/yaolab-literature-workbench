@@ -341,6 +341,12 @@
     if (paper.tracked_scholar) {
       return base >= 4 ? 4.5 : Math.max(base, 3.5);
     }
+    if (paper.rna_probe_focus) {
+      if (base >= 4) return 4.3;
+      if (base >= 3) return 3.3;
+      if (base >= 2) return 2.5;
+      return 1.5;
+    }
     return base;
   }
 
@@ -546,6 +552,9 @@
     const scholarBadge = ts
       ? `<span class="tag-scholar">学者追踪 · ${escapeHtml(ts.name_zh)}${ts.name_en && ts.name_en !== ts.name_zh ? "/" + escapeHtml(ts.name_en) : ""} (${escapeHtml(ts.line)}·${escapeHtml(ts.role)})</span>`
       : "";
+    const rnaProbeBadge = paper.rna_probe_focus
+      ? `<span class="tag-rna-probe">RNA探针专项</span>`
+      : "";
 
     return `
       <article class="paper-card ${isRead ? "is-read" : ""}" data-paper-id="${escapeHtml(paper.id)}">
@@ -562,6 +571,7 @@
         <div class="paper-footer">
           <div class="paper-tags">
             ${scholarBadge}
+            ${rnaProbeBadge}
             ${subTags}
             ${crossBadges}
           </div>
@@ -606,11 +616,15 @@
     const scholarHeaderBadge = ts
       ? `<span class="tag-scholar">学者追踪 · ${escapeHtml(ts.name_zh)} (${escapeHtml(ts.line)}·${escapeHtml(ts.role)})</span>`
       : "";
+    const rnaHeaderBadge = paper.rna_probe_focus
+      ? `<span class="tag-rna-probe">RNA探针专项</span>`
+      : "";
 
     els.drawerMetaBadges.innerHTML = `
       <span class="tier-badge tier-${paper.journal_tier || "standard"}">${escapeHtml(paper.journal_tier_label)}</span>
       <span class="pi-badge" style="color:${cfg.accent}">${escapeHtml(cfg.name)}</span>
       ${scholarHeaderBadge}
+      ${rnaHeaderBadge}
       <span class="pub-date">${escapeHtml(paper.pub_date)}</span>
     `;
 

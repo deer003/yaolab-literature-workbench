@@ -221,47 +221,79 @@ SUBGROUPS = {
         "pi": "旷实",
         "accent": "#059669",
         "accent_soft": "#ECFDF5",
-        "tagline": "荧光RNA适配体 · 活细胞/超分辨成像 · 生物发光与多模态探针",
+        "tagline": "荧光RNA发现/改造/创新应用 · RNA探针与传感 · 活细胞/超分辨及发光探针",
         "positioning": (
-            "以化学生物学分子探针与点亮型荧光 RNA 适配体（Light-up Fluorescent RNA Aptamers）"
-            "为双核心，打通从染料生色团设计、RNA 适配体晶体结构解析与 SELEX 筛选，"
-            "到活细胞 RNA 超分辨成像、RNA 相分离无膜细胞器、Aβ 斑块多模态成像与生物/化学发光成像的完整链条。"
+            "以「RNA 作为探针」（新型荧光 RNA 发现、荧光 RNA 及其配体理性改造、荧光 RNA 与 RNA 探针创新应用）"
+            "与化学生物学分子探针为双核心，打通从 SELEX 筛选、荧光 RNA-生色团复合物结构解析、配体氢键与修饰核苷适配，"
+            "到活细胞/超分辨 RNA 成像、RhoBAST-ID 邻近标记、基因编码 RNA 生物传感、RNA 相分离无膜细胞器与生物/化学发光成像的完整链条。"
         ),
         "sub_directions": [
-            "荧光 RNA/DNA 适配体与活细胞 RNA 成像（Pepper / RhoBAST / Squash / Clivia）",
-            "RNA 相分离与人工无膜亚细胞器（RNA condensates）",
-            "近红外/AIE/分子转子染料与多模态探针（Aβ 斑块 / 糖 RNA / 超分辨 SMLM）",
-            "生物发光、化学发光与余辉成像（Luciferin / CFz / 二氧杂环丁烷）",
+            "新型荧光 RNA 的发现与结构解析（Light-up RNA / FLAPs / SELEX / 荧光RNA-生色团复合物）",
+            "荧光 RNA 的理性改造与化学适配（配体氢键工程 / 修饰核苷 m1Ψ 适配 / 亮度与光稳定性优化 / 镜像 L-RNA）",
+            "荧光 RNA 与 RNA 探针的创新应用（活细胞/超分辨成像 / RhoBAST-ID 邻近标记 / 基因编码 RNA 生物传感与核糖开关探针）",
+            "RNA 相分离、无膜细胞器与近红外/超分辨/生物化学发光多模态探针",
         ],
         "core_tools": [
-            "Fluorogenic RNA Aptamer", "Pepper / RhoBAST / Broccoli",
+            "Light-up RNA (FLAPs)", "Pepper / RhoBAST / Clivia / Squash",
+            "RNA-based Biosensor", "SELEX & 荧光RNA改造",
             "SMLM / STED 超分辨", "AIE / 分子转子", "Bioluminescence / Afterglow",
-            "SELEX", "QMFluor / Aβ 探针",
         ],
         "benchmark_labs": [
-            "Samie Jaffrey", "Andres Jäschke", "Michael Z. Lin",
-            "Doron Shabat", "Matthew Disney", "Robert Singer", "张凡", "李乐乐",
+            "Samie Jaffrey", "Andres Jäschke", "杨弋", "Ming Hammond",
+            "Peter Unrau", "Michael Z. Lin", "Doron Shabat", "张凡", "李乐乐",
         ],
         "pubmed_queries": [
             f'(("fluorescent RNA"[Title/Abstract] OR "fluorogenic"[Title/Abstract] OR "RNA aptamer"[Title/Abstract] OR "RNA imaging"[Title/Abstract] OR "RNA condensate"[Title/Abstract] OR "phase separation"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "fluorescence"[Title/Abstract] OR "live cell"[Title/Abstract] OR "condensate"[Title/Abstract] OR "probe"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
             f'(("bioluminescence"[Title/Abstract] OR "chemiluminescence"[Title/Abstract] OR "afterglow"[Title/Abstract] OR "fluorescent probe"[Title/Abstract] OR "near-infrared"[Title/Abstract] OR "super-resolution"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "probe"[Title/Abstract] OR "sensor"[Title/Abstract] OR "amyloid"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
+        "rna_probe_pubmed_queries": [
+            f'(("fluorescent RNA"[Title/Abstract] OR "fluorogenic RNA"[Title/Abstract] OR "light-up RNA"[Title/Abstract] OR "light-up aptamer"[Title/Abstract] OR "fluorogen-activating"[Title/Abstract] OR "fluorogenic aptamer"[Title/Abstract] OR "RNA-based biosensor"[Title/Abstract] OR "RNA-based sensor"[Title/Abstract] OR "RNA biosensor"[Title/Abstract] OR "RNA-based probe"[Title/Abstract] OR "fluorescent RNA probe"[Title/Abstract] OR "RNA probe"[Title/Abstract] OR "L-RNA sensor"[Title/Abstract] OR "RNA mimic"[Title/Abstract] OR "RhoBAST"[Title/Abstract] OR "DFHBI"[Title/Abstract] OR "DFHO"[Title/Abstract] OR "TO1-biotin"[Title/Abstract] OR "o-Coral"[Title/Abstract] OR "tDeg"[Title/Abstract] OR "Clivia"[Title/Abstract] OR "SiRA"[Title/Abstract] OR "Pepper"[Title/Abstract] OR "Broccoli"[Title/Abstract] OR "Spinach"[Title/Abstract] OR "Mango"[Title/Abstract] OR "Squash"[Title/Abstract] OR "Beetroot"[Title/Abstract] OR "Okra"[Title/Abstract] OR "RNA aptamer"[Title/Abstract] OR "riboswitch"[Title/Abstract] OR "FLAP"[Title/Abstract]) AND ("RNA"[Title/Abstract] AND ("fluorescen*"[Title/Abstract] OR "fluorogen*"[Title/Abstract] OR "fluorophore*"[Title/Abstract] OR "aptamer"[Title/Abstract] OR "biosensor"[Title/Abstract] OR "imaging"[Title/Abstract] OR "probe"[Title/Abstract] OR "SELEX"[Title/Abstract] OR "live-cell"[Title/Abstract] OR "live cell"[Title/Abstract] OR "proximity labeling"[Title/Abstract] OR "light-up"[Title/Abstract]))) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+        ],
+        "rna_probe_epmc_query": (
+            'SRC:PPR AND ("fluorescent RNA" OR "fluorogenic RNA" OR "light-up RNA" OR "light-up aptamer" OR '
+            '"fluorogenic aptamer" OR "fluorogen-activating" OR "RNA-based biosensor" OR "RNA biosensor" OR '
+            '"RNA-based probe" OR "fluorescent RNA probe" OR "L-RNA sensor" OR "RhoBAST" OR "DFHBI" OR '
+            '"DFHO" OR "TO1-biotin" OR "o-Coral" OR '
+            '("RNA" AND ("RNA aptamer" OR "riboswitch" OR "Broccoli" OR "Spinach" OR "Mango" OR '
+            '"Pepper" OR "Clivia" OR "Squash" OR "Beetroot" OR "Okra" OR "SiRA") AND '
+            '("fluorogenic" OR "fluorophore" OR "fluorogen" OR "light-up" OR "biosensor" OR '
+            '"proximity labeling" OR "live-cell RNA" OR "RNA imaging")))'
+        ),
         "openalex_queries": [
             "fluorogenic RNA aptamer",
+            "fluorescent RNA biosensor",
             "bioluminescence afterglow probe",
         ],
         "epmc_preprint_query": 'SRC:PPR AND ("fluorescent RNA" OR "fluorogenic" OR "RNA aptamer" OR "RNA condensate" OR "bioluminescence" OR "chemiluminescence" OR "afterglow" OR "near-infrared" OR "fluorescent probe")',
         "keywords": {
-            "fluorescent rna": 5.0,
-            "fluorogenic rna": 5.5,
-            "rna aptamer": 4.5,
-            "rna imaging": 4.5,
-            "rhobast": 5.5,
-            "broccoli": 4.0,
-            "spinach": 3.5,
-            "pepper": 3.5,
-            "squash": 4.0,
-            "clivia": 5.0,
+            "fluorescent rna": 6.0,
+            "fluorogenic rna": 6.5,
+            "light-up rna": 6.5,
+            "light-up aptamer": 6.5,
+            "fluorogenic aptamer": 6.5,
+            "fluorogen-activating": 6.5,
+            "fluorescent rna probe": 6.5,
+            "rna-based biosensor": 6.0,
+            "rna-based sensor": 5.5,
+            "rna biosensor": 6.0,
+            "rna-based probe": 6.0,
+            "rna probe": 5.0,
+            "l-rna sensor": 6.0,
+            "rna aptamer": 5.0,
+            "rna imaging": 5.0,
+            "rna mimic": 5.0,
+            "rhobast": 6.5,
+            "rhobast-id": 7.0,
+            "pepper-binding": 6.5,
+            "dfhbi": 6.0,
+            "dfho": 5.5,
+            "to1-biotin": 6.0,
+            "o-coral": 6.0,
+            "clivia": 5.5,
+            "sira": 5.0,
+            "fluorogen": 4.5,
+            "riboswitch": 4.5,
+            "n1-methylpseudouridine": 3.0,
             "fluorogenic": 4.0,
             "bioluminescence": 4.0,
             "chemiluminescence": 4.5,
@@ -285,7 +317,6 @@ SUBGROUPS = {
             "rhodamine": 3.5,
         },
         "subtopic_rules": [
-            ("荧光RNA适配体/RNA成像", ["fluorescent rna", "fluorogenic rna", "rna aptamer", "rna imaging", "rhobast", "broccoli", "pepper", "squash", "clivia", "glycorna", "selex"]),
             ("RNA相分离/无膜细胞器", ["phase separation", "rna condensate", "membraneless"]),
             ("生物/化学发光与余辉成像", ["bioluminescence", "chemiluminescence", "afterglow", "luciferin"]),
             ("近红外/超分辨与分子探针", ["fluorescent probe", "near-infrared", "nir-ii", "aie", "aggregation-induced emission", "molecular rotor", "amyloid", "super-resolution", "smlm", "sted", "rhodamine"]),
@@ -502,6 +533,70 @@ PROTEIN_REQUIRED_ANCHORS = (
     "protein", "peptide", "enzyme", "lanmodulin", "binder", "antibody",
     "nanobody", "rfdiffusion", "rosettafold", "proteinmpnn", "alphafold",
     "luciferase", "de novo", "metalloprotein", "uranyl", "crystal",
+)
+
+# RNA-as-probe specialization rules for 探针组
+RNA_PROBE_STRONG_PHRASES = (
+    "fluorescent rna",
+    "fluorogenic rna",
+    "light-up rna",
+    "light-up aptamer",
+    "fluorogenic aptamer",
+    "fluorogen-activating",
+    "fluorescent rna probe",
+    "rna-based fluorescent",
+    "rna-based biosensor",
+    "rna-based sensor",
+    "rna biosensor",
+    "rna-based probe",
+    "l-rna sensor",
+    "rhobast",
+    "pepper-binding",
+    "dfhbi",
+    "dfho",
+    "to1-biotin",
+    "o-coral",
+    "rna mimic of gfp",
+    "rna mimic",
+)
+
+RNA_PROBE_FAMILY_TERMS = (
+    "pepper", "broccoli", "spinach", "mango", "squash", "clivia",
+    "beetroot", "okra", "sira", "flap", "chili", "dir2s",
+    "corn", "lettuce", "riboswitch", "rna aptamer", "rna probe",
+)
+
+RNA_PROBE_CONTEXT_TERMS = (
+    "fluorescen", "fluorogen", "fluorophore", "light-up", "biosensor",
+    "sensor", "probe", "imaging", "selex", "proximity labeling",
+    "live-cell", "live cell", "split", "allosteric",
+    "n1-methylpseudouridine", "nucleoside", "hydrogen-bonding",
+    "quantum yield", "photostability",
+)
+
+RNA_PROBE_EXCLUDE_TERMS = (
+    "cultivar", "drought", "photosynth", "chlorophyll",
+    "nonphotochemical quenching", "rig-i", "mda5", "tlr3",
+    "pyroptosis", "coronavirus replication", "innate immune",
+    "interferon", "soil", "crop", "fruit", "vegetable", "radiotherapy",
+)
+
+RNA_PROBE_DISCOVERY_ENG_TRIGGERS = (
+    "discover", "novel", "new ", "selex", "in vitro selection",
+    "structure-guided", "crystal structure", "cryo-em", "engineer",
+    "adaptation", "modif", "mutagenesis", "directed evolution",
+    "design", "fluorophore", "fluorogen", "hydrogen-bonding",
+    "n1-methylpseudouridine", "nucleoside", "brightness",
+    "photostability", "quantum yield", "rational", "optimize",
+    "virtual scientist", "de novo",
+)
+
+RNA_PROBE_APPLICATION_TRIGGERS = (
+    "proximity labeling", "rhobast-id", "imaging", "live-cell", "live cell",
+    "single-molecule", "super-resolution", "biosensor", "sensor",
+    "detection", "sensing", "probe", "multiplexed", "tracking",
+    "intracellular", "endogenous", "cell-free", "in vivo",
+    "metabolite", "diagnostics", "cascade-activatable",
 )
 
 # Journal tier matching (normalized lowercase without trailing parentheticals or subtitles)
