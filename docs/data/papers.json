@@ -2,27 +2,25 @@
   "meta": {
     "lab": "YAO LAB",
     "title": "YAO LAB 文献情报工作台",
-    "updated_at": "2026-12-06 17:33:31",
-    "window_start": "2026-11-29",
-    "window_end": "2026-12-06",
-    "total_raw": 166,
-    "total_unique": 148,
-    "total_selected": 68,
+    "updated_at": "2026-12-08 09:33:04",
+    "window_start": "2026-12-01",
+    "window_end": "2026-12-07",
+    "total_raw": 220,
+    "total_unique": 196,
+    "total_selected": 67,
     "counts": {
       "cell": 15,
-      "protein": 13,
+      "protein": 12,
       "probe": 20,
       "cas": 20
     },
     "source_stats": {
       "pubmed_queries": 9,
       "epmc_preprint_queries": 4,
-      "openalex_queries": 0,
+      "openalex_queries": 8,
       "cas_scholar_hits": 1,
-      "openalex_rate_limited": true,
-      "errors": [
-        "OpenAlex error (cell): HTTP 429 rate-limited for https://api.openalex.org/works?filter=from_publication_date%3A2026-11-29%2Cto_publication_date%3A202"
-      ]
+      "openalex_rate_limited": false,
+      "errors": []
     }
   },
   "subgroups": {
@@ -187,8 +185,8 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/jacs.6c17282",
         "pdf_url": "",
@@ -351,11 +349,11 @@
           "journal article",
           "research support, non-u.s. gov't"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1038/s41467-026-79496-4",
-        "pdf_url": "",
+        "pdf_url": "https://www.nature.com/articles/s41467-026-79496-4.pdf",
         "primary_group": "cell",
         "cross_groups": [],
         "scores": {
@@ -958,6 +956,57 @@
     ],
     "protein": [
       {
+        "id": "doi:10.1038/s41467-026-80023-8",
+        "pmid": "",
+        "doi": "10.1038/s41467-026-80023-8",
+        "title": "Powering next-generation synthetic biology by de novo protein design",
+        "abstract": "Synthetic biology is moving beyond the repurposing and reconfiguration of natural components toward the design and construction of programmable biological systems from first principles. De novo protein design supports this transition by enabling proteins with defined structures and functions. Here, we propose a hierarchical framework in which designed proteins function across input, processing, actuator, and infrastructure layers, mediating molecular recognition, signal processing, cellular control, and spatial organization. This framework organizes designed proteins by system-level role and connectivity, clarifying their integration into cellular information processing and architecture. We review advances, design principles, and challenges in reliability, validation, and system-level integration.",
+        "authors": [
+          "Zhendong Li",
+          "Dacheng Ma",
+          "Rodrigo Ledesma‐Amaro",
+          "Jian Chen",
+          "Xueqin Lv",
+          "Long Liu"
+        ],
+        "journal": "Nature Communications",
+        "pub_date": "2026-12-06",
+        "pub_types": [],
+        "oa_type": "article",
+        "source": "OpenAlex",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41467-026-80023-8",
+        "pdf_url": "https://doi.org/10.1038/s41467-026-80023-8",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 33.25,
+          "probe": 0.0,
+          "cas": 31.5
+        },
+        "total_score": 43.25,
+        "matched_keywords": [
+          "de novo protein",
+          "protein design"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：de novo protein、protein design；同时交叉关联Cas 组。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "zh_summary": {
+          "what": "针对合成生物学从改造天然元件向第一性原理构建可编程系统转型的需求，作者提出基于从头设计蛋白的四层级架构，将其分为输入、处理、执行器和基础设施层，分别介导分子识别、信号处理、细胞调控与空间组织，并系统梳理了设计原则及在可靠性、实验验证与系统集成方面的挑战。",
+          "innovation": "跳出孤立单体优化视角，首次以“输入—处理—执行—基础设施”层级框架按系统角色与连接关系组织从头设计蛋白，明确其在细胞信息处理与空间架构中的集成路径。",
+          "help": "对蛋白组（黄燕）“AI从头设计/配体结合”及蛋白自组装具顶层启发：依托RFdiffusion/ProteinMPNN设计小分子结合蛋白、从头酶或蛋白晶格时，可按该四层框架将识别模块与下游调控或空间组装耦合，并强化可靠性验证。",
+          "source": "ai"
+        }
+      },
+      {
         "id": "doi:10.1126/sciadv.ady1529",
         "pmid": "43124186",
         "doi": "10.1126/sciadv.ady1529",
@@ -978,11 +1027,11 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1126/sciadv.ady1529",
-        "pdf_url": "",
+        "pdf_url": "https://www.science.org/doi/pdf/10.1126/sciadv.ady1529?download=true",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -1009,58 +1058,6 @@
           "what": "研制高Q值（>5,000、密度>100万点/cm²）纳米光子天线阵列与声学皮升打印联用的高通量筛选平台HT-NaBS（打印速率达25,000滴/秒）。通过并行空间光谱成像，在30分钟内对SARS-CoV-2、流感及H5N1、西妥昔单抗样本完成亚皮摩尔（subpicomolar）无标记检测、动力学测定及表位分箱。",
           "innovation": "将高Q值纳米光子超表面超高灵敏度与皮升级高速声学微阵列修饰结合，突破传统SPR/BLI通量低、耗样大的瓶颈，实现极低样本消耗下的高通量无标记结合动力学解析。",
           "help": "蛋白组筛选AI设计的大量配体结合蛋白与重组酶突变体时，FPLC纯化后样品量往往有限且BLI/SPR通量受限；该微阵列无标记动力学读取架构为实验室微量化互作表征提供升级思路。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1038/s41467-026-79191-4",
-        "pmid": "43113686",
-        "doi": "10.1038/s41467-026-79191-4",
-        "title": "IDPForge: deep learning of proteins with global and local regions of disorder",
-        "abstract": "Although machine learning has transformed protein structure prediction of folded protein ground states with remarkable accuracy, intrinsically disordered proteins and regions (IDPs/IDRs) are defined by diverse and dynamical structural ensembles that are predicted with low confidence by algorithms such as AlphaFold and RoseTTAFold. We present a machine learning method, IDPForge (Intrinsically Disordered Protein, FOlded and disordered Region GEnerator), that exploits a transformer protein language diffusion model to create all-atom IDP ensembles and IDR ensembles that maintains the folded domains. IDPForge does not require sequence-specific training, back transformations from coarse-grained representations, nor ensemble reweighting. The created IDP/IDR conformational ensembles show good agreement with both NMR and SAXS solution experimental data, and options for biasing with experimental restraints are available if desired. IDPForge with these diverse capabilities facilitates integrative and structural studies for proteins that contain intrinsic disorder, and is available as an open source resource for general use.",
-        "authors": [
-          "De Castro S",
-          "Zhang O",
-          "Liu ZH",
-          "Forman-Kay JD",
-          "Head-Gordon T"
-        ],
-        "journal": "Nature communications",
-        "pub_date": "2026-10-30",
-        "pub_types": [
-          "journal article",
-          "research support, non-u.s. gov't",
-          "research support, n.i.h., extramural"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1038/s41467-026-79191-4",
-        "pdf_url": "",
-        "primary_group": "protein",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 7.5,
-          "probe": 0.0,
-          "cas": 0.0
-        },
-        "total_score": 17.5,
-        "matched_keywords": [
-          "rosettafold",
-          "alphafold"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：rosettafold、alphafold。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "zh_summary": {
-          "what": "针对AlphaFold与RoseTTAFold等静态结构预测算法在固有无序蛋白及无序区（IDPs/IDRs）构象预测中置信度低、难以反映动态构象系综的瓶颈，研究团队开发了开源深度学习方法IDPForge。该模型基于Transformer蛋白语言扩散模型，能够在保持折叠结构域完整性的同时直接生成全原子尺度的IDP与IDR动态构象系综，无需针对特定序列重新训练、粗粒化反演或后验系综重加权；所生成系综与核磁共振（NMR）及小角X射线散射（SAXS）溶液实验数据高度吻合，并支持引入实验约束进行定向偏置采样。",
-          "innovation": "将蛋白语言扩散模型引入全原子动态构象系综生成，摆脱了对粗粒化映射及传统分子动力学重加权的依赖，首次在统一生成框架下实现折叠域稳定维持与无序区全原子高保真系综采样及实验约束融合。",
-          "help": "契合蛋白组（黄燕）“AI从头设计/配体结合”方向：在设计含柔性连接肽、环区或部分无序结合域的功能蛋白时，可利用IDPForge直接预测全原子构象分布并结合SAXS/NMR数据评估柔性区对配体结合口袋稳定性与可及性的影响。",
           "source": "ai"
         }
       },
@@ -1172,54 +1169,6 @@
         }
       },
       {
-        "id": "doi:10.1093/nar/gkag1233",
-        "pmid": "43107693",
-        "doi": "10.1093/nar/gkag1233",
-        "title": "SCOPe: updates to the Structural Classification of Proteins-extended knowledgebase for agent-assisted research",
-        "abstract": "The Structural Classification of Proteins-extended (SCOPe, https://scop.berkeley.edu) knowledgebase provides curated annotations of structural and evolutionary relationships among proteins, together with resources for analyzing their structures and sequences. Rapid adoption of artificial intelligence in scientific research suggests that agents powered by generative AI will soon be the vehicles for most biological research. We have therefore developed interfaces that enable agents to retrieve and interpret SCOPe evidence: an OpenAPI-compliant REST API, a Model Context Protocol server, and two installable agent skills. These resources connect research questions to SCOPe classifications, sequence alignments, structural confidence, and relevant caveats, supporting evidence-based hypotheses that researchers can inspect. We also newly provide sequence and structure comparisons between SCOPe domains and human AlphaFold models, and interfaces for investigating unclassified structures from the Protein Data Bank (PDB). Our latest periodic update, SCOPe 2.08-2026-08-16, formally classifies 117 189 PDB entries into 382 349 domains, and also annotates sequence and structural similarities between these domains and an additional 127 156 PDB entries and 23 391 human AlphaFold models.",
-        "authors": [
-          "Chandonia JM",
-          "Akelyan M",
-          "Brenner SE"
-        ],
-        "journal": "Nucleic acids research",
-        "pub_date": "2026-11-28",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1093/nar/gkag1233",
-        "pdf_url": "",
-        "primary_group": "protein",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 5.2,
-          "probe": 0.0,
-          "cas": 0.0
-        },
-        "total_score": 10.2,
-        "matched_keywords": [
-          "alphafold",
-          "generative"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：alphafold、generative。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "zh_summary": {
-          "what": "针对生成式AI智能体日益成为生物科学研究重要载体的趋势，结构分类知识库SCOPe发布面向智能体协同研究的重大更新（SCOPe 2.08-2026-08-16）。新版正式将117,189个PDB结构条目归类为382,349个结构域，并补充标注了其与另外127,156个PDB条目及23,391个人类AlphaFold模型之间的序列与结构相似性；同时推出符合OpenAPI规范的REST API、模型上下文协议（MCP）服务器及两套可安装智能体技能，支持AI智能体直接检索并解读SCOPe分类、序列比对、结构置信度及未归类PDB结构。",
-          "innovation": "率先将权威蛋白质结构演化分类库改造为机器与智能体友好的知识基础设施，通过标准化MCP服务与Agent技能把人工策展的结构域层级关系、置信度边界与未分类结构探索流程直接接入自动化科研推理链路。",
-          "help": "紧密服务蛋白组（黄燕）“AI从头设计/配体结合”的自动化管线建设：在开展新骨架检索、同源结构域比对或验证从头设计蛋白是否落入已知折叠空间时，可直接将SCOPe MCP接口接入实验室AI分析流程，自动获取可溯源的结构演化与AlphaFold模型比对依据。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.64898/2026.11.30.770255",
         "pmid": "",
         "doi": "10.64898/2026.11.30.770255",
@@ -1241,10 +1190,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.11.30.770255",
-        "pdf_url": "",
+        "pdf_url": "https://doi.org/10.64898/2026.11.30.770255",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -1277,53 +1226,49 @@
         }
       },
       {
-        "id": "doi:10.64898/2026.11.26.769080",
+        "id": "doi:10.26434/chemrxiv.15013201/v1",
         "pmid": "",
-        "doi": "10.64898/2026.11.26.769080",
-        "title": "Generalizable strategy for designing helical binders rigidly fused to large protein cages with disulfide bonds",
-        "abstract": "Self-assembling protein cages are versatile scaffolds for multivalent antigen presentation and single-particle cryogenic electron microscopy (cryoEM) of small proteins, yet adapting genetic fusions to diverse targets typically demands extensive construct-specific optimization. Here, we establish a modular display platform coupling de novo -designed α-helical binders to the trimeric subunit of two icosahedral protein nanoparticle cages: I53-50 and pyruvate dehydrogenase complex (PDC) E2p core. Using the 16 kDa first bromodomain of bromodomain-containing protein 4 (BRD4-BD1), a therapeutically relevant epigenetic target below the practical size limit for single-particle cryoEM, as proof-of-concept cargo, we generated and screened binder candidates in silico and in vitro , identifying a soluble binder with a steady-state dissociation constant ( K d ) of 13 ± 8 µM. Although continuous N-terminal α-helical fusion permitted high-yield assembly of 60-copy I53-50 and PDC E2p nanoparticles, cryoEM reconstructions revealed high core resolution (2.34 Å and 2.97 Å, respectively) alongside poorly resolved binder density caused by lever-arm amplification of small angular fluctuations at the fusion junction. PDC constructs were additionally limited by poor solubility, and subsequent work used I53-50 alone. To rigidify the interface, we engineered an inter-domain disulfide bond (C104–C213) across the junction and redesigned neighboring residues using ProteinMPNN. Molecular dynamics simulations indicated that disulfide stapling suppressed interfacial fluctuations, and cryoEM resolved the four-helix bundle binder at 3.2 Å and the BRD4-BD1-bound complex at 3.7 Å (3.0–4.0 Å local resolution). Combining target-specific helical binders with a reversible disulfide staple provides a plug-and-play architecture adaptable to cellular cryogenic electron tomography, redox-responsive drug delivery, and vaccine design.",
+        "doi": "10.26434/chemrxiv.15013201/v1",
+        "title": "Beyond ipSAE and RMSD: A Zero-Fitting Directional Rank Aggregation Framework for Within-Target Head Screening in De Novo Protein Design",
+        "abstract": "De novo binder campaigns now return candidate lists that far exceed any experimental budget, so the outcome of a campaign is determined less by the number of designs generated than by the small subset selected for synthesis. Selection is typically guided by a single interface score, and the head of the ranking, which is the only part of it that is acted upon, is seldom judged against the largest value that the score can attain. Such scores were built to detect interaction and to assess structural plausibility, and neither quantity is affinity. Here we describe zero-fit directional rank aggregation (ZF-DRA), a fixed-weight composite of three interface descriptors, namely the target-to-binder ipSAE quantile, an interface-compactness term and the worst-run native contact fraction, and compare it with mean ipSAE, mean interface RMSD and the ipSAE quantileused in our pipeline,on 238 de novo designs across nine targets carrying quantitative binding constants. We further examine interface compactness in 1,557 antibody-antigen complexes from a public structural database. Because each target contributes only two to five positives, the largest attainable precision falls from 1.000 at rank one to 0.166 at rank twenty. Against the incumbent quantile ZF-DRA raises the area under the precision-recall curve from 0.422 to 0.586 and precision at rank one from 0.222 to 0.778, or 78% of the attainable enrichment at that rank, and the ordering is preserved under an independent measurement from a second vendor. ZF-DRA ranks designs within an already-bound population rather than discriminating binders from non-binders, and weights fixed a priori outperform weights fitted on the same data.",
         "authors": [
-          "Aguirre R",
-          "Zhu H",
-          "Schurr T",
-          "Damoiseaux R",
-          "Zhou ZH"
+          "Le Yu"
         ],
-        "journal": "bioRxiv",
-        "pub_date": "2026-11-30",
-        "pub_types": [
-          "preprint"
-        ],
+        "journal": "ChemRxiv",
+        "pub_date": "2026-12-02",
+        "pub_types": [],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "OpenAlex",
         "is_preprint": true,
-        "url": "https://doi.org/10.64898/2026.11.26.769080",
-        "pdf_url": "",
+        "url": "https://doi.org/10.26434/chemrxiv.15013201/v1",
+        "pdf_url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15013201/v1",
         "primary_group": "protein",
-        "cross_groups": [],
+        "cross_groups": [
+          "cas"
+        ],
         "scores": {
           "cell": 0.0,
-          "protein": 17.0,
+          "protein": 26.75,
           "probe": 0.0,
-          "cas": 0.0
+          "cas": 22.5
         },
-        "total_score": 17.5,
+        "total_score": 27.25,
         "matched_keywords": [
-          "proteinmpnn",
-          "binder",
-          "molecular dynamics"
+          "de novo protein",
+          "protein design",
+          "binder"
         ],
         "zh_subtopics": [
           "AI从头设计/配体结合"
         ],
-        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：proteinmpnn、binder、molecular dynamics。",
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：de novo protein、protein design、binder；同时交叉关联Cas 组。",
         "journal_tier": "preprint",
         "journal_priority": 2,
         "journal_tier_label": "预印本",
         "zh_summary": {
-          "what": "为解决小型靶蛋白难以单颗粒冷冻电镜解析及蛋白纳米笼融合设计常需繁琐逐一优化的难题，作者构建了将从头设计α-螺旋结合蛋白刚性融合至I53-50与丙酮酸脱氢酶复合体E2p三聚体亚基的模块化展示平台。以16 kDa的BRD4-BD1为概念验证靶标，团队筛选出亲和力Kd为13±8 µM的可溶性结合蛋白；针对N端连续螺旋融合因连接区微小角度抖动引发“杠杆臂放大”导致电镜密度模糊的缺陷，进一步在I53-50融合界面设计跨接二硫键（C104–C213）并用ProteinMPNN重设计邻近残基，最终以3.2 Å和3.7 Å分辨率清晰解析了四螺旋束及结合复合物结构。",
-          "innovation": "提出“连续α-螺旋融合+界面跨接二硫键钉扎+ProteinMPNN邻域重设计”的通用即插即用架构，通过抑制融合连接处热力学波动成功克服杠杆臂效应，兼顾高拷贝自组装效率、可逆氧化还原响应与近原子级冷冻电镜结构解析。",
-          "help": "高度契合蛋白组（黄燕）“AI从头设计/配体结合”及纳米组装结构表征需求：在将ProteinMPNN设计的迷你结合蛋白展示到多价蛋白笼以提升亲和力或辅助小蛋白冷冻电镜解析时，可直接借鉴其界面二硫键刚性化策略，并探索其在氧化还原响应递送中的应用。",
+          "what": "针对从头蛋白结合剂筛选候选远超预算、单界面评分难反映亲和力的难题，作者提出免拟合定向排序聚合框架ZF-DRA，固定权重组合靶标-结合剂ipSAE分位数、界面紧致度及最差运行天然接触分数。在9个靶标、238个定量结合常数设计中，较原ipSAE分位数将PR-AUC由0.422提至0.586，首位精确率由0.222升至0.778，且排序跨供应商测定稳定。",
+          "innovation": "聚焦“头部候选内部排序”而非单纯区分结合与否，发现先验固定权重融合界面紧致度与最差运行接触稳定性的零拟合策略优于同数据拟合权重，显著提升富集效率。",
+          "help": "直击蛋白组（黄燕）湿实验合成与互作验证预算受限的痛点，可将ZF-DRA直接嵌入RFdiffusion/AlphaFold 3后筛选管线，优先挑出高亲和力候选开展表达纯化与测定。",
           "source": "ai"
         }
       },
@@ -1332,7 +1277,7 @@
         "pmid": "",
         "doi": "10.64898/2026.12.01.770703",
         "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
-        "abstract": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.",
+        "abstract": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) † and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.",
         "authors": [
           "Zhang H",
           "Tang C",
@@ -1340,8 +1285,8 @@
           "Li M",
           "Zhang J",
           "Kong L",
-          "Su E",
-          "Wu J"
+          "Wang Y",
+          "Ouyang W"
         ],
         "journal": "bioRxiv",
         "pub_date": "2026-12-02",
@@ -1432,61 +1377,6 @@
           "what": "针对抗VEGF-A单抗分子量大、生产成本高且需反复玻璃体腔注射的局限，作者对VEGF-A结合迷你蛋白Z-1-2进行了两轮“计算重设计-实验验证”迭代优化。研究结合聚焦结合界面与全骨架的ProteinMPNN序列设计及AlphaFold3结构筛选，并联合表面等离子体共振（SPR）、细胞水平VEGF抑制实验与圆二色谱表征，在首轮锁定Ile14、Asn28和Trp32三个关键识别决定位点并指导次轮优化。最终优选的三个突变体IC50降至0.15–0.26 µM（较母本1.33 µM提升5.1–8.9倍），熔解温度提高10.2–17.1 °C；晶体结构证实结合模式保守，变温SPR与分子动力学模拟表明游离态构象柔性降低且结合熵变更为有利。",
           "innovation": "将界面与全骨架协同序列优化、AlphaFold3筛选、关键热点残基解析及熵驱动构象预组织机理验证有机整合，在不改变原始结合界面构象的前提下同步突破了迷你蛋白抑制活性与热稳定性的双重瓶颈。",
           "help": "为蛋白组（黄燕）优化AI初筛得到的低亲和力迷你结合蛋白提供了可直接套用的标准化迭代范式：先通过ProteinMPNN局部与全局协同重设计及AlphaFold3过滤定位热点位点，再结合变温SPR与MD评估构象预组织，从而高效提升候选分子成药性与热稳定性。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.64898/2026.11.28.769932",
-        "pmid": "",
-        "doi": "10.64898/2026.11.28.769932",
-        "title": "Rapid Validation of AI-designed Drugs via 384-channel Parallel Kinetic Analysis in an Autonomous Laboratory",
-        "abstract": "While AI-driven protein design rapidly generates vast candidate sequences, experimental affinity screening remains a rate-limiting step in drug discovery. Conventional surface plasmon resonance (SPR) provides real-time kinetics but is limited in channel number, requiring weeks to months for large-scale validation and thereby hindering the design-build-test-learn (DBTL) cycle. Here, we report a fully automated 384-Channel throughput metasurface plasmon resonance (MetaSPR) imaging platform designed to address this throughput challenge. The system integrates three key innovations: a semiconductor-enhanced nanoplasmonic chip providing >3-fold signal amplification, an AI-driven machine vision system enabling truly simultaneous kinetics measurement from all 384 channels at 100 Hz, and a multivalent 3D-hydrogel interface that suppresses non-specific adsorption, enabling direct analysis of unpurified samples. An innovative design combining an automated liquid-handling module with a tubeless parallel detection architecture eliminates sequential scanning, reducing large-scale kinetic screening from weeks to hours. Within a single unattended run, the system completes high-throughput screening of 384 crude samples and a 15 × 15 pairwise epitope binning in 30 minutes, representing a >10-fold efficiency improvement over conventional label-free techniques. To validate its role in the AI loop, we observed conflicting ranking predictions across 141 AI-designed sequences and constructed a 48-candidate adversarial panel to resolve these discrepancies. Screening these binders on our platform (384 kinetic curves in 15 minutes) revealed that physical interface parameters (e.g., ICs) predict experimental K D with far greater accuracy than conventional AI geometric scores (e.g., pLDDT, ipTM). These results indicate that wet-lab kinetic feedback is needed to correct biases in computational scoring. By aligning wet-lab throughput with computational capacity, this platform provides a scalable basis for closed-loop AI-driven biotherapeutic discovery.",
-        "authors": [
-          "Huang L",
-          "Wang Y",
-          "Zhang Y",
-          "Yang Y",
-          "Li Y",
-          "Chen M",
-          "Li Y",
-          "Chen Y"
-        ],
-        "journal": "bioRxiv",
-        "pub_date": "2026-11-29",
-        "pub_types": [
-          "preprint"
-        ],
-        "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
-        "is_preprint": true,
-        "url": "https://doi.org/10.64898/2026.11.28.769932",
-        "pdf_url": "",
-        "primary_group": "protein",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 9.5,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 10.0,
-        "matched_keywords": [
-          "protein design",
-          "binder",
-          "hydrogel"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合",
-          "蛋白自组装与晶体工程"
-        ],
-        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合 / 蛋白自组装与晶体工程」方向，命中关键技术/靶点：protein design、binder、hydrogel。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "zh_summary": {
-          "what": "针对AI蛋白设计候选多但传统SPR通量低、需纯化且耗时数周的瓶颈，团队研发了全自动384通道并行超表面等离子体共振（MetaSPR）成像平台。该系统结合信号放大超3倍的半导体增强芯片、100 Hz全通道同步机器视觉及抗非特异性吸附的3D水凝胶界面，配合无管路并行检测，可在单次无人值守运行中于30分钟内完成384份粗样筛选及15×15表位分箱（效率提升超10倍）。对48个对抗性候选序列的测试（15分钟获384条动力学曲线）显示，物理界面参数比pLDDT、ipTM更能准确预测实测KD。",
-          "innovation": "以半导体增强超表面芯片、抗污3D水凝胶与无管路机器视觉并行读出替代串行微流控扫描，实现了粗提液直接上样的高通量动力学解析，并实证纠偏了纯几何AI评分的排序偏差。",
-          "help": "直击蛋白组（黄燕）AI结合蛋白筛选在FPLC纯化与BLI/SPR表征通量受限的痛点；其粗样免纯化并行检测及“物理界面参数优于pLDDT/ipTM预测KD”的结论，可直接指导优化实验室DBTL闭环排序策略。",
           "source": "ai"
         }
       },
@@ -1593,6 +1483,57 @@
         }
       },
       {
+        "id": "doi:10.64898/2026.11.29.770000",
+        "pmid": "",
+        "doi": "10.64898/2026.11.29.770000",
+        "title": "Contrastive Dual Encoders Enable Ultrafast Proteome-Wide Antigen Presentation Prediction across Population-Scale HLA Diversity",
+        "abstract": "Nearly every human cell displays short peptides on cell surface for T cell recognition by human leukocyte antigen class I (HLA-I), the most polymophic gene in human genome. Predicting which peptide are presented at proteome-scale across populational-wide HLA diversity remains challenging because existing models repeatedly evaluate peptide-HLA pairs and experimental data are limited for many alleles. Here we use encoders fine-tuned from ESM-2 protein language model to develop EPIC, a contrastive dual-encoder framework that learns reusable peptide and HLA representations and scores their compatibility through embedding similarity. EPIC achieves state-of-the-art accuracy while reducing large-scale screening times by 100-1000 fold. The learned HLA representation space recapitulated established supertypes, canonical binding motifs and cross-supertype relationships, enabling zero-shot generalization to unseen and rare HLA alleles. Across the HIV proteome and 795 HLA alleles that cover global population, EPIC identifies conserved epitopes with population-stratified coverage for equitable vaccine design. By scanning 3.5 million tumor somatic mutations, EPIC uncovers positional principles governing how point mutations reshape antigen presentation across distinct HLA alleles and stratifies patients who may benefit neoantigen vaccines by their HLA haplotype. By scanning the human proteome, EPIC nominates cross-reactive self-antigens for artificial intelligence (AI)-designed de novo pMHC binders that target tumor antigens WT1 and MART1. We experimentally validated them in a pooled T cell activity screen to uncover off-target self-antigens presented from vital healthy tissues. Together, EPIC establishes an ultrafast, scalable and interpretable foundation for proteome-wide and population-scale antigen-presentation analysis, facilitating vaccine design for cancer and infectious diseases, patient stratification and safety assessment of immunotherapy.",
+        "authors": [
+          "Bingsong Zeng",
+          "Nuoya Yang",
+          "Shuo Wang",
+          "Jae Won Choi",
+          "Doeun Kim",
+          "Bingxu Liu",
+          "David A. Baker",
+          "Bingfei Yu"
+        ],
+        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "pub_date": "2026-12-01",
+        "pub_types": [],
+        "oa_type": "preprint",
+        "source": "OpenAlex",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.11.29.770000",
+        "pdf_url": "https://doi.org/10.64898/2026.11.29.770000",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 6.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 6.5,
+        "matched_keywords": [
+          "binder",
+          "zero-shot"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：binder、zero-shot。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "zh_summary": {
+          "what": "针对全蛋白质组跨人群HLA-I抗原呈递预测耗时高、罕见等位基因数据缺口难题，作者微调ESM-2构建对比双编码器EPIC，学习可复用肽段与HLA嵌入并以相似度打分，使筛选提速100–1000倍并支持罕见HLA零样本泛化。研究扫描覆盖795种HLA的HIV蛋白组与350万个肿瘤体细胞突变，并经人蛋白组扫描与T细胞实验发现WT1/MART1从头pMHC结合剂的健康组织脱靶抗原。",
+          "innovation": "以解耦的对比双编码器取代逐对重复推演，精准重现HLA超型与结合基序实现零样本外推，同时将高速全蛋白组扫描与AI设计结合剂的脱靶评估打通。",
+          "help": "对蛋白组（黄燕）AI从头设计配体/靶点结合蛋白具双重启发：可用ESM-2双编码器加速大规模靶标-结合剂预筛，并建立“全蛋白组反向脱靶扫描+实验验证”机制把控特异性。",
+          "source": "ai"
+        }
+      },
+      {
         "id": "doi:10.64898/2026.12.01.770416",
         "pmid": "",
         "doi": "10.64898/2026.12.01.770416",
@@ -1644,6 +1585,59 @@
       }
     ],
     "probe": [
+      {
+        "id": "doi:10.1002/anie.3284901",
+        "pmid": "43146605",
+        "doi": "10.1002/anie.3284901",
+        "title": "Indole Derived Near-Infrared DNA Fluorescent Probe for Rapid Nuclear Staining and Deep-Learning-Assisted Pathological Diagnosis",
+        "abstract": "Nuclear staining analysis is an important method for disease diagnosis and surgical margin delineation. However, traditional nuclear fluorescent probes suffer from issues such as short-wavelength emission and poor membrane permeability, which limit their in vivo tissue imaging and clinical applications. Herein, through a molecular hybridization strategy, we rationally develop a NIR fluorescent probe (DMBL) with high performance for precise nuclear imaging. Specifically, DMBL displays drastically enhanced emission at 680 nm upon intercalation between the stacked base pairs of dsDNA and achieves fast nuclear staining in live cells. Using this probe, we not only visualized the evolution of nuclear remodeling during cell mitosis and apoptosis but also distinguished abnormal chromatin heterogeneity between normal and cancer cells. Thanks to the high tissue penetration depth of NIR emission, DMBL can effectively identify microscale nucleus changes in liver injury and hepatocellular carcinoma in 40 µm depth tissues. Inspired by the superior imaging performances, we next constructed a customized deep-learning model ProbeNet, based on DMBL-stained pathological images. ProbeNet enables rapid and accurate identification of malignant lesions in mouse orthotopic hepatocellular carcinoma and reliable pathological diagnosis of human colorectal cancer specimens, achieving a key translational advance from preclinical animal validation to clinical human tissue application.",
+        "authors": [
+          "Ye Y",
+          "Wu J",
+          "Hu J",
+          "Liu S",
+          "Xiong B",
+          "Wang T",
+          "Ren TB",
+          "Zhang XB"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.3284901",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 19.75,
+          "cas": 0.0
+        },
+        "total_score": 29.75,
+        "matched_keywords": [
+          "fluorescent probe",
+          "near-infrared"
+        ],
+        "zh_subtopics": [
+          "近红外/超分辨与分子探针"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：fluorescent probe、near-infrared。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "zh_summary": {
+          "what": "针对传统核荧光探针发射波长短、膜通透性差的问题，作者经分子杂交策略开发了近红外DNA探针DMBL。DMBL嵌插dsDNA碱基对后在680 nm处荧光显著增强，可快速活细胞核染色、追踪有丝分裂与凋亡核重塑并分辨癌细胞染色质异质性，在40 µm组织深度识别肝损伤与肝癌微尺度核变化；结合基于DMBL图像训练的深度学习模型ProbeNet，进一步实现了小鼠原位肝癌与人结直肠癌临床样本病理诊断。",
+          "innovation": "协同“680 nm近红外dsDNA嵌插点亮型生色团设计”与定制病理深度学习模型ProbeNet，兼顾活细胞快速透膜成像与深层组织解析，打通临床前动物验证到人源组织诊断的转化通路。",
+          "help": "紧扣探针组（旷实）近红外核酸探针与多模态成像方向：可借鉴其分子杂交调控长波长核酸嵌插点亮机制的生色团工程策略，同时引入AI图像识别模型提升本组核酸/Aβ探针在组织病理定量判读中的转化价值。",
+          "source": "ai"
+        }
+      },
       {
         "id": "doi:10.1021/jacs.6c18265",
         "pmid": "43123076",
@@ -2628,117 +2622,9 @@
           "help": "为探针组超分辨与细胞器靶向近红外染料开发树立标杆：长效ER腔滞留基团设计可有效解决长时程活细胞/STED成像中染料外排渗漏问题；同时“探针时空定位+化学蛋白质组学/RNA交联”策略也可拓展至相分离无膜细胞器内RNA互作解析。",
           "source": "ai"
         }
-      },
-      {
-        "id": "doi:10.1021/acs.analchem.6c05623",
-        "pmid": "43117225",
-        "doi": "10.1021/acs.analchem.6c05623",
-        "title": "Visualizing Mitochondrial H2O2 Dynamics Reveals Oxidative Stress-Associated Microglial Changes during Alzheimer's Disease Progression",
-        "abstract": "Oxidative stress is closely associated with Alzheimer's disease (AD); however, the spatiotemporal dynamics of hydrogen peroxide (H2O2) during disease progression remain poorly understood. In this study, we developed a mitochondria-targeted near-infrared fluorescent probe, GXC-T, for imaging H2O2-associated oxidative stress. GXC-T enabled sensitive monitoring of mitochondrial H2O2 fluctuations and revealed increased H2O2 levels in microglial cells following inflammatory stimulation and Aβ1-42 exposure, which were accompanied by elevated reactive oxygen species (ROS) levels and senescence-associated changes. Antioxidant interventions attenuated these alterations, supporting the association between oxidative stress and senescence-related cellular changes. Furthermore, GXC-T facilitated non-invasive imaging of age-dependent cerebral H2O2-associated fluorescence changes in APP/PS1 mice, which were correlated with progressive Aβ deposition and hippocampal pathological alterations. IBA1/p16 immunofluorescence further demonstrated increased expression of senescence-associated markers in microglia during the progression of AD. Overall, this work establishes a molecular imaging strategy for monitoring H2O2-associated oxidative stress and investigating its association with AD-related pathological changes.",
-        "authors": [
-          "Gao X",
-          "Wang R",
-          "Zhou X",
-          "Ji X",
-          "Selvan GT",
-          "Xing Y",
-          "Dou K",
-          "Yu F"
-        ],
-        "journal": "Analytical chemistry",
-        "pub_date": "2026-12-01",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.analchem.6c05623",
-        "pdf_url": "",
-        "primary_group": "probe",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 6.5,
-          "cas": 0.0
-        },
-        "total_score": 11.5,
-        "matched_keywords": [
-          "fluorescent probe",
-          "near-infrared"
-        ],
-        "zh_subtopics": [
-          "近红外/超分辨与分子探针"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：fluorescent probe、near-infrared。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "zh_summary": {
-          "what": "构建线粒体靶向近红外荧光探针GXC-T，用于揭示阿尔茨海默病（AD）进展中氧化应激驱动的小胶质细胞衰老动态。GXC-T灵敏监测炎症刺激及Aβ₁₋₄₂暴露后小胶质细胞线粒体H₂O₂升高及ROS/衰老表型（抗氧化剂可逆转），并在APP/PS1小鼠中实现脑部随月龄增长的H₂O₂变化无创活体成像，与渐进性Aβ沉积、海马病变及IBA1/p16衰老标志物高度相关。",
-          "innovation": "将线粒体亚细胞定位、近红外深层无创活体成像与小胶质细胞衰老表型关联分析融为一体，在APP/PS1转基因动物活体层面证实线粒体H₂O₂动态与脑内Aβ斑块负荷及衰老蛋白p16表达同步演进的时序规律。",
-          "help": "贴合探针组近红外探针与Aβ病理成像研究：GXC-T在APP/PS1小鼠中通过年龄梯度无创监测建立活体荧光信号与Aβ病理/免疫荧光（IBA1/p16）定量相关性的方法，可作为本组未来开发Aβ相关线粒体应激或双模态探针的标准活体评估方案。",
-          "source": "ai"
-        }
       }
     ],
     "cas": [
-      {
-        "id": "doi:10.1038/s41467-026-79183-4",
-        "pmid": "43113646",
-        "doi": "10.1038/s41467-026-79183-4",
-        "title": "Cell Spreading-Enhanced Electron-Transfer Electrochemical Cytosensor Enabling Single-Cell Detection",
-        "abstract": "Achieving single-cell detection with electrochemical cytosensors remains challenging, owing to a poor understanding of how electroactive redox probes generate measurable signals near large, insulating cells. Here, we validate a cell-electrode interfacial electron-transfer effect, in situ visualizing that the measurable current signal originating from redox probes located at the cell-electrode adjacent interface, rather than from those distributed on the cell surface. Notably, cell spreading enlarges this cell-adjacent interface, thereby enabling effective current amplification. Guided by this effect, we design an integrated cytosensor platform that combines a highly conductive lamellar reduced graphene oxide (RGO)/Ti3C2Tx electrode chip, which facilitates lamellipodia-driven cell spreading, with a high peroxidase-activity FeCN single-atom nanozyme. This platform exhibits a 7.6-fold signal enhancement over conventional chips and a detection limit of 0.03 cells mL-1, allowing a resolvable current response from a single cell on the 2 cm2 large-sized chip. Furthermore, it demonstrates potential feasibility for clinical detection of circulating tumor cells, achieving 96% specificity and 87% sensitivity across 55 blood samples in distinguishing cancer patients from healthy controls. This work establishes a cell spreading-enhanced electron-transfer paradigm and advances electrochemical cytosensing toward high-performance liquid biopsy applications.",
-        "authors": [
-          "Qi Y",
-          "Chao Z",
-          "Jian B",
-          "Tai L",
-          "Guo Q",
-          "Song H",
-          "Zhang Y",
-          "Liu Y"
-        ],
-        "journal": "Nature communications",
-        "pub_date": "2026-10-31",
-        "pub_types": [
-          "journal article",
-          "research support, non-u.s. gov't"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1038/s41467-026-79183-4",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 12.25
-        },
-        "total_score": 22.25,
-        "matched_keywords": [
-          "liquid biopsy",
-          "electrochemical"
-        ],
-        "zh_subtopics": [
-          "生物传感/生物传感器",
-          "生物分析/生物检测"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：liquid biopsy、electrochemical。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "zh_summary": {
-          "what": "针对电化学细胞传感器难以实现单细胞检测的瓶颈，研究团队原位可视化验证了“细胞-电极邻近界面电子转移效应”，发现可测电流主要源自细胞-电极邻近界面处的氧化还原探针而非细胞表面，且细胞铺展可放大该邻近界面。据此构建了高导电层状RGO/Ti3C2Tx电极芯片与高过氧化物酶活性FeCN单原子纳米酶集成传感平台，实现较常规芯片7.6倍的信号增强和0.03 cells/mL检测限，在2 cm²芯片上测得单细胞可分辨电流，在55例血液样本循环肿瘤细胞检测中取得96%特异性与87%灵敏度。",
-          "innovation": "阐明细胞铺展增大邻近界面进而放大电化学电流的新机制，将促进伪足铺展的二维异质电极与FeCN单原子纳米酶高效催化放大耦合，突破大尺寸绝缘细胞阻碍界面电子转移导致单细胞灵敏度不足的难题。",
-          "help": "契合Cas组生物传感与分子检测方向：在设计电化学CRISPR-Cas或液态活检细胞传感器时，可借鉴其“界面微环境铺展调控+单原子纳米酶放大”思路，优化电极表面微纳形貌以放大低丰度靶标的界面电流响应。",
-          "source": "ai"
-        }
-      },
       {
         "id": "doi:10.1038/s41586-026-11360-3",
         "pmid": "43127054",
@@ -2938,6 +2824,57 @@
         }
       },
       {
+        "id": "doi:10.1002/anie.1296422",
+        "pmid": "43146497",
+        "doi": "10.1002/anie.1296422",
+        "title": "Nonheme Fe Enzyme-Catalyzed Enantioselective and Re-giodivergent C(sp3)─H Amidation: Biocatalytic Asymmetric Synthesis of 1,2- and 1,3-Diamine Derivatives",
+        "abstract": "Asymmetric, site-selective C─H amidation catalyzed by nonheme Fe enzymes remains underexplored. Here we report the repurposing and directed evolution of the plant-derived nonheme Fe enzyme 1-aminocyclopropane-1-carboxylic acid oxidase (ACCO) for highly regio- and enantioselective C(sp3)─H amidation. Engineered ACCO variants catalyzed the asymmetric synthesis of cyclic ureas from readily accessible N-(benzoyloxy)ureas through the activation of benzylic, allylic, propargylic, and unactivated aliphatic C(sp3)─H bonds, including enantioconvergent amidation of racemic tertiary C(sp3)─H substrates. Directed evolution generated complementary enzymes that selectively promoted either 1,5- or 1,6-hydrogen atom transfer, enabling catalyst-controlled, regiodivergent and enantioselective synthesis of 1,2- and 1,3-diamine derivatives from common precursors. The evolved biocatalysts achieved total turnover numbers of up to 4500 and enabled gram-scale whole-cell bio-transformations. Mechanistic investigations supported a stepwise mechanism involving radical intermediates. Kinetic isotope effect measurements and isotopic labeling studies identified C(sp3)─H bond cleavage as the rate-limiting step, while stereochemical analyses revealed that enantioselectivity is determined by C─N bond-forming radical rebound rather than hydrogen atom transfer. These findings establish nonheme Fe enzymes as a versatile platform for asymmetric and regiodivergent C─H amidation, expanding the catalytic repertoire of nonheme Fe biocatalysis and providing stereoselective access to valuable diamines through new-to-nature enzymatic transformations.",
+        "authors": [
+          "Chen H",
+          "Li S",
+          "Liu H",
+          "Zhao LP",
+          "Lin K",
+          "Liu P",
+          "Yang Y"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.1296422",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 5.5
+        },
+        "total_score": 15.5,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "zh_summary": {
+          "what": "作者将植物非血红素铁酶ACCO重塑并定向进化，实现了高区域与对映选择性C(sp3)─H酰胺化。工程化ACCO变体可活化苄基、烯丙基、炔丙基及未活化脂肪族C(sp3)─H键（含外消旋三级C─H对映汇聚转化），通过选择性1,5-或1,6-氢原子转移（HAT）由共同前体发散合成1,2-与1,3-二胺衍生物环脲，总转换数达4500并完成克级全细胞转化；机理实验证明C─H断裂为决速步，而对映选择性由C─N自由基反弹决定。",
+          "innovation": "将天然ACCO拓展为催化非天然C─H酰胺化的通用生物催化平台，依托互补进化变体精准分流1,5-/1,6-HAT路径，达成催化剂控制的区域发散与立体控制。",
+          "help": "契合Cas组（雷春阳）“蛋白质设计/定向进化”方向：其通过机理剖析锁定决速与选择性决定步骤、进而定向进化调控反应路径分流的研究范式，可直接用于指导本组功能酶与Cas效应蛋白的定向改造。",
+          "source": "ai"
+        }
+      },
+      {
         "id": "doi:10.1021/jacs.6c15449",
         "pmid": "43134062",
         "doi": "10.1021/jacs.6c15449",
@@ -2989,6 +2926,56 @@
         }
       },
       {
+        "id": "doi:10.1038/s41467-026-79968-7",
+        "pmid": "",
+        "doi": "10.1038/s41467-026-79968-7",
+        "title": "Repurposing viral entry machinery for potent and selective protein degradation",
+        "abstract": "Targeted protein degradation (TPD) offers a powerful strategy for overcoming drug resistance, but its expansion to membrane and extracellular proteins is constrained by a lack of tissue-specific endocytic receptors. To address this, we develop Virus-based Targeting Chimeras (VirusTACs), harnessing the evolutionarily refined cell-entry machinery of oncolytic viruses. We identify measles virus hemagglutinin (MeV H) as a superior driver for tumor-specific degradation and apply AI-guided directed evolution to generate variants with enhanced kinetics. Mechanistically, VirusTACs trigger efficient internalization via cooperative multi-receptor engagement—dominated by tumor-specific Nectin-4 and augmented by auxiliary receptors CD46 and SLAMF1—routing targets to lysosomes. Optimized VirusTACs demonstrate robust therapeutic efficacy in patient-derived xenograft cancer models and a murine psoriasis model, with a favorable safety profile. This work establishes VirusTAC as a platform combining high efficiency with precision targeting.",
+        "authors": [
+          "Xiaoming Zhong",
+          "Linhan Zhang",
+          "Sicong Du",
+          "Tao Chen",
+          "Nenghao Shen",
+          "唐松",
+          "Tao Huang",
+          "Pengfei Yi"
+        ],
+        "journal": "Nature Communications",
+        "pub_date": "2026-12-02",
+        "pub_types": [],
+        "oa_type": "article",
+        "source": "OpenAlex",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41467-026-79968-7",
+        "pdf_url": "https://www.nature.com/articles/s41467-026-79968-7_reference.pdf",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 5.5
+        },
+        "total_score": 15.5,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "zh_summary": {
+          "what": "针对膜蛋白与胞外蛋白靶向降解（TPD）缺乏组织特异性内吞受体的难题，团队借用溶瘤病毒入胞机器开发了病毒靶向嵌合体（VirusTACs）。筛选确定麻疹病毒血凝素（MeV H）为优异的肿瘤特异性降解驱动元件，并运用AI引导定向进化获得动力学增强变体。机制上，VirusTACs通过肿瘤特异性主受体Nectin-4与辅助受体CD46、SLAMF1的多受体协同结合高效内吞并导向溶酶体降解，在人源肿瘤PDX模型及小鼠银屑病模型中均展现强效且安全。",
+          "innovation": "首创将病毒入胞蛋白机器重塑为模块化溶酶体降解平台，提出“AI引导定向进化优化动力学+多受体协同识别提升组织选择性”新策略，有效克服单受体LYTAC的递送与组织特异性瓶颈。",
+          "help": "高度契合Cas组AI蛋白设计/定向进化与分子调控方向：其“AI引导定向进化加速蛋白功能优化+多受体协同逻辑门控”的工程范式，可启发本组利用AI方法进化高活性Cas变体及开发多信号协同响应的生物传感/调控开关。",
+          "source": "ai"
+        }
+      },
+      {
         "id": "doi:10.1073/pnas.2610074123",
         "pmid": "43117822",
         "doi": "10.1073/pnas.2610074123",
@@ -3009,11 +2996,11 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1073/pnas.2610074123",
-        "pdf_url": "",
+        "pdf_url": "https://www.pnas.org/doi/pdf/10.1073/pnas.2610074123",
         "primary_group": "cas",
         "cross_groups": [],
         "scores": {
@@ -3041,48 +3028,50 @@
         }
       },
       {
-        "id": "doi:10.1002/anie.7315722",
-        "pmid": "43109147",
-        "doi": "10.1002/anie.7315722",
-        "title": "Chiral-Phase Liquid Chromatography-Mass Spectrometry Guided Engineering of Nonheme Iron Enzymes for Enantioselective Intermolecular Benzylic C(sp3)─H Azidation",
-        "abstract": "Directed evolution enables the catalytic functions of enzymes to be improved through iterative rounds of mutagenesis and screening. The identification of an enzyme with a detectable level of activity serves as a universal requirement for the development of any new-to-nature biocatalytic reaction. However, validation of these initial hits can be challenging due to the low levels of activity exhibited by unoptimized enzymes for non-native reactions. Here we show that liquid chromatography-mass spectrometry (LC-MS) coupled with a chiral stationary phase provides a highly sensitive method for enantioselectivity determination, enabling unambiguous validation of trace enzymatic activity that would otherwise remain unexplored. Using this approach, we identified the nonheme iron oxygenase 4-hydroxyphenylpyruvate dioxygenase from Streptomyces avermitilis (SavHPPD) as a promising scaffold for enantioselective intermolecular C(sp3)─H azidation. Chiral LC-MS analysis was then utilized in combination with a high-throughput fluorogenic assay in a two-stage evolutionary campaign, yielding an engineered azidase that catalyzes the formation of chiral azide products in up to 85% yield and 92% enantiomeric excess (e.e.). This work expands the scope of enzymatic C(sp3)─H functionalization and, more importantly, establishes a general analytical strategy that will greatly facilitate the discovery and development of new biocatalytic reactions.",
+        "id": "doi:10.1021/jacs.6c21646",
+        "pmid": "43144608",
+        "doi": "10.1021/jacs.6c21646",
+        "title": "Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides",
+        "abstract": "14-Membered cyclophane-type peptide alkaloids are a structurally unique class of ribosomally synthesized and post-translationally modified peptides (RiPPs) with diverse biological activities. Limited supply of these plant-derived natural products and challenging chemical synthesis have precluded systematic biological evaluation. Here, we report a modular chemoenzymatic strategy that enables the total synthesis of burpitide natural products lotusine A, spinachristene A, nummularine F, and mauritine C from l-proline in 10-11 steps. Central to this approach is an ancestral sequence reconstruction-guided engineering strategy for proline hydroxylases, which uncovered the evolutionary origins of trans-3/trans-4 regioselectivity and yielded highly soluble, thermostable enzymes with distinct regioselectivity preferences. Targeted mutagenesis afforded a robust hydroxylase capable of the gram-scale production of trans-3-hydroxyproline. Integration of this biocatalytic transformation with a rare photoredox-mediated intramolecular C(sp2)-O macrocyclization established a concise entry to the burpitide scaffold that enables late-stage diversification through simple peptide coupling. Furthermore, we demonstrate that the nonheme Fe(II)/α-ketoglutarate-dependent decarboxylase ZjuDC exhibits broad substrate promiscuity, efficiently catalyzing late-stage enamide installation on artificial macrocyclic substrates and establishing this RiPP-tailoring enzyme as a valuable biocatalyst for synthetic applications. Collectively, this study demonstrates how the synergistic combination of evolutionary enzyme engineering, biocatalysis, and photoredox catalysis provides a general platform for the synthesis and diversification of burpitides.",
         "authors": [
-          "Zhang JG",
-          "Huang X"
+          "Slotman C",
+          "Prakinee K",
+          "Schlautmann L",
+          "Kiefer AF"
         ],
-        "journal": "Angewandte Chemie (International ed. in English)",
-        "pub_date": "2026-11-30",
+        "journal": "Journal of the American Chemical Society",
+        "pub_date": "2026-12-06",
         "pub_types": [
           "journal article"
         ],
         "oa_type": "",
         "source": "PubMed",
         "is_preprint": false,
-        "url": "https://doi.org/10.1002/anie.7315722",
+        "url": "https://doi.org/10.1021/jacs.6c21646",
         "pdf_url": "",
         "primary_group": "cas",
         "cross_groups": [],
         "scores": {
           "cell": 0.0,
           "protein": 0.0,
-          "probe": 4.0,
-          "cas": 5.5
+          "probe": 3.5,
+          "cas": 4.5
         },
-        "total_score": 15.5,
+        "total_score": 14.5,
         "matched_keywords": [
-          "directed evolution"
+          "enzyme engineering"
         ],
         "zh_subtopics": [
           "蛋白质设计/定向进化"
         ],
-        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：enzyme engineering。",
         "journal_tier": "S",
         "journal_priority": 4,
         "journal_tier_label": "CNS / JACS / Angew",
         "zh_summary": {
-          "what": "针对非天然酶催化反应初始活性极弱、初筛命中难以验证的普遍瓶颈，作者利用手性固定相液相色谱-质谱联用（chiral LC-MS）高灵敏测定对映选择性，成功从痕量活性中鉴定出阿维链霉菌非血红素铁加氧酶SavHPPD作为不对称分子间苄位C(sp3)–H叠氮化候选骨架。随后结合高通量荧光分析与手性LC-MS开展两阶段定向进化，最终获得工程化叠氮化酶，催化手性叠氮产物收率最高达85%、对映体过量（e.e.）达92%。",
-          "innovation": "提出“手性LC-MS痕量手性活性精准捕获+高通量荧光初筛”两阶段分级进化策略，避免传统仅靠单一通量筛选漏掉低活性高选择性原始酶骨架，拓展了C(sp3)–H键不对称酶促官能团化范围。",
-          "help": "契合Cas组定向进化与生物分析交叉方向：本组在开展蛋白定向进化或复杂酶促检测方法开发时，可借鉴其“高通量荧光初筛+高灵敏LC-MS精密确证选择性”的双层筛选架构，缩短弱初活突变体的发现与进化周期。",
+          "what": "针对14元环芳烃型RiPPs天然产物难获取的问题，作者建立模块化化学酶法，由L-脯氨酸经10–11步全合成lotusine A、spinachristene A、nummularine F及mauritine C。研究通过祖先序列重建（ASR）改造脯氨酸羟化酶，揭示trans-3/trans-4区域选择性起源并获高可溶、热稳定且克级合成trans-3-羟脯氨酸的突变酶；耦合光氧化还原C(sp2)-O大环化与脱羧酶ZjuDC晚期烯酰胺化完成骨架衍生。",
+          "innovation": "融合“祖先序列重建引导酶进化”与“光氧化还原大环化+RiPP修饰酶ZjuDC广谱催化”，以演化视角同步提升酶可溶性、热稳定性并精准定制区域选择性。",
+          "help": "紧扣Cas组（雷春阳）“蛋白质设计/定向进化”方向：其“ASR回溯演化热点+定点突变”同步改善蛋白溶解度、热稳定性与位点选择性的策略，可直接赋能本组功能酶及Cas蛋白工程改造。",
           "source": "ai"
         }
       },
@@ -3139,60 +3128,6 @@
         }
       },
       {
-        "id": "doi:10.1038/s41467-026-78841-x",
-        "pmid": "43113649",
-        "doi": "10.1038/s41467-026-78841-x",
-        "title": "Evolution tunes functional sub-state interconversion to boost enzyme function",
-        "abstract": "Enzymes do not operate as static structures, but continuously sample an ensemble of conformational sub-states with distinct catalytic activities. Yet whether evolution can exploit the transitions between sub-states to improve activity remains largely unexplored. Here, we dissect an evolutionary trajectory of β-lactamase OXA-48 toward enhanced ceftazidime hydrolysis. OXA-48 is well suited for studying sub-state evolution, as equilibria between sub-states can be directly interrogated through substrate-induced inactivation and binding kinetics. Steady-state and pre-steady-state kinetic analyses reveal that evolution perturbed the conformational equilibrium and gradually shifted the rate-limiting step from substrate binding through sub-state interconversion to the chemical step. Kinetics with the native substrate meropenem, confirmed coexisting sub-states with markedly different reactivity to ceftazidime, demonstrating that remodeling the conformational landscape introduced a catalytic trade-off rooted in an incompatibility between the native and evolved sub-state populations. Hydrogen/deuterium exchange mass spectrometry independently corroborated these coexisting sub-states, while molecular dynamics simulations traced the activity trade-off to increased active-site flexibility around the catalytic base. Together, our findings establish sub-state interconversion as a direct target of evolutionary selection, shaping functional divergence and offering distinct strategies for enzyme engineering and drug design.",
-        "authors": [
-          "Salamonsen D",
-          "Pierangelini A",
-          "Buda K",
-          "Wang D",
-          "Schwab F",
-          "van der Kamp MW",
-          "Tokuriki N",
-          "Bunzel HA"
-        ],
-        "journal": "Nature communications",
-        "pub_date": "2026-11-27",
-        "pub_types": [
-          "journal article",
-          "research support, n.i.h., extramural",
-          "research support, non-u.s. gov't"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1038/s41467-026-78841-x",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 2.0,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 14.5,
-        "matched_keywords": [
-          "enzyme engineering"
-        ],
-        "zh_subtopics": [
-          "蛋白质设计/定向进化"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：enzyme engineering。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "zh_summary": {
-          "what": "围绕进化是否通过调控蛋白构象亚态间互变来提升催化活性这一科学问题，团队结合稳态/瞬态动力学、氢氘交换质谱（HDX-MS）与分子动力学（MD）模拟，系统解析β-内酰胺酶OXA-48向高效水解头孢他啶进化的轨迹。结果表明，进化扰动构象平衡并使限速步从底物结合经亚态互变逐步转移至化学反应步；以天然底物美罗培南证实共存亚态反应性截然不同，构象景观重塑引发的活性权衡源自天然与进化亚态群体的不相容及催化碱基周围活性位点柔性增加。",
-          "innovation": "从动力学与动态结构系综层面直接证明“功能性构象亚态间的互变”是进化选择的直接作用靶标，揭示了新酶活提升伴随着天然底物活性权衡的物理化学机制。",
-          "help": "对Cas组蛋白质设计与Cas催化机理解析颇具启发：Cas12/Cas13靶标结合触发反式切割高度依赖构象重排，可借鉴其“瞬态动力学+HDX-MS+MD”联合表征亚态的方法，在设计高保真或变构Cas开关时主动优化构象亚态互变平衡。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.1021/jacs.6c15087",
         "pmid": "43124573",
         "doi": "10.1021/jacs.6c15087",
@@ -3245,36 +3180,30 @@
         }
       },
       {
-        "id": "doi:10.64898/2026.11.27.764410",
+        "id": "doi:10.48550/arxiv.2612.04304",
         "pmid": "",
-        "doi": "10.64898/2026.11.27.764410",
-        "title": "Programmable control of BMP signaling with de novo receptor-specific modules",
-        "abstract": "ABSTRACT Bone morphogenetic protein (BMP) signaling controls the patterning of embryos, as well as the development, regeneration and homeostasis of the cardiovascular and musculoskeletal systems. Roughly 15 BMPs, and closely related growth and differentiation factors (GDFs), act promiscuously through only three type II and four type I BMP receptors. We explored a modular computational protein design based approach to selectively activate BMP receptor signaling in a cell-type selective manner. We designed high-affinity, receptor-specific, and monomeric binding proteins that function as antagonists when unlinked, but as selective tetravalent agonists that selectively recruit defined receptor complexes when tethered. As a proof of concept for cell-type-selective signaling, we focused on endothelial cells, which preferentially express the type I receptor ACVRL1 alongside multiple type II receptors. We engineered selective ACVRL1-type II agonists and systematically optimized receptor combinations and orientations to activate signaling activity in vitro. The optimized agonists induced ACVRL1-dependent BMP signaling selectively in endothelial cells, demonstrating that differential receptor expression, coupled with high de novo binding protein selectivity, can be exploited to achieve cell-type-selective signaling. In vivo, an optimized Fc-fused ACVRL1-ACVR2A agonist reduced the number of arteriovenous malformations in a hereditary hemorrhagic telangiectasia 1 (HHT1/ ENG ) mouse model. Together, these results establish a versatile platform for elucidating BMP receptor signaling mechanisms and developing cell-type-selective therapeutics.",
+        "doi": "10.48550/arxiv.2612.04304",
+        "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+        "abstract": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and deletions are challenging to represent as they alter sequence length. We show that continued training of a protein language model with a new permuted homologous sequence-to-sequence denoising objective substantially improves zero-shot variant effect prediction on the ProteinGym benchmarks relative to baseline ProtT5. For substitutions, the Spearman correlation increased from 0.397 to 0.432, surpassing the strongest single-sequence model, ESM2 at 0.414. Gains were even more pronounced for indels, increasing from 0.215 to 0.491, falling short of the best predictor, PoET at 0.517, while outperforming it in 7 out of 11 subcategories.",
         "authors": [
-          "Lee DS",
-          "Wang X",
-          "Guillem-Marti J",
-          "Hinck CS",
-          "Schwartze TA",
-          "Morosky SA",
-          "Kim YH",
-          "Yang W"
+          "Saar Shoer",
+          "Etowah Adams",
+          "Robert Steele",
+          "Mohammed AlQuraishi"
         ],
-        "journal": "bioRxiv",
-        "pub_date": "2026-11-30",
-        "pub_types": [
-          "preprint"
-        ],
+        "journal": "arXiv",
+        "pub_date": "2026-12-02",
+        "pub_types": [],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)",
+        "source": "OpenAlex(学者追踪)",
         "is_preprint": true,
-        "url": "https://doi.org/10.64898/2026.11.27.764410",
-        "pdf_url": "",
+        "url": "https://doi.org/10.48550/arxiv.2612.04304",
+        "pdf_url": "https://arxiv.org/pdf/2612.04304",
         "force_group": "cas",
         "tracked_scholar": {
-          "name_zh": "David Baker",
-          "name_en": "David Baker",
-          "institution": "华盛顿大学蛋白质设计研究所",
+          "name_zh": "Mohammed AlQuraishi",
+          "name_en": "Mohammed AlQuraishi",
+          "institution": "哥伦比亚大学",
           "line": "A线",
           "role": "通讯/末作"
         },
@@ -3284,26 +3213,27 @@
         ],
         "scores": {
           "cell": 0.0,
-          "protein": 4.5,
+          "protein": 7.5,
           "probe": 0.0,
           "cas": 4.5
         },
         "total_score": 20.5,
         "matched_keywords": [
-          "protein design"
+          "protein design",
+          "zero-shot"
         ],
         "zh_subtopics": [
           "蛋白设计·A线",
           "蛋白质设计/定向进化"
         ],
-        "zh_reason": "【预印本】命中 Cas 组追踪学者 David Baker（华盛顿大学蛋白质设计研究所·A线·通讯/末作），方向契合「蛋白设计·A线 / 蛋白质设计/定向进化」。",
+        "zh_reason": "【预印本】命中 Cas 组追踪学者 Mohammed AlQuraishi（哥伦比亚大学·A线·通讯/末作），方向契合「蛋白设计·A线 / 蛋白质设计/定向进化」。",
         "journal_tier": "preprint",
         "journal_priority": 2,
         "journal_tier_label": "预印本",
         "zh_summary": {
-          "what": "针对约15种BMP/GDF配体通过仅3种II型和4种I型受体混杂传信的问题，华盛顿大学David Baker团队计算从头设计高亲和力受体特异单体：游离时为拮抗剂，串联成四价则激活特定受体复合物。以内皮细胞富集的ACVRL1为靶点优化受体组合与取向，实现内皮选择性BMP信号激活，且Fc融合ACVRL1-ACVR2A激动剂减少了HHT1（ENG）小鼠动静脉畸形。",
-          "innovation": "提出“单体拮抗—多价串联激动”的模块化蛋白开关范式，将从头设计的正交受体亲和力与细胞表面受体差异表达耦合，通过优化复合物组合与空间取向破解天然BMP通路的多受体交叉激活。",
-          "help": "契合Cas组“AI蛋白设计31学者追踪（A线）”并联动细胞组受体工程：其从头设计结合域并借多价串联/空间取向切换“拮抗-激动”开关的逻辑，可启发人工蛋白开关与非遗传膜受体多价逻辑组装。",
+          "what": "针对掩码语言模型难以建模改变序列长度的插入和缺失（indels）的难题，哥伦比亚大学Mohammed AlQuraishi团队采用置换同源序列到序列去噪目标持续训练ProtT5。在ProteinGym零样本预测中，替换Spearman相关性由0.397升至0.432（超越ESM2的0.414），indel相关性由0.215跃至0.491（整体略低于PoET的0.517，但在11个子类中的7个超越PoET）。",
+          "innovation": "突破等长掩码标记预训练局限，以置换同源序列构建seq2seq去噪目标，使单序列蛋白语言模型无需显式比对即可捕捉跨长度进化约束，大幅缩小与MSA模型在indel零样本预测上的差距。",
+          "help": "契合Cas组“AI蛋白设计31学者追踪（A线）”及Cas/PAM/变构开关工程：结构域插入型变构开关或Cas环区改造常涉及indel突变，该零样本打分可用于辅助筛选此类变体并作为A线方法精读素材。",
           "source": "ai"
         }
       },
