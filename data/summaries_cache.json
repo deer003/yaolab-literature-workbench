@@ -1108,5 +1108,137 @@
     "innovation": "该研究属于预印本成果，重点围绕 核心分子工具 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
     "source": "rule"
+  },
+  "doi:10.21203/rs.3.rs-8466927/v1": {
+    "what": "发表于《Research Square》的论文《A novel bispecific aptamer MUC1-LAG3 for immunotherapy against solid tumors by recruiting T cells》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Abstract Background: Malignant tumors have become the second leading cause of death worldwide, tumor immunotherapy has become an important treatment strategy in。",
+    "innovation": "该研究属于预印本成果，重点围绕 aptamer、bispecific aptamer、t cell 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.06.771165": {
+    "what": "发表于《bioRxiv》的论文《Efficient search brings accessible protein design to the laptop》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Design: ing proteins with new functions could transform biology, medicine and biotechnology, but the computational resources and technical expertise required re。",
+    "innovation": "该研究属于预印本成果，重点围绕 protein design、rfdiffusion、alphafold、binder、generative 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.07.771309": {
+    "what": "发表于《bioRxiv》的论文《Partial and modular design of protein binders with PartialCraft》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Protein-protein interactions are critical for the correct functioning and regulation of many cellular processes。",
+    "innovation": "该研究属于预印本成果，重点围绕 protein design、rfdiffusion、proteinmpnn、alphafold、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.11.29.770055": {
+    "what": "发表于《bioRxiv》的论文《Autonomous de novo protein binder design with Claude》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Deep-learning methods for protein structure generation, sequence design, and structure prediction now enable de novo binder design against many targets using on。",
+    "innovation": "该研究属于预印本成果，重点围绕 de novo protein、protein design、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.07.772011": {
+    "what": "发表于《bioRxiv》的论文《Bindability of intrinsically disordered regions probed by de novo binder design》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Intrinsically disordered regions (IDRs) are flexible in isolation, but peptide regions may fold upon complex formation with a protein binder。",
+    "innovation": "该研究属于预印本成果，重点围绕 de novo protein、protein design、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.11.29.770019": {
+    "what": "发表于《bioRxiv (Cold Spring Harbor Laboratory)》的论文《De novo design of protein binders against scorpion toxins with Claude》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Scorpion stings are estimated to kill more than 3,250 people a year, with children the most severely affected。",
+    "innovation": "该研究属于预印本成果，重点围绕 binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.04.771381": {
+    "what": "发表于《bioRxiv》的论文《AI-Steered Experimentation Scales Discovery and Design of TCR Mimetic Antibodies》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Therapeutic protein design is bottlenecked by insufficient data linking sequence to biological activity。",
+    "innovation": "该研究属于预印本成果，重点围绕 protein design、generative 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06179": {
+    "what": "发表于《Analytical chemistry》的论文《Host-Guest Confinement Modulates Two-Photon Probes for Multiscale and Deep Visualization of Plant Isoprene》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：To achieve targeted in vivo imaging of endogenous plant isoprene, this study fabricated AIE/ACQ tunable two-photon coumarin fluorescent probes via apoferritin-h。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 fluorescent probe、aie 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.07.771606": {
+    "what": "发表于《bioRxiv》的论文《Temporal Inference of Single-Molecule Emission Enables High-Fidelity Dynamic Super-Resolution Imaging in Living Cells》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：The dynamics and interactions of nanoscale molecular assemblies underlie cell function。",
+    "innovation": "该研究属于预印本成果，重点围绕 fluorescent probe、super-resolution、smlm 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.05.771620": {
+    "what": "发表于《bioRxiv》的论文《Quantitative phase imaging beyond 1 mm in bulk tissue with near-infrared scanning-qOBM and optical clearing》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Quantitative oblique back-illumination microscopy (qOBM) enables 3D quantitative phase imaging (QPI) and refractive index tomography of opaque biological specim。",
+    "innovation": "该研究属于预印本成果，重点围绕 near-infrared 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.04.771355": {
+    "what": "发表于《bioRxiv》的论文《Telecom-band interferometric near-infrared spectroscopy (telecom iNIRS) trades late photons for slower tissue decorrelation》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Monitoring muscle reperfusion after ischemia can help assess microvascular function。",
+    "innovation": "该研究属于预印本成果，重点围绕 near-infrared 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.04.767568": {
+    "what": "发表于《bioRxiv》的论文《A capacity-limited PKARIα buffer attenuates transient but not sustained β-adrenergic cAMP responses》围绕探针组核心相关方向开展研究，核心聚焦：Cyclic AMP signalling downstream of β-adrenergic receptors is shaped not only by its synthesis and degradation but by the high-affinity binding sites that hold 。",
+    "innovation": "该研究属于预印本成果，重点围绕 fluorogen、fluorogenic 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.03.771090": {
+    "what": "发表于《bioRxiv》的论文《Thioflavin X enhances fluorescence-based detection of Aβ(1-42) aggregates》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Misfolding and aggregation of amyloidogenic peptides into neurotoxic species is a major hallmark of neurodegenerative disease。",
+    "innovation": "该研究属于预印本成果，重点围绕 fluorescent probe、amyloid 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.05.771087": {
+    "what": "发表于《bioRxiv》的论文《Modular Engineering of Saccharomyces boulardii toward Programmable Immunotherapy》围绕生物/化学发光与余辉成像方向开展研究，核心聚焦：The probiotic yeast Saccharomyces boulardii is a promising living therapeutic chassis organism owing to its established safety in humans and capacity for mammal。",
+    "innovation": "该研究属于预印本成果，重点围绕 bioluminescence 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可启发探针组开发高信噪比化学发光、余辉纳米探针及新型萤光素底物，推动活体深层组织与多模态成像应用。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.02.770875": {
+    "what": "发表于《bioRxiv》的论文《Transcriptomic Shifts in Photobacterium mandapamensis during symbiosis with a Siphamia host》围绕生物/化学发光与余辉成像方向开展研究，核心聚焦：Facultative symbionts must possess the functional flexibility to persist in both host-associated and free-living environments。",
+    "innovation": "该研究属于预印本成果，重点围绕 bioluminescence 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可启发探针组开发高信噪比化学发光、余辉纳米探针及新型萤光素底物，推动活体深层组织与多模态成像应用。",
+    "source": "rule"
+  },
+  "doi:10.1038/s41587-026-03421-9": {
+    "what": "发表于《Nature biotechnology》的论文《Quantifying single-cell CRISPR-Cas9 edits at scale》围绕Cas 组核心相关方向开展研究（当前公开数据库暂未返回完整英文摘要）。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 crispr 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1016/j.celrep.2026.118460": {
+    "what": "发表于《Cell reports》的论文《Disruption of AKT-SHC1-PTPN12 negative feedback drives EGFR-MAPK activation and adaptive resistance to mTOR inhibition》围绕生物传感/生物传感器方向开展研究，核心聚焦：Persistent PI3K-mTOR pathway activation is a frequent signaling aberration in cancer; yet, the antitumor efficacy of mTOR inhibitors has been largely disappoint。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 crispr、biosensor 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.05.771650": {
+    "what": "发表于《bioRxiv》的论文《Designed Binders for Therapeutic Modulation of Tau》围绕蛋白设计·A线方向开展研究，核心聚焦：Tau aggregation, a hallmark of Alzheimer's disease and other tauopathies, is driven by two short hexapeptide motifs, VQIINK and VQIVYK, within the microtubule-b。",
+    "innovation": "该研究属于预印本成果，重点围绕 protein design、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.07.771984": {
+    "what": "发表于《bioRxiv》的论文《Coupled sidechain and backbone dynamics adjacent to active site tune substrate positioning in a de novo Kemp eliminase》围绕蛋白设计·B线方向开展研究，核心聚焦：Enzymes designed from first principles provide a simple framework for understanding how sequence and dynamics combine to produce catalysis。",
+    "innovation": "该研究属于预印本成果，重点围绕 directed evolution、de novo protein、crystallography 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c05852": {
+    "what": "发表于《Analytical chemistry》的论文《A Dual-Mode Hydrogel Aptasensor with Primer Exchange Reaction-Activated CRISPR-Cas12a for Metal-Enhanced Fluorescence and Colorimetric Detection of Ampicillin in Water》围绕生物传感/生物传感器方向开展研究，核心聚焦：Ultrasensitive yet accurate and reliable detection of ampicillin (AMP) in environmental water suffering from composite pollution is still highly challenging。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、crispr、trans-cleavage、biosensor 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c05838": {
+    "what": "发表于《Analytical chemistry》的论文《Triple-Signal Amplification Mechanism-Integrated Organic Photoelectrochemical Transistor Biosensor for Ultrasensitive Cortisol Analysis》围绕生物传感/生物传感器方向开展研究，核心聚焦：Organic optoelectrochemical transistor (OPECT) biosensors suffer from issues such as weak photoelectric conversion, low channel transconductance gain, and insuf。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor、electrochemical、photoelectrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c04314": {
+    "what": "发表于《Analytical chemistry》的论文《Molecularly Imprinted Polymer-Based Electrochemical Sensor with a Paper Microfluidic Device for Integrated Blood Plasma Separation and Point-of-Care Detection of Vitamin D3》围绕生物传感/生物传感器方向开展研究，核心聚焦：This study presents a novel molecularly imprinted polymer (MIP)-fabricated electrochemical platform integrated with a paper-based microfluidic device (EμPAD) fo。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 point-of-care、microfluidic、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }
