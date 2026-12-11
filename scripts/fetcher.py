@@ -17,6 +17,9 @@ import datetime as dt
 import json
 import os
 import re
+import shutil
+import ssl
+import subprocess
 import sys
 import time
 import urllib.error
@@ -73,6 +76,7 @@ def safe_print(msg: str) -> None:
 
 def http_get(url: str, timeout: int = 25, retries: int = 2) -> bytes:
     last_err: Exception | None = None
+    curl_bin = shutil.which("curl.exe") or shutil.which("curl")
     for attempt in range(retries + 1):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
@@ -84,8 +88,26 @@ def http_get(url: str, timeout: int = 25, retries: int = 2) -> bytes:
             last_err = exc
             if attempt < retries:
                 time.sleep(1.2 * (attempt + 1))
-        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+        except (urllib.error.URLError, ssl.SSLError, TimeoutError, OSError) as exc:
             last_err = exc
+            # Fallback to system curl (Windows Schannel) when Python OpenSSL hits SSLEOFError
+            if curl_bin:
+                try:
+                    proc = subprocess.run(
+                        [curl_bin, "-fsSL", "--max-time", str(timeout), "-A", USER_AGENT, url],
+                        capture_output=True,
+                        timeout=timeout + 5,
+                    )
+                    if proc.returncode == 0 and proc.stdout:
+                        return proc.stdout
+                    err_txt = proc.stderr.decode("utf-8", errors="replace")
+                    if "429" in err_txt:
+                        raise RuntimeError(f"HTTP 429 rate-limited for {url[:100]}")
+                    last_err = RuntimeError(f"curl rc={proc.returncode}: {err_txt.strip()[:120]}")
+                except RuntimeError:
+                    raise
+                except Exception as cexc:
+                    last_err = cexc
             if attempt < retries:
                 time.sleep(1.2 * (attempt + 1))
     raise RuntimeError(f"HTTP GET failed for {url[:120]}: {last_err}")
