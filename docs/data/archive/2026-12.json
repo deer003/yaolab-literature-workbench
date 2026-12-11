@@ -5,13 +5,13 @@
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
     "window_end": "2026-12-11",
-    "updated_at": "2026-12-11 09:40:20",
-    "total_selected": 118,
+    "updated_at": "2026-12-11 15:35:02",
+    "total_selected": 122,
     "counts": {
       "cell": 18,
-      "protein": 24,
+      "protein": 26,
       "probe": 36,
-      "cas": 40
+      "cas": 42
     }
   },
   "subgroups": {
@@ -1197,6 +1197,121 @@
         "archived_at": "2026-12-08 09:33:04"
       },
       {
+        "id": "doi:10.1021/jacs.6c13194",
+        "pmid": "43165874",
+        "doi": "10.1021/jacs.6c13194",
+        "title": "pH Effects in Lanmodulin Enable Adjacent REE Separation",
+        "abstract": "Middle and heavy rare earth elements (MREEs and HREEs) are among the most valuable and strategically important rare earths, making their efficient separation critical for securing resilient supply chains for energy and defense applications. The lanmodulin (LanM) protein is an attractive candidate for this challenge because it exhibits its highest selectivity within the M/HREE range. To date, REE separations with LanM have been performed by chromatographic desorption with either HCl or chelators. Here, we show that buffered elution operationalizes a previously unrecognized low-pH selectivity enhancement in LanM, enabling desorption under conditions of maximal intra-REE selectivity and, consequently, the separation of adjacent and near-adjacent M/HREEs. For example, an equimolar mixture of Tb3+ and Dy3+ was separated to 95% purity at 59% yield, a 5-fold higher yield than the previously used HCl effluent. Furthermore, by employing a buffer gradient, an equimolar mixture of Sm3+, Gd3+, Dy3+, and Y3+ was separated to 99.5% purity at 87% yield, with only a 3.33 min column residence time. These results represent a marked enhancement in the efficiency of protein-based REE separations. A subsequent thermodynamics experiment revealed a strong separation enhancement at low pH values. Structural analysis and molecular dynamics simulations suggested that five salt bridges, hydrogen bonds between charged basic and acidic side chains, spanning LanM's metal binding domain form the mechanistic basis for this beneficial pH effect.",
+        "authors": [
+          "Seidel J",
+          "Dong Z",
+          "Brady N",
+          "Harward N",
+          "Gates H",
+          "Chang E",
+          "Diep P",
+          "Uychoco P"
+        ],
+        "journal": "Journal of the American Chemical Society",
+        "pub_date": "2026-12-10",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/jacs.6c13194",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 25.25,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 35.25,
+        "matched_keywords": [
+          "lanmodulin",
+          "rare earth",
+          "molecular dynamics"
+        ],
+        "zh_subtopics": [
+          "稀土/铀酰金属结合蛋白"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「稀土/铀酰金属结合蛋白」方向，命中关键技术/靶点：lanmodulin、rare earth、molecular dynamics。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Journal of the American Chemical Society》的论文《pH Effects in Lanmodulin Enable Adjacent REE Separation》围绕稀土/铀酰金属结合蛋白方向开展研究，核心聚焦：Middle and heavy rare earth elements (MREEs and HREEs) are among the most valuable and strategically important rare earths, making their efficient separation cr。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 lanmodulin、rare earth、molecular dynamics 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "对蛋白组聚焦的 Lanmodulin、稀土元素选择性分离及海水提铀结合蛋白改造具有直接的机制参考与性能对标价值。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-11 15:35:02"
+      },
+      {
+        "id": "doi:10.1038/s41592-026-03340-2",
+        "pmid": "43149754",
+        "doi": "10.1038/s41592-026-03340-2",
+        "title": "De novo design of RNA and nucleoprotein complexes",
+        "abstract": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy. Here we describe a generative diffusion framework, RoseTTAFold diffusion-polymer (RFDpoly), for generalized de novo biopolymer (RNA, DNA and protein) design and use it to create diverse and designable RNA structures. We design RNA structures with new folds and experimentally validate them using a combination of chemical footprinting (SHAPE-seq) and electron microscopy. We further use this approach to design protein-nucleic acid assemblies; the crystal structure of one such design is nearly identical to the design model. This work demonstrates that principles of structure-based de novo protein design can be extended to nucleic acids, providing a route toward the structural design of RNA architectures and protein-nucleic acid complexes.",
+        "authors": [
+          "Favor A",
+          "Quijano R",
+          "Chernova E",
+          "Kubaney A",
+          "Weidle C",
+          "Esler MA",
+          "McHugh L",
+          "Carr A"
+        ],
+        "journal": "Nature methods",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41592-026-03340-2",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 16.2,
+          "probe": 0.0,
+          "cas": 9.0
+        },
+        "total_score": 26.2,
+        "matched_keywords": [
+          "de novo protein",
+          "protein design",
+          "rosettafold",
+          "generative"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：de novo protein、protein design、rosettafold、generative；同时交叉关联Cas 组。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对复杂RNA三级结构与核蛋白复合物从头设计远滞后于蛋白质设计的难题，开发了通用生物高分子生成扩散框架RoseTTAFold diffusion-polymer（RFDpoly），实现了全新折叠RNA结构及蛋白-核酸复合物从头设计，并经SHAPE-seq化学足迹、电镜及与设计模型高度吻合的晶体结构验证。",
+          "innovation": "首次将基于结构的生成扩散从头设计范式从单一蛋白质推广至RNA、DNA与蛋白质统一的通用高分子生成框架，无需受限于天然核酸折叠模板即可原子精度构筑新颖RNA三级拓扑及蛋白-核酸组装界面。",
+          "help": "作为追踪学者David Baker（华盛顿大学蛋白质设计研究所，A线）的最新方法学突破，对Cas组（雷春阳）极具前瞻价值，可借助RFDpoly启发新一代合成guide RNA骨架或人工核酸酶-RNA复合物的从头结构设计，拓展CRISPR系统元件改造空间。",
+          "source": "ai"
+        },
+        "archived_at": "2026-12-11 15:35:02"
+      },
+      {
         "id": "doi:10.1126/sciadv.ady1529",
         "pmid": "43124186",
         "doi": "10.1126/sciadv.ady1529",
@@ -1599,10 +1714,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.07.771309",
-        "pdf_url": "https://doi.org/10.64898/2026.12.07.771309",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -1650,10 +1765,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.11.29.770055",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.11.29.770055.full.pdf",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -1756,10 +1871,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.07.772011",
-        "pdf_url": "https://doi.org/10.64898/2026.12.07.772011",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -1920,10 +2035,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.04.771467",
-        "pdf_url": "https://doi.org/10.64898/2026.12.04.771467",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -4176,7 +4291,7 @@
         "pmid": "",
         "doi": "10.64898/2026.12.04.771355",
         "title": "Telecom-band interferometric near-infrared spectroscopy (telecom iNIRS) trades late photons for slower tissue decorrelation",
-        "abstract": "Monitoring muscle reperfusion after ischemia can help assess microvascular function. Late-arriving photons increase sensitivity to deeper tissue, but rapid field decorrelation requires fast sampling. We used interferometric near-infrared spectroscopy at 780, 852, and 1300 nm to measure forearm cuff responses in five participants. At 1300 nm, the late-gate relative blood flow index fell during occlusion and exceeded baseline after release. Post-release late-gate decorrelation times were 467 micro second at 1300 nm and 229 micro second at 852 nm. Slower decorrelation could ease sampling, although Monte Carlo simulations predicted 50-fold fewer late-gate photons per launched photon at 1300 nm than at 852 nm.",
+        "abstract": "Monitoring muscle reperfusion after ischemia can help assess microvascular function. Late-arriving photons increase sensitivity to deeper tissue, but rapid field decorrelation requires fast sampling. We used interferometric near-infrared spectroscopy at 780, 852, and 1300 nm to measure forearm cuff responses in five participants. At 1300 nm, the late-gate relative blood flow index fell during occlusion and exceeded baseline after release. Post-release late-gate decorrelation times were 467 µs at 1300 nm and 229 µs at 852 nm. Slower decorrelation could ease sampling, although Monte Carlo simulations predicted 50-fold fewer late-gate photons per launched photon at 1300 nm than at 852 nm.",
         "authors": [
           "Mogharari N",
           "Marzejon M",
@@ -5619,7 +5734,7 @@
         "pmid": "",
         "doi": "10.64898/2026.12.03.771211",
         "title": "Zero-shot de novo design of covalent protein binders",
-        "abstract": "Proteins that form covalent bonds with their partners are a growing class of molecular probes and potential drugs. Established methods to engineer covalent protein binders generally first develop a noncovalent binder, then modify it by introducing reactive sidechains. However, the geometry of the noncovalent complex is not always conducive to conversion into a proximity-induced covalent binder. We instead first identify a potentially reactive sidechain on the receptor surface and then design a binder around the site. We illustrate the approach with the human epidermal growth factor receptor 2 (HER2), targeting Tyr112 on its extracellular domain. We form a virtual covalent bond between Tyr112 and a proximity-induced probe, fluorosulfate-L-tyrosine, around which we use computational de novo protein design to build a full protein binder. Molecular dynamics simulations are then used to assure the structural stability of the complex and the proximity of the reactive groups. The resulting de novo proteins bind reversibly to the HER2 with sub-micromolar affinity, and their fluorosulfate-L-tyrosine-containing versions selectively label HER2-overexpressing cancer cells.",
+        "abstract": "ABSTRACT Proteins that form covalent bonds with their partners are a growing class of molecular probes and potential drugs. Established methods to engineer covalent protein binders generally first develop a noncovalent binder, then modify it by introducing reactive sidechains. However, the geometry of the noncovalent complex is not always conducive to conversion into a proximity-induced covalent binder. We instead first identify a potentially reactive sidechain on the receptor surface and then design a binder around the site. We illustrate the approach with the human epidermal growth factor receptor 2 (HER2), targeting Tyr112 on its extracellular domain. We form a virtual covalent bond between Tyr112 and a proximity-induced probe, fluorosulfate-L-tyrosine, around which we use computational de novo protein design to build a full protein binder. Molecular dynamics simulations are then used to assure the structural stability of the complex and the proximity of the reactive groups. The resulting de novo proteins bind reversibly to the HER2 with sub-micromolar affinity, and their fluorosulfate-L-tyrosine-containing versions selectively label HER2-overexpressing cancer cells. Abstract Figure",
         "authors": [
           "Horst M",
           "Chen H",
@@ -5636,10 +5751,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
+        "source": "EuropePMC(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.03.771211",
-        "pdf_url": "https://doi.org/10.64898/2026.12.03.771211",
+        "pdf_url": "",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "William DeGrado",
@@ -5705,10 +5820,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
+        "source": "EuropePMC(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.05.771650",
-        "pdf_url": "https://doi.org/10.64898/2026.12.05.771650",
+        "pdf_url": "",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "David Baker",
@@ -5771,10 +5886,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
+        "source": "EuropePMC(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.07.771984",
-        "pdf_url": "https://doi.org/10.64898/2026.12.07.771984",
+        "pdf_url": "",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "William DeGrado",
@@ -6073,8 +6188,8 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.analchem.6c05852",
         "pdf_url": "",
@@ -6572,10 +6687,10 @@
         "journal_tier_label": "ACS / 高分子 / 权威",
         "rna_probe_focus": false,
         "zh_summary": {
-          "what": "发表于《Analytical chemistry》的论文《Triple-Signal Amplification Mechanism-Integrated Organic Photoelectrochemical Transistor Biosensor for Ultrasensitive Cortisol Analysis》围绕生物传感/生物传感器方向开展研究，核心聚焦：Organic optoelectrochemical transistor (OPECT) biosensors suffer from issues such as weak photoelectric conversion, low channel transconductance gain, and insuf。",
-          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor、electrochemical、photoelectrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
-          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
-          "source": "rule"
+          "what": "为解决有机光电化学晶体管（OPECT）光电转换弱、跨导增益低的问题，作者构建了三级级联信号放大OPECT传感器用于痕量皮质醇检测：以原位硫化制备的In-DA@In2S3异质结为光敏栅极促进载流子分离，在PEDOT:PSS沟道中引入EG和GOPS实现约140倍电流放大，并利用靶标触发杂交链式反应（HCR）组装双足DNA框架嵌入亚甲基蓝，实现1 pg/mL–1 μg/mL线性检测，检出限低至0.63 pg/mL。",
+          "innovation": "创新点在于从“光敏栅极界面载流子分离-有机半导体沟道跨导放大-DNA纳米结构等温组装富集电活性分子”三个物理化学层级协同设计级联放大机制，打破了传统三电极光电化学传感在信号转换与微弱生物分子响应上的灵敏度极限。",
+          "help": "对Cas组（雷春阳）在超灵敏生物传感接口构建方面有参考价值：其中“靶标触发HCR自组装DNA框架富集电活性染料亚甲基蓝”的核酸信号放大策略，可与CRISPR-Cas靶标识别或反式切割开关相结合，拓展Cas传感体系向OPECT等高增益便携式光电传感器件的跨平台集成。",
+          "source": "ai"
         },
         "archived_at": "2026-12-10 14:45:05"
       },
@@ -6635,6 +6750,119 @@
           "source": "rule"
         },
         "archived_at": "2026-12-10 14:45:05"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c06721",
+        "pmid": "43153528",
+        "doi": "10.1021/acs.analchem.6c06721",
+        "title": "Repurposing Fc-Selected DNA Aptamer as Anti-Idiotypic Module for Fluorescein-Based Biosensing",
+        "abstract": "Antibody-binding aptamers are attractive adapters for antibody-oriented biosensing, but their practical use depends on rigorous specificity assignment. Here, we re-examined a DNA aptamer originally selected against the Fc region of mouse immunoglobulin G (IgG) and found that its dominant interaction was not universal Fc recognition. In colorimetric microplate assays, the aptamer bound a monoclonal anti-fluorescein IgG (clone 2A3cc) far more strongly than eight of other mouse and rabbit antibodies. Surface plasmon resonance confirmed nanomolar binding to anti-fluorescein IgG (apparent KD = 94 nM), whereas other antibodies bound 20- to 700-fold weaker. Pepsin digestion and surface plasmon resonance analysis showed that F(ab')2 fragments retained comparable binding (apparent KD = 156 nM), assigning the interaction to the Fab region. Free fluorescein and fluorescein-labeled single-stranded DNA inhibited aptamer binding, and a competitive microplate assay detected fluorescein-labeled oligonucleotide down to 0.25 nM. The anti-idiotypic response was preserved when the aptamer was immobilized on gold nanoparticles (GNPs). The free aptamer and aptamer-GNP conjugate were compatible with CRISPR/Cas12a fluorescence detection, in which the aptamer served as the nucleic-acid trigger. These findings show that the aptamer can function as an anti-idiotypic module in competitive assays with the anti-fluorescein IgG.",
+        "authors": [
+          "Gavrilov WY",
+          "Lapshinov NE",
+          "Kamionskaya MV",
+          "Zherdev AV",
+          "Dzantiev BB",
+          "Safenkova IV"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-08",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06721",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 27.75
+        },
+        "total_score": 32.75,
+        "matched_keywords": [
+          "cas12a",
+          "cas12",
+          "crispr",
+          "biosensing"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：cas12a、cas12、crispr、biosensing。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Repurposing Fc-Selected DNA Aptamer as Anti-Idiotypic Module for Fluorescein-Based Biosensing》围绕生物传感/生物传感器方向开展研究，核心聚焦：Antibody-binding aptamers are attractive adapters for antibody-oriented biosensing, but their practical use depends on rigorous specificity assignment。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、crispr、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-11 15:35:02"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c04810",
+        "pmid": "43157997",
+        "doi": "10.1021/acs.analchem.6c04810",
+        "title": "Ultrasensitive Antigen Detection Using Proximity-Enhanced Loop-Mediated Isothermal Nucleic Acid Amplification (PE-LAMP)",
+        "abstract": "Highly sensitive protein detection is critical in research and healthcare diagnostics but remains limited to resource-intensive environments. In contrast, visual readouts, such as lateral flow immunoassay (LFIA)-based diagnostics, are popular due to their simplicity and user-friendly format but lack sensitivity for detecting the low concentrations of proteins that are present early in infections and among asymptomatic individuals. To overcome these limitations, we developed a novel bioanalytical assay utilizing proximity-enhanced loop-mediated isothermal amplification (PE-LAMP) signal transduction with an LFIA readout for protein detection. PE-LAMP integrates protein-specific antibody-antigen binding with the robust nucleic acid-based signal amplification of LAMP. By conjugating pairs of antibodies to overlapping DNA probes, the presence of a target protein brings the DNA strands into proximity, completing a DNA target to directly initiate the LAMP reaction without any additional ligation or washing step. This approach facilitates the rapid detection of low concentration proteins with a clear visual readout and can be performed in 3 steps from sample to answer. Using PE-LAMP, we detected as low as 20 fM (530 fg/mL) HIV-1 p24 antigens on commercially available LFIAs, demonstrating 100x improved sensitivity over existing HIV p24 LFIAs and 10x improvement over laboratory-based HIV p24 assays. The use of PE-LAMP eliminates the need for sophisticated laboratory equipment to detect protein targets in low concentrations, paving a new way for rapid and accessible biomarker detection in clinical and research settings.",
+        "authors": [
+          "Sritong N",
+          "Claure-Dips AL",
+          "Tan E",
+          "Kahn AZ",
+          "Ejendal KFK",
+          "Kinzer-Ursem TL",
+          "Linnes JC"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-09",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c04810",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 27.5
+        },
+        "total_score": 32.5,
+        "matched_keywords": [
+          "bioanalytical",
+          "biomarker detection",
+          "diagnostics",
+          "lamp",
+          "isothermal amplification",
+          "lateral flow"
+        ],
+        "zh_subtopics": [
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物分析/生物检测」方向，命中关键技术/靶点：bioanalytical、biomarker detection、diagnostics、lamp。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Ultrasensitive Antigen Detection Using Proximity-Enhanced Loop-Mediated Isothermal Nucleic Acid Amplification (PE-LAMP)》围绕生物分析/生物检测方向开展研究，核心聚焦：Highly sensitive protein detection is critical in research and healthcare diagnostics but remains limited to resource-intensive environments。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 bioanalytical、biomarker detection、diagnostics、lamp、isothermal amplification 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-11 15:35:02"
       }
     ]
   }

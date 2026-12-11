@@ -1264,5 +1264,23 @@
     "innovation": "创新点在于将特异性互补识别的电聚合分子印迹聚合物（MIP）、高导电比表面积MWCNT电极与毛细驱动纸微流控血浆分离模块一体化集成，无需外部离心预处理即可直接完成全血样本前处理与痕量小分子即时电化学分析。",
     "help": "对Cas组（雷春阳）推进生物传感器的即时检测（PoC）与全血样本应用具有工程借鉴意义：其“μPAD纸基微流控原位分离血浆+丝网印刷电化学电极”的一体化集成设计，可用于解决CRISPR电化学或比色传感器在真实全血样本中面临的预处理繁琐与基质干扰问题，加速临床便携化转化。",
     "source": "ai"
+  },
+  "doi:10.1021/jacs.6c13194": {
+    "what": "发表于《Journal of the American Chemical Society》的论文《pH Effects in Lanmodulin Enable Adjacent REE Separation》围绕稀土/铀酰金属结合蛋白方向开展研究，核心聚焦：Middle and heavy rare earth elements (MREEs and HREEs) are among the most valuable and strategically important rare earths, making their efficient separation cr。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 lanmodulin、rare earth、molecular dynamics 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "对蛋白组聚焦的 Lanmodulin、稀土元素选择性分离及海水提铀结合蛋白改造具有直接的机制参考与性能对标价值。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06721": {
+    "what": "发表于《Analytical chemistry》的论文《Repurposing Fc-Selected DNA Aptamer as Anti-Idiotypic Module for Fluorescein-Based Biosensing》围绕生物传感/生物传感器方向开展研究，核心聚焦：Antibody-binding aptamers are attractive adapters for antibody-oriented biosensing, but their practical use depends on rigorous specificity assignment。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、crispr、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c04810": {
+    "what": "发表于《Analytical chemistry》的论文《Ultrasensitive Antigen Detection Using Proximity-Enhanced Loop-Mediated Isothermal Nucleic Acid Amplification (PE-LAMP)》围绕生物分析/生物检测方向开展研究，核心聚焦：Highly sensitive protein detection is critical in research and healthcare diagnostics but remains limited to resource-intensive environments。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 bioanalytical、biomarker detection、diagnostics、lamp、isothermal amplification 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }
