@@ -1282,5 +1282,23 @@
     "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 bioanalytical、biomarker detection、diagnostics、lamp、isothermal amplification 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
     "source": "rule"
+  },
+  "doi:10.1021/acsnano.6c14356": {
+    "what": "发表于《ACS nano》的论文《Selective Lanthanide Coordination Enables Ligand-Directed Isolation of Tumor-Derived Extracellular Vesicles》围绕稀土/铀酰金属结合蛋白方向开展研究，核心聚焦：Tumor-derived extracellular vesicles (TEVs) serve as theranostic agents in cancer diagnosis and immunotherapy, yet their clinical application is limited by the 。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 lanthanide、molecular dynamics 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "对蛋白组聚焦的 Lanmodulin、稀土元素选择性分离及海水提铀结合蛋白改造具有直接的机制参考与性能对标价值。",
+    "source": "rule"
+  },
+  "doi:10.1038/s41467-026-80211-6": {
+    "what": "发表于《Nature Communications》的论文《PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction》围绕蛋白设计·A线方向开展研究，核心聚焦：Accurate prediction of protein-ligand complexes remains a central challenge in structural biology。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/jacs.6c16710": {
+    "what": "发表于《Journal of the American Chemical Society》的论文《Enzymatic Late-Stage Functionalization of the Natural Product Antibiotic Fidaxomicin and Its Shunt Metabolites》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Late-stage functionalization provides a direct route to diversify natural products and tune the properties of lead structures without resorting to lengthy de no。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 enzyme engineering 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }

@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-11",
-    "updated_at": "2026-12-11 15:35:02",
-    "total_selected": 122,
+    "window_end": "2026-12-12",
+    "updated_at": "2026-12-12 15:01:56",
+    "total_selected": 125,
     "counts": {
       "cell": 18,
-      "protein": 26,
+      "protein": 27,
       "probe": 36,
-      "cas": 42
+      "cas": 44
     }
   },
   "subgroups": {
@@ -1479,6 +1479,61 @@
         "archived_at": "2026-12-06 17:33:31"
       },
       {
+        "id": "doi:10.1021/acsnano.6c14356",
+        "pmid": "43172882",
+        "doi": "10.1021/acsnano.6c14356",
+        "title": "Selective Lanthanide Coordination Enables Ligand-Directed Isolation of Tumor-Derived Extracellular Vesicles",
+        "abstract": "Tumor-derived extracellular vesicles (TEVs) serve as theranostic agents in cancer diagnosis and immunotherapy, yet their clinical application is limited by the lack of methods that can isolate disease-relevant subpopulations with ligand-directed selectivity. Here, we report a chemically defined europium (Eu3+)-tagging strategy that enables the selective capture of TEVs through Eu3+-sialic acid (SA) coordination. Exploiting aberrantly elevated sialylation on the TEV surface, a bimetallic cobalt (Co2+)/Eu3+ complex undergoes SA-triggered partial Eu3+ displacement, generating a Eu3+-glycan chelate as a chemical recognition handle for TEV isolation. Spectroscopic characterization, density functional theory calculations, and molecular dynamics simulations delineate the energetics and structural basis of the coordination process, revealing fluorescence activation upon glycan binding and supporting the nature of Eu3+-selective coordination in complex biological environments. This chemical isolation method enables antibody-free isolation of TEVs that retain membrane integrity and intact surface proteins by using conventional benchtop centrifugation. The resulting Eu3+-tagged TEVs, termed antigenically active extracellular vesicles (aEVs), exhibit enhanced homotypic tumor targeting and surface protein-dependent immunomodulatory properties, allowing glycan-level profiling and inducing innate and inflammatory activation with delayed tumor growth in triple-negative breast cancer. This work establishes Eu3+-glycan coordination chemistry as a strategy for ligand-directed TEV isolation, integrating molecular profiling with an immunotherapeutic evaluation.",
+        "authors": [
+          "Zhang T",
+          "Zhen X",
+          "Jia L",
+          "Lin Y",
+          "Chen Y",
+          "Li M",
+          "Ma S",
+          "Zhou R"
+        ],
+        "journal": "ACS nano",
+        "pub_date": "2026-12-12",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acsnano.6c14356",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 12.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 17.0,
+        "matched_keywords": [
+          "lanthanide",
+          "molecular dynamics"
+        ],
+        "zh_subtopics": [
+          "稀土/铀酰金属结合蛋白"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合蛋白组「稀土/铀酰金属结合蛋白」方向，命中关键技术/靶点：lanthanide、molecular dynamics。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《ACS nano》的论文《Selective Lanthanide Coordination Enables Ligand-Directed Isolation of Tumor-Derived Extracellular Vesicles》围绕稀土/铀酰金属结合蛋白方向开展研究，核心聚焦：Tumor-derived extracellular vesicles (TEVs) serve as theranostic agents in cancer diagnosis and immunotherapy, yet their clinical application is limited by the 。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 lanthanide、molecular dynamics 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "对蛋白组聚焦的 Lanmodulin、稀土元素选择性分离及海水提铀结合蛋白改造具有直接的机制参考与性能对标价值。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-12 15:01:56"
+      },
+      {
         "id": "doi:10.1021/acs.analchem.6c06938",
         "pmid": "43124370",
         "doi": "10.1021/acs.analchem.6c06938",
@@ -1714,10 +1769,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.07.771309",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/09/2026.12.07.771309.full.pdf",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -1765,10 +1820,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.11.29.770055",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.11.29.770055.full.pdf",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -1851,6 +1906,59 @@
         "archived_at": "2026-12-08 09:33:04"
       },
       {
+        "id": "doi:10.64898/2026.11.29.770019",
+        "pmid": "",
+        "doi": "10.64898/2026.11.29.770019",
+        "title": "De novo design of protein binders against scorpion toxins with Claude",
+        "abstract": "Scorpion stings are estimated to kill more than 3,250 people a year, with children the most severely affected. Here we evaluated whether Claude can design binders against medically relevant scorpion toxins. Working from an initial prompt and four follow-ups, Claude chose epitope residues on five sodium-channel toxins that we had selected (Cn2, Ts1, AaH II, AaH I, and LqhIII), generated 318,484 designs, and selected 180, to which we added 31 more with its help, for experimental characterization by Adaptyv Bio and Twist Bioscience. Of the designs tested, 17 bound a toxin they were made against and met our quality criteria. Seven designs bound Cn2, four bound AaH II, four bound AaH I, two bound LqhIII (measured at one lab only), and none met our criteria against Ts1. The tightest Cn2 binder, Cn2-B1, had single-digit nanomolar affinity or better, and a competition assay showed that it competed with LR, an antibody fragment that targets Cn2 at its channel-binding site. Claude also tried to design the multi-toxin binders our prompt called for, but none of the 151 designs made against two or more toxins met our criteria against more than one. We have not yet tested whether any binder neutralizes its toxin, either in functional assays or in vivo . This work shows that Claude can design protein binders with potential therapeutic relevance for scorpion envenomation, suggesting an increasingly important role for AI systems in treating neglected diseases. Graphical abstract Claude designed a de novo protein binder against the scorpion neurotoxin Cn2. A) Drawing of Centruroides noxius ; Cn2, the major toxic component of its venom [66], is shown as a surface from PDB 25IH. B, C) Cryo-electron microscopy structure of human Na V 1.6 with Cn2 bound (PDB 25IH; Cn2 left out in B) [44]. Cn2, a β -toxin, binds receptor site 4, on the voltage sensor of domain II. The motion of sensor and gate, and the Na + ions, are schematic and follow the voltage-sensor trapping mechanism [6]. Symptoms in C are those of severe Centruroides stings [9]. Nerve-impulse traces are schematic, not recordings. D, E) Crystal structure of LR, a human single-chain variable fragment (scFv) reported to neutralize Cn2 and whole venom in mice, bound to Cn2 (PDB 4V1D; RU1, bound to the same Cn2, left out) [18]. In E, the complex is placed on the channel structure by superposing the toxins (C α root-mean-square deviation, RMSD, 0.5 Å; nothing relaxed). In that pose LR overlaps the channel (812 of its 1,741 atoms within 3 Å of a channel atom), so the pair is drawn backed off from the empty site (dashed outline). F to H) Competition biolayer interferometry (BLI) at Twist Bioscience (Figure 3B): Cn2 on the biosensor exposed to buffer (F), LR (G), or RU1 (H), then to Cn2-B1, a 104-residue protein designed with RFdiffusion3. Its complex with Cn2 is a predicted model (ESMFold2); no structure of it has been solved. K D by SPR, approximately 3.1 nM at Adaptyv Bio and 1.7 nM at Twist Bioscience, both estimated to be upper limits (Table 1), which the panel shows with the approximately equal sign (≈). Antibodies are placed from PDB 4V1D by superposing the toxins and drawn as the fragments in that structure; biosensor tip and tether are schematic and not to scale. I) Measured: Cn2-B1’s binding signal after each antibody as a percentage of its signal after buffer, with that run’s IgG control subtracted from both (Figure 6D; Table S22; Section S4.1). RU1, which binds a separate epitope, reduced LR’s own signal by 14%, so a loss of 16% is about what an antibody bound elsewhere on Cn2 costs. J) The predicted complex of F placed on the channel structure by superposing the toxins (C α RMSD 0.5 Å). In that pose Cn2-B1 overlaps the channel (423 of its 834 atoms within 3 Å of a channel atom), as LR does in E, and covers 16 of the 20 residues of Cn2’s channel-binding site; LR covers 12 in the crystal structure (Figure 6A). Expected outcome, not yet tested by patch-clamp recordings in cells.",
+        "authors": [
+          "Shanehsazzadeh A",
+          "Horwitz N",
+          "van Geelen J",
+          "Kajderowicz K"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-08",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)+OpenAlex",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.11.29.770019",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.11.29.770019.full.pdf",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 25.0,
+          "probe": 0.0,
+          "cas": 13.5
+        },
+        "total_score": 25.5,
+        "matched_keywords": [
+          "de novo protein",
+          "protein design",
+          "rfdiffusion",
+          "binder"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：de novo protein、protein design、rfdiffusion、binder。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对蝎毒蜇伤抗毒素研发难题，作者通过初始提示词与四轮追问引导Claude针对五种钠通道蝎毒素（Cn2、Ts1、AaH II、AaH I、LqhIII）自主选定表位并生成318,484个设计，筛选180个及31个补充设计交由外部实验验证，最终获得17个合格结合蛋白（Cn2-B1达单纳摩尔或更优亲和力且竞争通道结合位点）。",
+          "innovation": "展示了对话式大语言模型智能体驱动的从头抗毒素设计范式，在无需复杂手工编程的情况下完成大规模候选生成与表位竞争性结合体筛选，同时也客观揭示当前多靶标通用设计（151个双/多毒素设计均未达标）及Ts1靶标的局限。",
+          "help": "为蛋白组（黄燕）开展毒素中和蛋白或特定离子通道阻断结合体设计提供了可复制的工作流参考与边界认知：适合采用“AI自主筛选+外部基因合成与高通量亲和力测定”策略快速获取单靶点高亲和竞争性结合体，同时需谨慎评估多特异性设计难度。",
+          "source": "ai"
+        },
+        "archived_at": "2026-12-11 09:40:20"
+      },
+      {
         "id": "doi:10.64898/2026.12.07.772011",
         "pmid": "",
         "doi": "10.64898/2026.12.07.772011",
@@ -1871,10 +1979,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.07.772011",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/09/2026.12.07.772011.full.pdf",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -2035,10 +2143,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.04.771467",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.12.04.771467.full.pdf",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -2173,54 +2281,6 @@
           "what": "这篇综述围绕治疗性蛋白与多肽设计中构象柔性、动态结合及生理环境复杂性难题，系统梳理了人工智能与分子模拟融合的统一框架，涵盖AI结构预测、几何深度学习复合物建模、扩散/流匹配从头设计及AI增强分子动力学四大技术支柱，并回顾了INS018_055等临床管线进展。",
           "innovation": "超越“AI预测”与“物理模拟”割裂的传统视角，提出将生成式AI（已实现亚纳摩尔结合体及>92%大肠杆菌抗菌肽预测准确率）、机器学习力场与增强采样耦合为生理真实环境下的“设计—模拟—验证”闭环自主优化引擎。",
           "help": "为蛋白组（黄燕）规划中长期技术路线提供了系统蓝图：在开展高柔性多肽或跨膜递送蛋白设计时，可将扩散/流匹配生成与AI势能分子动力学及自由能评估串联，弥补静态结构预测在构象动态性与物理一致性上的不足。",
-          "source": "ai"
-        },
-        "archived_at": "2026-12-11 09:40:20"
-      },
-      {
-        "id": "doi:10.64898/2026.11.29.770019",
-        "pmid": "",
-        "doi": "10.64898/2026.11.29.770019",
-        "title": "De novo design of protein binders against scorpion toxins with Claude",
-        "abstract": "Scorpion stings are estimated to kill more than 3,250 people a year, with children the most severely affected. Here we evaluated whether Claude can design binders against medically relevant scorpion toxins. Working from an initial prompt and four follow-ups, Claude chose epitope residues on five sodium-channel toxins that we had selected (Cn2, Ts1, AaH II, AaH I, and LqhIII), generated 318,484 designs, and selected 180, to which we added 31 more with its help, for experimental characterization by Adaptyv Bio and Twist Bioscience. Of the designs tested, 17 bound a toxin they were made against and met our quality criteria. Seven designs bound Cn2, four bound AaH II, four bound AaH I, two bound LqhIII (measured at one lab only), and none met our criteria against Ts1. The tightest Cn2 binder, Cn2-B1, had single-digit nanomolar affinity or better, and a competition assay showed that it competed with LR, an antibody fragment that targets Cn2 at its channel-binding site. Claude also tried to design the multi-toxin binders our prompt called for, but none of the 151 designs made against two or more toxins met our criteria against more than one. We have not yet tested whether any binder neutralizes its toxin, either in functional assays or in vivo. This work shows that Claude can design protein binders with potential therapeutic relevance for scorpion envenomation, suggesting an increasingly important role for AI systems in treating neglected diseases.",
-        "authors": [
-          "Amir Shanehsazzadeh",
-          "Nathaniel Horwitz",
-          "James van Geelen",
-          "Kat Kajderowicz"
-        ],
-        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
-        "pub_date": "2026-12-08",
-        "pub_types": [],
-        "oa_type": "preprint",
-        "source": "OpenAlex",
-        "is_preprint": true,
-        "url": "https://doi.org/10.64898/2026.11.29.770019",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.11.29.770019.full.pdf",
-        "primary_group": "protein",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 10.5,
-          "probe": 0.0,
-          "cas": 0.0
-        },
-        "total_score": 11.0,
-        "matched_keywords": [
-          "binder"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合"
-        ],
-        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：binder。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对蝎毒蜇伤抗毒素研发难题，作者通过初始提示词与四轮追问引导Claude针对五种钠通道蝎毒素（Cn2、Ts1、AaH II、AaH I、LqhIII）自主选定表位并生成318,484个设计，筛选180个及31个补充设计交由外部实验验证，最终获得17个合格结合蛋白（Cn2-B1达单纳摩尔或更优亲和力且竞争通道结合位点）。",
-          "innovation": "展示了对话式大语言模型智能体驱动的从头抗毒素设计范式，在无需复杂手工编程的情况下完成大规模候选生成与表位竞争性结合体筛选，同时也客观揭示当前多靶标通用设计（151个双/多毒素设计均未达标）及Ts1靶标的局限。",
-          "help": "为蛋白组（黄燕）开展毒素中和蛋白或特定离子通道阻断结合体设计提供了可复制的工作流参考与边界认知：适合采用“AI自主筛选+外部基因合成与高通量亲和力测定”策略快速获取单靶点高亲和竞争性结合体，同时需谨慎评估多特异性设计难度。",
           "source": "ai"
         },
         "archived_at": "2026-12-11 09:40:20"
@@ -4181,7 +4241,7 @@
         "pmid": "",
         "doi": "10.64898/2026.12.07.771606",
         "title": "Temporal Inference of Single-Molecule Emission Enables High-Fidelity Dynamic Super-Resolution Imaging in Living Cells",
-        "abstract": "The dynamics and interactions of nanoscale molecular assemblies underlie cell function. Understanding these processes requires high spatial and temporal resolution to resolve their architecture during rapid motion. Single-molecule localization microscopy (SMLM) provides spatial detail but requires sufficient sampling of single-molecule emission patterns within short acquisition windows. Governed by the distinct photophysical properties of the fluorescent probe, these emission patterns overlap in space and time, thereby limiting the achievable resolution and compromising localization fidelity. Here we present TIMEnet, a Temporal Inference of Molecular Emission network that translates the photophysical temporal structure of single-molecule fluorescence into spatial constraints for accurate high-density localization and dynamic super-resolution imaging. Combining generalizable inference and multi-candidate outputs, TIMEnet accommodates high emitter densities and heterogeneous imaging conditions while suppressing artifacts and preserving structural fidelity. Achieving ~15-nm spatial and 2-s temporal resolution, TIMEnet reveals rapid nanoscale dynamics of 50-100-nm endoplasmic reticulum (ER) tubules and quantifies motion of 30-40-nm translocase of the outer mitochondrial membrane (TOM) clusters relative to mitochondria, extending ultrahigh-resolution SMLM to dynamic cellular processes.",
+        "abstract": "The dynamics and interactions of nanoscale molecular assemblies underlie cell function. Understanding these processes requires high spatial and temporal resolution to resolve their architecture during rapid motion. Single-molecule localization microscopy (SMLM) provides spatial detail but requires sufficient sampling of single-molecule emission patterns within short acquisition windows. Governed by the distinct photophysical properties of the fluorescent probe, these emission patterns overlap in space and time, thereby limiting the achievable resolution and compromising localization fidelity. Here we present TIMEnet, a T emporal I nference of M olecular E mission net work that translates the photophysical temporal structure of single-molecule fluorescence into spatial constraints for accurate high-density localization and dynamic super-resolution imaging. Combining generalizable inference and multi-candidate outputs, TIMEnet accommodates high emitter densities and heterogeneous imaging conditions while suppressing artifacts and preserving structural fidelity. Achieving ∼15-nm spatial and 2-s temporal resolution, TIMEnet reveals rapid nanoscale dynamics of 50-100-nm endoplasmic reticulum (ER) tubules and quantifies motion of 30-40-nm translocase of the outer mitochondrial membrane (TOM) clusters relative to mitochondria, extending ultrahigh-resolution SMLM to dynamic cellular processes.",
         "authors": [
           "Zheng Y",
           "Li H",
@@ -4565,6 +4625,69 @@
         "archived_at": "2026-12-11 09:40:20"
       },
       {
+        "id": "doi:10.1038/s41467-026-80211-6",
+        "pmid": "",
+        "doi": "10.1038/s41467-026-80211-6",
+        "title": "PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction",
+        "abstract": "Accurate prediction of protein-ligand complexes remains a central challenge in structural biology. Traditional methods are often computationally inefficient and prone to local minima, while deep learning approaches struggle to capture structural flexibility and physical plausibility. We present PhysDock, a physics-guided diffusion model that integrates (i) all-atom diffusion to model ligand flexibility and protein precision-flexibility (i.e., conformational adjustments); (ii) physical priors as diffusion conditioning, alongside two-phase physics guidance during the denoising diffusion to ensure physical plausibility. PhysDock achieves state-of-the-art performance on redocking benchmarks and outperforms leading models by 15% on more challenging cross-docking tasks. Demonstrating practical utility, PhysDock resolves cannabinoid receptor selectivity across diverse molecules, with accuracy matching experimental observations. It also distinguishes most drug candidates from weak binders in virtual screening of TrkC kinase and identifies candidates with structural insights. PhysDock offers a versatile framework for protein-ligand complex prediction, with potential to accelerate structure-based drug discovery.",
+        "authors": [
+          "Kexin Zhang",
+          "Yuanyuan Ma",
+          "Jiale Yu",
+          "Huiting Luo",
+          "J. Y. Lin",
+          "Yifan Qin",
+          "Xiangcheng Li",
+          "Qian Jiang"
+        ],
+        "journal": "Nature Communications",
+        "pub_date": "2026-12-10",
+        "pub_types": [],
+        "oa_type": "article",
+        "source": "OpenAlex(学者追踪)",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41467-026-80211-6",
+        "pdf_url": "https://doi.org/10.1038/s41467-026-80211-6",
+        "force_group": "cas",
+        "tracked_scholar": {
+          "name_zh": "豆佳宜",
+          "name_en": "Jiayi Dou",
+          "institution": "上海科技大学",
+          "line": "A线",
+          "role": "通讯/末作"
+        },
+        "primary_group": "cas",
+        "cross_groups": [
+          "protein"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 3.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 30.0,
+        "matched_keywords": [
+          "binder"
+        ],
+        "zh_subtopics": [
+          "蛋白设计·A线",
+          "Cas 组核心相关"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】命中 Cas 组追踪学者 豆佳宜（上海科技大学·A线·通讯/末作），方向契合「蛋白设计·A线 / Cas 组核心相关」。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature Communications》的论文《PhysDock: a physics-guided all-atom diffusion model for protein-ligand complex prediction》围绕蛋白设计·A线方向开展研究，核心聚焦：Accurate prediction of protein-ligand complexes remains a central challenge in structural biology。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-12 15:01:56"
+      },
+      {
         "id": "doi:10.1038/s41592-026-03313-5",
         "pmid": "",
         "doi": "10.1038/s41592-026-03313-5",
@@ -4584,10 +4707,11 @@
         "pub_date": "2026-12-07",
         "pub_types": [],
         "oa_type": "article",
-        "source": "OpenAlex+OpenAlex(学者追踪)",
+        "source": "OpenAlex(学者追踪)",
         "is_preprint": false,
         "url": "https://doi.org/10.1038/s41592-026-03313-5",
         "pdf_url": "https://www.nature.com/articles/s41592-026-03313-5.pdf",
+        "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "David Baker",
           "name_en": "David Baker",
@@ -4595,7 +4719,6 @@
           "line": "A线",
           "role": "通讯/末作"
         },
-        "force_group": "cas",
         "primary_group": "cas",
         "cross_groups": [],
         "scores": {
@@ -5463,6 +5586,60 @@
         "archived_at": "2026-12-06 17:33:31"
       },
       {
+        "id": "doi:10.1021/jacs.6c16710",
+        "pmid": "43172887",
+        "doi": "10.1021/jacs.6c16710",
+        "title": "Enzymatic Late-Stage Functionalization of the Natural Product Antibiotic Fidaxomicin and Its Shunt Metabolites",
+        "abstract": "Late-stage functionalization provides a direct route to diversify natural products and tune the properties of lead structures without resorting to lengthy de novo synthesis. Biocatalysis is particularly powerful in this setting, as enzymes install functional groups directly onto intricate scaffolds under mild aqueous conditions. FeII/α-ketoglutarate-dependent dioxygenases (αKGDs) are compelling catalysts for C-H functionalization, mediating hydroxylation and related reactions with high regio- and stereocontrol. The αKGD WelO5* from Hapalosiphon welwitschii IC-52-3, a free-standing halogenase, has been used for such transformations, but its substrate scope has so far been limited to small, moderately lipophilic molecules. Here, we screened a focused library of WelO5* variants against fidaxomicin, a clinically used 18-membered macrolactone antibiotic, and identified variants that selectively hydroxylate the peripheral isobutyrate ester, delivering a new antibiotic candidate that retains potency against Clostridioides difficile and Mycobacterium tuberculosis. Extending the substrate panel to shunt metabolites and congeners revealed that peripheral sugar and arene substitutions switch the enzymatic regioselectivity between the isobutyrate and the macrolactone core. Notably, these patterns are recoverable by hierarchical clustering of conversion data alone. Supported by bioinformatic analysis, we conclude that additional peripheral substrate-enzyme interactions, rather than only the expected active site geometry, govern regioselectivity and provide a tractable handle for future enzyme engineering campaigns.",
+        "authors": [
+          "Taubitz J",
+          "Jelmini N",
+          "Jung E",
+          "Kumar A",
+          "Dorst A",
+          "Costafrolaz J",
+          "Dittmann S",
+          "Griesser T"
+        ],
+        "journal": "Journal of the American Chemical Society",
+        "pub_date": "2026-12-12",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/jacs.6c16710",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 14.5,
+        "matched_keywords": [
+          "enzyme engineering"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：enzyme engineering。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Journal of the American Chemical Society》的论文《Enzymatic Late-Stage Functionalization of the Natural Product Antibiotic Fidaxomicin and Its Shunt Metabolites》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Late-stage functionalization provides a direct route to diversify natural products and tune the properties of lead structures without resorting to lengthy de no。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 enzyme engineering 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-12 15:01:56"
+      },
+      {
         "id": "doi:10.1126/science.aed2894",
         "pmid": "43165666",
         "doi": "10.1126/science.aed2894",
@@ -5751,10 +5928,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)",
+        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.03.771211",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.12.03.771211.full.pdf",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "William DeGrado",
@@ -5820,10 +5997,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)",
+        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.05.771650",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/09/2026.12.05.771650.full.pdf",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "David Baker",
@@ -5886,10 +6063,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)",
+        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.07.771984",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/09/2026.12.07.771984.full.pdf",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "William DeGrado",
@@ -5935,8 +6112,8 @@
         "id": "doi:10.64898/2026.12.04.771313",
         "pmid": "",
         "doi": "10.64898/2026.12.04.771313",
-        "title": "Expanding protein language models beyond natural sequences improves single sequence structure prediction",
-        "abstract": "Predicting a protein's structure from its sequence remains difficult when few related sequences are known. Proteins with very different sequences can share a fold, but natural sequence databases capture only part of this variation. We asked whether designing additional sequences on known backbones could help a model recognize known folds in natural proteins. We designed sequences on representative CATH domain backbones and mixed them with natural sequences to fine-tune ESM-2, the language model in ESMFold. The resulting predictor, ESMPrime, recovered the fold for 85 of 640 proteins that ESMFold had predicted poorly, including 33 structures released after the CATH cutoff. These rescued proteins had few natural homologs, whereas the designs substantially expanded their sequence coverage; in contrast, the designs added little coverage for targets that did not improve. We also fine-tuned the language model in ESMFold2, which had been pretrained on a larger collection of natural sequences. The resulting ESMFold2-Prime rescued 186 targets, including 55 that met the rescue criterion only after designed sequence adaptation. These findings show that known structures can guide the design of training sequences that help language models recognize folds even where natural sequence data are sparse.",
+        "title": "Expanding protein language models beyond natural sequences improves single-sequence structure prediction",
+        "abstract": "Predicting a protein’s structure from its sequence remains difficult when few related sequences are known. Proteins with very different sequences can share a fold, but natural sequence databases capture only part of this variation. We asked whether designing additional sequences on known backbones could help a model recognize known folds in natural proteins. We designed sequences on representative CATH domain backbones and mixed them with natural sequences to fine-tune ESM-2, the language model in ESMFold. The resulting predictor, ESMPrime, recovered the fold for 85 of 640 proteins that ESMFold had predicted poorly, including 33 structures released after the CATH cutoff. These rescued proteins had few natural homologs, whereas the designs substantially expanded their sequence coverage; in contrast, the designs added little coverage for targets that did not improve. We also fine-tuned the language model in ESMFold2, which had been pretrained on a larger collection of natural sequences. The resulting ESMFold2-Prime rescued 186 targets, including 55 that met the rescue criterion only after designed sequence adaptation. These findings show that known structures can guide the design of training sequences that help language models recognize folds even where natural sequence data are sparse.",
         "authors": [
           "Min Su Yoon",
           "Minkyung Baek"
@@ -6188,8 +6365,8 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.analchem.6c05852",
         "pdf_url": "",
