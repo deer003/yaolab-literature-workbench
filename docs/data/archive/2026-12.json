@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-12",
-    "updated_at": "2026-12-12 15:01:56",
-    "total_selected": 125,
+    "window_end": "2026-12-13",
+    "updated_at": "2026-12-13 13:45:03",
+    "total_selected": 129,
     "counts": {
       "cell": 18,
       "protein": 27,
-      "probe": 36,
-      "cas": 44
+      "probe": 37,
+      "cas": 47
     }
   },
   "subgroups": {
@@ -1700,7 +1700,7 @@
         "pmid": "",
         "doi": "10.64898/2026.12.06.771165",
         "title": "Efficient search brings accessible protein design to the laptop",
-        "abstract": "Design: ing proteins with new functions could transform biology, medicine and biotechnology, but the computational resources and technical expertise required remain barriers to widespread use. We sought to address both barriers by making protein design efficient enough to run on a laptop and, by focusing on M-series Macs, integrating these methods into a single application, iProteinStudio, with an intuitive graphical interface that requires no programming experience. We reasoned that existing state-of-the-art generative models could be used more efficiently by treating their outputs as starting points for further refinement. By iteratively redesigning sequences, predicting the resulting structures and advancing several of the highest-scoring candidates at each round (beam search), we substantially increased the throughput of protein design. Combining RFdiffusion4 (RFD4-Proteina) with ESMFold2-Full in this way increased design throughput per GPU-hour by a geometric mean of 7.4-fold over native RFD4 sampling across 4 protein targets, as assessed by both ESMFold2-Full and AlphaFold 3 (AF3). Our beam search also outperformed BindCraft2, BoltzGen and Proteina-Complexa by 24–457-fold in AF3-confirmed design throughput. Beam search also proved useful for challenging design problems, yielding 18 candidate minibinders against the TNFα trimer that passed both predictors, whereas RFD4's native beam search and the three other pipelines yielded none. This efficiency enabled us to obtain 241 candidate PD-L1 binders per workflow hour on a MacBook Pro that passed both predictors, outperforming the AF3-confirmed native output of BindCraft2 and BoltzGen on NVIDIA RTX 5090 GPUs by 25.8- and 38.2-fold, respectively. We could even design 23 candidate nanobodies against α-bungarotoxin on the laptop that passed both predictors, whereas native sampling, fixed-backbone redesign and iterative refinement yielded none. As our search relies solely on forward passes through pretrained models, the models and selection criteria can be readily exchanged to suit different design problems. We exploited this modularity to design candidate binders against flexible peptide tags, specific allergen epitopes and small molecules, and to investigate binding-site preorganisation. iProteinStudio combines efficient search, an integrated graphical interface and AI-assisted tools to support protein design on a laptop.",
+        "abstract": "Design: ing proteins with new functions could transform biology, medicine and biotechnology, but the computational resources and technical expertise required remain barriers to widespread use. We sought to address both barriers by making protein design efficient enough to run on a laptop and, by focusing on M-series Macs, integrating these methods into a single application, iProteinStudio, with an intuitive graphical interface that requires no programming experience. We reasoned that existing state-of-the-art generative models could be used more efficiently by treating their outputs as starting points for further refinement. By iteratively redesigning sequences, predicting the resulting structures and advancing several of the highest-scoring candidates at each round (beam search), we substantially increased the throughput of protein design. Combining RFdiffusion4 (RFD4-Proteina) with ESMFold2-Full in this way increased design throughput per GPU-hour by a geometric mean of 7.4-fold over native RFD4 sampling across 4 protein targets, as assessed by both ESMFold2-Full and AlphaFold 3 (AF3). Our beam search also outperformed BindCraft2, BoltzGen and Proteina-Complexa by 24–457-fold in AF3-confirmed design throughput. Beam search also proved useful for challenging design problems, yielding 18 candidate minibinders against the TNFα trimer that passed both predictors, whereas RFD4’s native beam search and the three other pipelines yielded none. This efficiency enabled us to obtain 241 candidate PD-L1 binders per workflow hour on a MacBook Pro that passed both predictors, outperforming the AF3-confirmed native output of BindCraft2 and BoltzGen on NVIDIA RTX 5090 GPUs by 25.8- and 38.2-fold, respectively. We could even design 23 candidate nanobodies against α-bungarotoxin on the laptop that passed both predictors, whereas native sampling, fixed-backbone redesign and iterative refinement yielded none. As our search relies solely on forward passes through pretrained models, the models and selection criteria can be readily exchanged to suit different design problems. We exploited this modularity to design candidate binders against flexible peptide tags, specific allergen epitopes and small molecules, and to investigate binding-site preorganisation. iProteinStudio combines efficient search, an integrated graphical interface and AI-assisted tools to support protein design on a laptop.",
         "authors": [
           "Fryer TJ",
           "Kiesewetter L",
@@ -1754,13 +1754,13 @@
         "pmid": "",
         "doi": "10.64898/2026.12.07.771309",
         "title": "Partial and modular design of protein binders with PartialCraft",
-        "abstract": "Protein-protein interactions are critical for the correct functioning and regulation of many cellular processes. Perturbing known biological interfaces to modulate regulation or the design of protein binders that can mimic these interactions has substantial therapeutic, diagnostic and biotechnology value. Current AI protein design methods can be categorised into hallucination, diffusion or protein language models. Diffusion models are less computationally taxing than hallucination models and they are more commonly applied in protein design pipelines (e.g. RFdiffusion, BoltzGen). However, substantial empirical success was demonstrated using AlphaFold2-Multimer to perform hallucination of protein binders, culminating in the release of the state-of-the-art de novo binder design tool, BindCraft, in late 2025. In parallel, successful binder redesign has been demonstrated through the partial diffusion of known binders or utilisation of scaffold-based approaches. Such approaches can improve binding affinity of binders or provide a scaffold improving downstream success. Here, we present PartialCraft, an extension of BindCraft which leverages AlphaFold2 backpropagation to perform hallucination and can perform motif scaffolding around a peptide, binder re-design, and redesign of a known biological interface. We benchmarked PartialCraft against different targets and demonstrated it performed comparably or better than state of the art design tools. We also analysed the impact of commonly used stochastic filters and demonstrated non-deterministic filters can erroneously accept or discard binders at random. Finally, we analysed the impact of bias to drive biochemical and biophysical qualities and created the standalone package NudgeMPNN, a modification of ProteinMPNN, to enable steering of designs.",
+        "abstract": "Protein-protein interactions are critical for the correct functioning and regulation of many cellular processes. Perturbing known biological interfaces to modulate regulation or the design of protein binders that can mimic these interactions has substantial therapeutic, diagnostic and biotechnology value. Current AI protein design methods can be categorised into hallucination, diffusion or protein language models. Diffusion models are less computationally taxing than hallucination models and they are more commonly applied in protein design pipelines (e.g. RFdiffusion, BoltzGen). However, substantial empirical success was demonstrated using AlphaFold2-Multimer to perform hallucination of protein binders, culminating in the release of the state-of-the-art de novo binder design tool, BindCraft, in late 2025. In parallel, successful binder redesign has been demonstrated through the partial diffusion of known binders or utilisation of scaffold-based approaches. Such approaches can improve binding affinity of binders or provide a scaffold improving downstream success. Here, we present PartialCraft , an extension of BindCraft which leverages AlphaFold2 backpropagation to perform hallucination and can perform motif scaffolding around a peptide, binder re-design, and redesign of a known biological interface. We benchmarked PartialCraft against different targets and demonstrated it performed comparably or better than state of the art design tools. We also analysed the impact of commonly used stochastic filters and demonstrated non-deterministic filters can erroneously accept or discard binders at random. Finally, we analysed the impact of bias to drive biochemical and biophysical qualities and created the standalone package NudgeMPNN, a modification of ProteinMPNN, to enable steering of designs.",
         "authors": [
           "Silke B",
           "Silke D",
-          "Lucet I",
+          "Lucet IS",
           "Silke J",
-          "Williams S",
+          "Williams SJ",
           "Hardy JM"
         ],
         "journal": "bioRxiv",
@@ -1769,10 +1769,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.07.771309",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/09/2026.12.07.771309.full.pdf",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -1810,7 +1810,7 @@
         "pmid": "",
         "doi": "10.64898/2026.11.29.770055",
         "title": "Autonomous de novo protein binder design with Claude",
-        "abstract": "Deep-learning methods for protein structure generation, sequence design, and structure prediction now enable de novo binder design against many targets using only tens of designs. A design campaign nonetheless demands expertise that spans target biology, structural modeling, and a fast-moving set of computational tools, as well as days of orchestrating software and compute. We asked how much of this expertise and labor an AI agent could supply. We wrote the working knowledge of a binder design campaign into a single protocol prompt that specifies no epitope, scaffold, or sequence for any target. Working from it, and without human input into any design decision except as described in Methods, Claude Opus 4.8 and Mythos Preview ran 24- to 48-hour campaigns against 16 targets. They researched each target, chose epitopes, installed and ran open-source protein design and structure-prediction models, optimized their candidates in silico, and delivered 30 ranked designs per target. Two independent contract research organizations synthesized every ordered design exactly as delivered and measured its binding, with 15 of the 16 targets giving interpretable measurements. Claude designed binders against 14 of them, and 354 of 1,320 designs bound, a hit rate of 27%; among the designs ranked first for each target in each campaign that covered 13 or more targets, 49% bound. Designing against 14 targets at once in a single 48-hour session, Mythos Preview and Opus 4.8 achieved hit rates of 26.7% and 22.6%; designing against one target at a time in 24-hour sessions, Mythos Preview's hit rate was 35.1%. On the E3 ligase subunit RBX1, recently the subject of an open design competition in which 9 of 245 de novo designs bound, 28 of Claude's 90 designs bound. The tightest of them bound with a KD of 3.9 nM, against 45 nM for the competition's winning entry re-synthesized and measured on the same plate. Although cross-species reactivity was only a secondary objective of the prompt, 130 of the 233 binders with an evaluable titration against the mouse ortholog of their target also bound it. Every model Claude used is open-source, which places campaigns of this kind within reach of any laboratory. We release the prompts, computational models of all 1,440 designs, and the binding data for the 1,320 designs with reliable measurements as a reproducible protocol for autonomous binder design and a benchmark dataset for the field.",
+        "abstract": "Deep-learning methods for protein structure generation, sequence design, and structure prediction now enable de novo binder design against many targets using only tens of designs. A design campaign nonetheless demands expertise that spans target biology, structural modeling, and a fast-moving set of computational tools, as well as days of orchestrating software and compute. We asked how much of this expertise and labor an AI agent could supply. We wrote the working knowledge of a binder design campaign into a single protocol prompt that specifies no epitope, scaffold, or sequence for any target. Working from it, and without human input into any design decision except as described in Methods, Claude Opus 4.8 and Mythos Preview ran 24– to 48-hour campaigns against 16 targets. They researched each target, chose epitopes, installed and ran open-source protein design and structure-prediction models, optimized their candidates in silico , and delivered 30 ranked designs per target. Two independent contract research organizations synthesized every ordered design exactly as delivered and measured its binding, with 15 of the 16 targets giving interpretable measurements. Claude designed binders against 14 of them, and 354 of 1,320 designs bound, a hit rate of 27%; among the designs ranked first for each target in each campaign that covered 13 or more targets, 49% bound. Designing against 14 targets at once in a single 48-hour session, Mythos Preview and Opus 4.8 achieved hit rates of 26.7% and 22.6%; designing against one target at a time in 24-hour sessions, Mythos Preview’s hit rate was 35.1%. On the E3 ligase subunit RBX1, recently the subject of an open design competition in which 9 of 245 de novo designs bound, 28 of Claude’s 90 designs bound. The tightest of them bound with a K D of 3.9 nM, against 45 nM for the competition’s winning entry re-synthesized and measured on the same plate. Although cross-species reactivity was only a secondary objective of the prompt, 130 of the 233 binders with an evaluable titration against the mouse ortholog of their target also bound it. Every model Claude used is open-source, which places campaigns of this kind within reach of any laboratory. 1 We release the prompts, computational models of all 1,440 designs, and the binding data for the 1,320 designs with reliable measurements as a reproducible protocol for autonomous binder design and a benchmark dataset for the field. 2",
         "authors": [
           "Shanehsazzadeh A"
         ],
@@ -1820,10 +1820,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.11.29.770055",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.11.29.770055.full.pdf",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -1923,10 +1923,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.11.29.770019",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.11.29.770019.full.pdf",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -1979,10 +1979,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.07.772011",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/09/2026.12.07.772011.full.pdf",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -2009,6 +2009,63 @@
           "what": "针对本质无序区（IDR）序列特征如何决定“仅序列”共折叠从头设计结合蛋白成败的问题，作者将长链IDR切分为重叠短肽并系统扫描构建“可结合性”图谱，发现IDR内可结合区与不可结合区交替分布且常与功能区重合，进而提炼出决定可结合性的序列特征。",
           "innovation": "首次提出基于重叠肽扫描的IDR可结合性图谱绘制策略，定量揭示高可结合靶肽通常具有适中比例的带电与疏水残基、较低的二级结构破坏残基比例，以及通过疏水矩体现的在结合态形成两亲性二级结构元件的能力。",
           "help": "为蛋白组（黄燕）靶向无序蛋白区域（如转录调控或相分离相关IDR）设计结合蛋白提供了清晰的前期靶点筛选准则：可在开展高成本共折叠生成前，依据疏水矩与残基组成优先锁定高成药性/高可结合线性表位。",
+          "source": "ai"
+        },
+        "archived_at": "2026-12-11 09:40:20"
+      },
+      {
+        "id": "doi:10.64898/2026.12.04.771467",
+        "pmid": "",
+        "doi": "10.64898/2026.12.04.771467",
+        "title": "Designing de-novo proteins with low host-cell toxicity through protein language model screening",
+        "abstract": "De-novo protein-design pipelines currently do not account for host-cell toxicity that may arise during and after expression of designed constructs. As a consequence, toxicity of designed constructs can lead to otherwise avoidable attrition during functional screening. We observe that in a library of ~7,000 computationally designed peptide binders, approximately 30% are toxic to host bacteria in a pooled growth assay. Using a classifier built on top of the protein language model ESM-C, we demonstrate that toxicity can be predicted from amino acid sequence alone. Notably, the toxicity of proteins generated by leading binder design programs such as BindCraft, RFdiffusion3, or BoltzGen can be predicted by a classifier trained exclusively on BindCraft-designed sequences. In addition to our toxicity metric, we also develop natural-sequence similarity as a metric that enriches for less-toxic and more recoverable designs. Our combined predictor, which we call ToxSynFilter (Toxicity and Syntheticness Filter), integrates host-toxicity prediction with optional natural-sequence-similarity prediction for identification of the most promising non-toxic candidates. Furthermore, we identify the widely used inverse folding model ProteinMPNN as a major source of toxic designs, and we demonstrate that the default low sampling temperature is particularly problematic. However, toxic sequences can be resurfaced at higher ProteinMPNN sampling temperatures and subsequently scored for toxicity with ToxSynFilter. In combination, these strategies enable the design of de-novo proteins with substantially reduced risk of host-cell toxicity. Significance statement Computer-guided protein design has seen many success stories in recent years, but nevertheless failure at the in-vitro validation stage remains all too common. One underexplored reason for failure is toxicity, where the designed protein harms the cell that is expressing it. Here, we show that toxicity is frequent in designed sequences, and we demonstrate that we can computationally predict whether a designed sequence will be toxic or not. Our predictions generalize across popular design pipelines and identify candidates lost from bacterial and human immune-cell screens. We argue that potentially toxic sequences should be removed during protein design campaigns, and we also propose a strategy to rescue toxic designs by resurfacing. Our work highlights host-cell toxicity as a predictable and partly preventable bottleneck in protein design, and it provides tools to reduce experimental failures and costs due to unexpected toxicity of designed constructs.",
+        "authors": [
+          "Chang DH",
+          "Zhang H",
+          "El-Guindy A",
+          "Handojo ML",
+          "Kim D",
+          "Erwin KL",
+          "Carneiro P",
+          "Kothapalli S"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-08",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.04.771467",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 17.0,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 17.5,
+        "matched_keywords": [
+          "protein design",
+          "rfdiffusion",
+          "proteinmpnn",
+          "binder"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：protein design、rfdiffusion、proteinmpnn、binder。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对AI从头设计蛋白在宿主表达中产生细胞毒性导致筛选损耗的问题，作者在约7,000个计算设计多肽结合体的混合生长实验中发现约30%对宿主菌有毒，进而基于蛋白语言模型ESM-C开发结合自然序列相似度的ToxSynFilter毒性筛选器，并揭示ProteinMPNN低温采样易致毒。",
+          "innovation": "首次在大型湿实验数据基础上量化并解决从头设计蛋白的宿主毒性瓶颈：仅用BindCraft序列训练的ESM-C分类器即可泛化预测RFdiffusion3和BoltzGen产物的毒性，并提出提高ProteinMPNN采样温度重新设计表面残基以显著降毒的策略。",
+          "help": "对蛋白组（黄燕）提高蛋白表达成功率具有直接指导意义：团队在使用ProteinMPNN进行序列反折叠时应避免默认低温采样导致的毒性富集，并将ToxSynFilter嵌入现有设计筛选流程以减少大肠杆菌表达验证阶段的无谓失败。",
           "source": "ai"
         },
         "archived_at": "2026-12-11 09:40:20"
@@ -2120,62 +2177,6 @@
           "source": "ai"
         },
         "archived_at": "2026-12-06 17:33:31"
-      },
-      {
-        "id": "doi:10.64898/2026.12.04.771467",
-        "pmid": "",
-        "doi": "10.64898/2026.12.04.771467",
-        "title": "Designing de-novo proteins with low host-cell toxicity through protein language model screening",
-        "abstract": "De-novo protein-design pipelines currently do not account for host-cell toxicity that may arise during and after expression of designed constructs. As a consequence, toxicity of designed constructs can lead to otherwise avoidable attrition during functional screening. We observe that in a library of ~7,000 computationally designed peptide binders, approximately 30% are toxic to host bacteria in a pooled growth assay. Using a classifier built on top of the protein language model ESM-C, we demonstrate that toxicity can be predicted from amino acid sequence alone. Notably, the toxicity of proteins generated by leading binder design programs such as BindCraft, RFdiffusion3, or BoltzGen can be predicted by a classifier trained exclusively on BindCraft-designed sequences. In addition to our toxicity metric, we also develop natural-sequence similarity as a metric that enriches for less-toxic and more recoverable designs. Our combined predictor, which we call ToxSynFilter (Toxicity and Syntheticness Filter), integrates host-toxicity prediction with optional natural-sequence-similarity prediction for identification of the most promising non-toxic candidates. Furthermore, we identify the widely used inverse folding model ProteinMPNN as a major source of toxic designs, and we demonstrate that the default low sampling temperature is particularly problematic. However, toxic sequences can be resurfaced at higher ProteinMPNN sampling temperatures and subsequently scored for toxicity with ToxSynFilter. In combination, these strategies enable the design of de-novo proteins with substantially reduced risk of host-cell toxicity.",
-        "authors": [
-          "Chang DH",
-          "Zhang H",
-          "El-Guindy A",
-          "Handojo ML",
-          "Kim DW",
-          "Erwin KL",
-          "Carneiro P",
-          "Kothapalli S"
-        ],
-        "journal": "bioRxiv",
-        "pub_date": "2026-12-08",
-        "pub_types": [
-          "preprint"
-        ],
-        "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
-        "is_preprint": true,
-        "url": "https://doi.org/10.64898/2026.12.04.771467",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.12.04.771467.full.pdf",
-        "primary_group": "protein",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 12.5,
-          "probe": 0.0,
-          "cas": 0.0
-        },
-        "total_score": 13.0,
-        "matched_keywords": [
-          "rfdiffusion",
-          "proteinmpnn",
-          "binder"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合"
-        ],
-        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：rfdiffusion、proteinmpnn、binder。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对AI从头设计蛋白在宿主表达中产生细胞毒性导致筛选损耗的问题，作者在约7,000个计算设计多肽结合体的混合生长实验中发现约30%对宿主菌有毒，进而基于蛋白语言模型ESM-C开发结合自然序列相似度的ToxSynFilter毒性筛选器，并揭示ProteinMPNN低温采样易致毒。",
-          "innovation": "首次在大型湿实验数据基础上量化并解决从头设计蛋白的宿主毒性瓶颈：仅用BindCraft序列训练的ESM-C分类器即可泛化预测RFdiffusion3和BoltzGen产物的毒性，并提出提高ProteinMPNN采样温度重新设计表面残基以显著降毒的策略。",
-          "help": "对蛋白组（黄燕）提高蛋白表达成功率具有直接指导意义：团队在使用ProteinMPNN进行序列反折叠时应避免默认低温采样导致的毒性富集，并将ToxSynFilter嵌入现有设计筛选流程以减少大肠杆菌表达验证阶段的无谓失败。",
-          "source": "ai"
-        },
-        "archived_at": "2026-12-11 09:40:20"
       },
       {
         "id": "doi:10.64898/2026.11.29.770027",
@@ -3965,6 +3966,59 @@
         "archived_at": "2026-12-06 17:33:31"
       },
       {
+        "id": "doi:10.1021/acs.analchem.6c06628",
+        "pmid": "43179195",
+        "doi": "10.1021/acs.analchem.6c06628",
+        "title": "Fe2+-Activated Theranostic Platforms via Carbamoyl Oxime Cleavage Enable Near-Infrared Imaging and Precision Therapy of Parkinson's Disease",
+        "abstract": "Parkinson's disease (PD) is a progressive neurodegenerative disorder that remains incurable, hindered by a lack of tools for concurrent early diagnosis and targeted intervention. Reaction-based molecular systems, which integrate analyte-specific signaling with functional molecule release, offer a transformative approach to this challenge. Here, we report a series of Fe2+-activated theranostic probes utilizing carbamoyl oxime cleavage as a generalizable trigger for simultaneous fluorescence sensing and controlled drug release. To our knowledge, this represents the first description of Fe2+-responsive theranostic prodrugs tailored for PD. The platform incorporates a dicyanoisophorone-based near-infrared (NIR) fluorophore, an Fe2+-responsive linker, and ketone-containing bioactive payloads (carvone, isatin, and paeonol). Upon activation by Fe2+, selective reductive cleavage restores NIR emission while releasing the payload, effectively coupling analyte recognition with therapeutic output. These probes demonstrate high selectivity, rapid kinetics, and nanomolar sensitivity under physiological conditions. Crucially, consistent activation across structurally diverse payloads confirms that performance is governed by the linker chemistry, highlighting the platform's modularity. In cellular PD models, the probes visualize elevated Fe2+ levels while simultaneously mitigating oxidative stress, inflammation, and monoamine oxidase-A activity. Furthermore, a lead probe achieved NIR imaging of Fe2+ accumulation in the brains of PD mice, supporting imaging-guided therapeutic intervention. This work provides a versatile strategy for integrating metal-ion sensing with modular molecular delivery in complex biological environments.",
+        "authors": [
+          "Zang S",
+          "Ke J",
+          "Zheng H",
+          "Wang B",
+          "Song X",
+          "Liu Q",
+          "Wang W"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-12",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06628",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 10.5,
+          "cas": 0.0
+        },
+        "total_score": 15.5,
+        "matched_keywords": [
+          "near-infrared"
+        ],
+        "zh_subtopics": [
+          "近红外/超分辨与分子探针"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：near-infrared。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Fe2+-Activated Theranostic Platforms via Carbamoyl Oxime Cleavage Enable Near-Infrared Imaging and Precision Therapy of Parkinson's Disease》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Parkinson's disease (PD) is a progressive neurodegenerative disorder that remains incurable, hindered by a lack of tools for concurrent early diagnosis and targ。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 near-infrared 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-13 13:45:03"
+      },
+      {
         "id": "doi:10.1021/acs.analchem.6c06179",
         "pmid": "43157998",
         "doi": "10.1021/acs.analchem.6c06179",
@@ -4299,7 +4353,7 @@
         "pmid": "",
         "doi": "10.64898/2026.12.05.771620",
         "title": "Quantitative phase imaging beyond 1 mm in bulk tissue with near-infrared scanning-qOBM and optical clearing",
-        "abstract": "Quantitative oblique back-illumination microscopy (qOBM) enables 3D quantitative phase imaging (QPI) and refractive index tomography of opaque biological specimens; however, the penetration depth of this technology has been limited. In this work, we address this limitation using scanning qOBM (S-qOBM), a variant that integrates a conventional laser scanning microscope (LSM) system operating in the near-infrared (NIR) with a temporally reversed qOBM configuration. With this configuration, we investigate the first and second NIR optical windows, spanning wavelengths from 850 nm to 1300 nm, for tissue imaging. Variations in imaging depth across different wavelengths show strong agreement with theoretical and empirically-assessed effective attenuation lengths (EALs). Results demonstrate that S-qOBM achieves a penetration depth of ~1.5-2 EALs, which results in a maximum imaging depth of >500 um using 1300 nm illumination. To further reduce scattering and increase imaging penetration depth, we use fluorescein, an FDA-approved dye, as an optical clearing agent (OCA). With the OCA, subcellular contrast is observed at an imaging depth of up to ~1.5 mm. Larger histological structures can also be observed beyond 2 mm. This approach can be easily incorporated into any LSM system as well as a wide-field imaging configuration with an NIR sensitive camera, and the clearing protocols can potentially be applied in-vivo. Given its simplicity and clear subcellular contrast, we expect this approach to have wide-ranging implications for basic biomedical research as well as future clinical applications.",
+        "abstract": "Quantitative oblique back-illumination microscopy (qOBM) enables 3D quantitative phase imaging (QPI) and refractive index tomography of opaque biological specimens; however, the penetration depth of this technology has been limited. In this work, we address this limitation using scanning qOBM (S-qOBM), a variant that integrates a conventional laser scanning microscope (LSM) system operating in the near-infrared (NIR) with a temporally reversed qOBM configuration. With this configuration, we investigate the first and second NIR optical windows, spanning wavelengths from 850 nm to 1300 nm, for tissue imaging. Variations in imaging depth across different wavelengths show strong agreement with theoretical and empirically-assessed effective attenuation lengths (EALs). Results demonstrate that S-qOBM achieves a penetration depth of ∼ 1.5-2 EALs, which results in a maximum imaging depth of > 500 µ m using 1300 nm illumination. To further reduce scattering and increase imaging penetration depth, we use fluorescein–an FDA-approved dye–as an optical clearing agent (OCA). With the OCA, subcellular contrast is observed at an imaging depth of up to ∼ 1.5 mm. Larger histological structures can also be observed beyond 2 mm. This approach can be easily incorporated into any LSM system as well as a wide-field imaging configuration with an NIR sensitive camera, and the clearing protocols can potentially be applied in-vivo. Given its simplicity and clear subcellular contrast, we expect this approach to have wide-ranging implications for basic biomedical research as well as future clinical applications.",
         "authors": [
           "Zhao K",
           "Li Z",
@@ -5928,10 +5982,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
+        "source": "EuropePMC(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.03.771211",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/08/2026.12.03.771211.full.pdf",
+        "pdf_url": "",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "William DeGrado",
@@ -5980,7 +6034,7 @@
         "pmid": "",
         "doi": "10.64898/2026.12.05.771650",
         "title": "Designed Binders for Therapeutic Modulation of Tau",
-        "abstract": "Tau aggregation, a hallmark of Alzheimer's disease and other tauopathies, is driven by two short hexapeptide motifs, VQIINK and VQIVYK, within the microtubule-binding repeat domain. The intrinsic disorder of tau has made high-affinity selective targeting exceptionally difficult. Using deep learning-based protein design, we created compact binders that engage these sequence motifs with affinities ranging from 4 to 65 nM. The designs bind both monomeric tau and mature fibrils, potently inhibit tau fibril formation at substoichiometric ratios and promote disassembly of preformed fibrils in vitro. In cell models, the designs block fibril formation, and when engineered into bioPROTACs, lead to substantial tau clearance. Lipid nanoparticle delivery of binder-encoding mRNA showed reduction of phosphorylated tau in solution. These results establish de novo design as a programmable strategy for targeting the tau aggregation core and provide a foundation for developing next-generation therapeutics across the spectrum of tauopathies.",
+        "abstract": "Tau aggregation, a hallmark of Alzheimer’s disease and other tauopathies, is driven by two short hexapeptide motifs, VQIINK and VQIVYK, within the microtubule-binding repeat domain. The intrinsic disorder of tau has made high-affinity selective targeting exceptionally difficult. Using deep learning-based protein design, we created compact binders that engage these sequence motifs with affinities ranging from 4 to 65 nM. The designs bind both monomeric tau and mature fibrils, potently inhibit tau fibril formation at substoichiometric ratios and promote disassembly of preformed fibrils in vitro . In cell models, the designs block fibril formation, and when engineered into bioPROTACs, lead to substantial tau clearance. Lipid nanoparticle delivery of binder-encoding mRNA showed reduction of phosphorylated tau in solution. These results establish de novo design as a programmable strategy for targeting the tau aggregation core and provide a foundation for developing next-generation therapeutics across the spectrum of tauopathies.",
         "authors": [
           "Liu C",
           "Han HL",
@@ -5997,10 +6051,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
+        "source": "EuropePMC(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.05.771650",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/09/2026.12.05.771650.full.pdf",
+        "pdf_url": "",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "David Baker",
@@ -6046,7 +6100,7 @@
         "pmid": "",
         "doi": "10.64898/2026.12.07.771984",
         "title": "Coupled sidechain and backbone dynamics adjacent to active site tune substrate positioning in a de novo Kemp eliminase",
-        "abstract": "Enzymes designed from first principles provide a simple framework for understanding how sequence and dynamics combine to produce catalysis. Here, we study a Kemp eliminase KABLE2.5 ( k cat / K M = 3.2 × 106 M -1 s -1 ), which catalyzes a ring-opening elimination reaction using a carboxylate of Asp49 as a base. KABLE2.5 was engineered from a de novo protein, KABLE1, through two rounds of directed evolution, which introduced nine mutations throughout the protein sequence. The most important was a helix-destabilizing mutant Lys14Pro along with Ile12Phe in Helix 1, which helps frame the active site cavity. Earlier mechanistic studies suggested that these residues might introduce essential dynamics that enable the substrate to enter the active site. Here we use X-ray crystallography and MD simulations to test this hypothesis. Crystal structures of early intermediates during directed evolution that contain these key substitutions show that the I12F substitution substantially increases the range of conformations of the N- and C-terminal helices while positioning Phe12 to form a CH hydrogen bond with the general base, Asp49. In MD simulations, the sidechain and backbone conformations of Phe12 are thermodynamically coupled: the trans rotamer stabilizes an α-helical backbone relative to gauche - , and this combination is associated with the substrate residing at a catalytically active distance from Asp49. Finally, unlike previous Kemp eliminases, KABLE1.4 and KABLE2.5 show no Br&oslashnsted relationship between k cat / K M and leaving group p K a , indicating that their activity is determined by molecular recognition rather than the intrinsic reactivity of the substrate.",
+        "abstract": "Enzymes designed from first principles provide a simple framework for understanding how sequence and dynamics combine to produce catalysis. Here, we study a Kemp eliminase KABLE2.5 ( k cat / K M = 3.2 × 10 6 M -1 s -1 ), which catalyzes a ring-opening elimination reaction using a carboxylate of Asp49 as a base. KABLE2.5 was engineered from a de novo protein, KABLE1, through two rounds of directed evolution, which introduced nine mutations throughout the protein sequence. The most important was a helix-destabilizing mutant Lys14Pro along with Ile12Phe in Helix 1, which helps frame the active site cavity. Earlier mechanistic studies suggested that these residues might introduce essential dynamics that enable the substrate to enter the active site. Here we use X-ray crystallography and MD simulations to test this hypothesis. Crystal structures of early intermediates during directed evolution that contain these key substitutions show that the I12F substitution substantially increases the range of conformations of the N- and C-terminal helices while positioning Phe12 to form a CH hydrogen bond with the general base, Asp49. In MD simulations, the sidechain and backbone conformations of Phe12 are thermodynamically coupled: the trans rotamer stabilizes an α-helical backbone relative to gauche − , and this combination is associated with the substrate residing at a catalytically active distance from Asp49. Finally, unlike previous Kemp eliminases, KABLE1.4 and KABLE2.5 show no Brønsted relationship between k cat / K M and leaving group p K a , indicating that their activity is determined by molecular recognition rather than the intrinsic reactivity of the substrate.",
         "authors": [
           "Adornato GM",
           "Bhattacharya S",
@@ -6063,10 +6117,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
+        "source": "EuropePMC(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.07.771984",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/09/2026.12.07.771984.full.pdf",
+        "pdf_url": "",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "William DeGrado",
@@ -6365,8 +6419,8 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.analchem.6c05852",
         "pdf_url": "",
@@ -7040,6 +7094,170 @@
           "source": "rule"
         },
         "archived_at": "2026-12-11 15:35:02"
+      },
+      {
+        "id": "doi:10.1002/adma.76085",
+        "pmid": "43170418",
+        "doi": "10.1002/adma.76085",
+        "title": "Wearable Electrofluidic Biosensing System for Real-Time Quantitation and Adaptive Stratification of Fluctuating Trace Sweat Antibodies",
+        "abstract": "Rapidly advancing sweat detection is still largely confined to high-abundance biomarkers, such as glucose and lactate, making the detection of ultra-trace antibodies particularly challenging. By integrating ultrasensitive interfacial capacitive sensing with ultrafast AC electrothermal target enrichment, we develop detachable monolithic biosensors for sweat antibodies, which are based on antigen probe functionalized flexible electrode arrays. A wearable biosensing system, incorporating a pressure-regulated PDMS sweat-collection patch and a wristwatch-style microcapacitance detector, is further constructed to enable real-time quantitation of ultra-trace sweat antibodies. SARS-CoV-2 N protein antibody and Hepatitis B surface antibody in sweat are tested with a limit of 10-6 ng mL-1, a linear range of 10-5-10-1 ng mL-1, and a responding time of 30 s. To cope with the fluctuations of sweat biomarker levels, adaptive stratification algorithms are implemented by leveraging the sensors' high dynamic range through machine learning. Validated on 25 volunteers with a stratification balanced accuracy exceeding 0.76, this system provides a versatile wearable platform capable of quantifying a broad range of highly fluctuating, low-abundance sweat biomarkers, with their smart stratification demonstrated as a proof of concept.",
+        "authors": [
+          "Qi H",
+          "Zhang J",
+          "Yuan X",
+          "Peng H",
+          "Yang R",
+          "Wu J",
+          "Zhou Z",
+          "Wang C"
+        ],
+        "journal": "Advanced materials (Deerfield Beach, Fla.)",
+        "pub_date": "2026-12-11",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/adma.76085",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 20.25
+        },
+        "total_score": 25.25,
+        "matched_keywords": [
+          "biosensor",
+          "biosensing"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensor、biosensing。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Advanced materials (Deerfield Beach, Fla.)》的论文《Wearable Electrofluidic Biosensing System for Real-Time Quantitation and Adaptive Stratification of Fluctuating Trace Sweat Antibodies》围绕生物传感/生物传感器方向开展研究，核心聚焦：Rapidly advancing sweat detection is still largely confined to high-abundance biomarkers, such as glucose and lactate, making the detection of ultra-trace antib。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-13 13:45:03"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c06714",
+        "pmid": "43152556",
+        "doi": "10.1021/acs.analchem.6c06714",
+        "title": "Tunable Bimetallic 2D Metal-Organic Framework Sensitized Plasmonic Biosensor for Multiplexed Immune Checkpoint Detection",
+        "abstract": "Immune checkpoint profiling is critical for tumor immunotherapy yet challenged by the lack of multiplexed, ultra-sensitive detection tools. In this work, a dual-channel plasmonic biosensor sensitized by two-dimensional π-conjugated bimetallic organic frameworks (2D-cMOFs) with tunable optoelectronic properties is developed for simultaneous detection of the immune checkpoints Programmed death-ligand 1 (PD-L1) and Siglec-15. Synergistic Zn/Co nodes and π-stacked porphyrin ligands (TCPP) collectively enhance charge transport and interfacial delocalization at the gold sensing surface, as validated by XPS/Ultraviolet photoelectron spectroscopy and density functional theory calculations. The optimized 2D-cMOFs sensitized chip achieves refractive index sensitivity of 160.12°/RIU, detection accuracy of 1.36, and figure of merit of 43.31, with significant electromagnetic field enhancement confirmed by FDTD simulations. The dual-channel sensor enables specific quantification of PD-L1 and Siglec-15 with limits of detection of 0.91 pg/mL and 1.40 pg/mL, respectively. Clinical validation using serum samples from lung cancer and colorectal cancer patients demonstrates clear differentiation from healthy controls, with checkpoint profiles correlating to anti-PD-1 therapeutic response. This structurally editable 2D-cMOFs platform offers a versatile strategy for constructing customized plasmonic interfaces toward multiplexed biomarker detection and companion diagnosis.",
+        "authors": [
+          "Wang Y",
+          "Zhong S",
+          "Liu Y",
+          "Wang P",
+          "Chen H"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-08",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06714",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 19.75
+        },
+        "total_score": 24.75,
+        "matched_keywords": [
+          "biosensor",
+          "biomarker detection"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：biosensor、biomarker detection。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Tunable Bimetallic 2D Metal-Organic Framework Sensitized Plasmonic Biosensor for Multiplexed Immune Checkpoint Detection》围绕生物传感/生物传感器方向开展研究，核心聚焦：Immune checkpoint profiling is critical for tumor immunotherapy yet challenged by the lack of multiplexed, ultra-sensitive detection tools。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor、biomarker detection 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-13 13:45:03"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c04769",
+        "pmid": "43164862",
+        "doi": "10.1021/acs.analchem.6c04769",
+        "title": "Data Analytical Tools for Robust Lateral Flow Assay Development: Automated Image Analysis and Uncertainty-Aware Calibration",
+        "abstract": "Lateral flow assays are widely used for point-of-care diagnostics, but quantitative assay development remains limited by time-dependent signal drift, variable imaging conditions, manual image processing, and calibration models that do not always capture concentration-dependent uncertainty. Here, we present an integrated workflow for standardized lateral flow assay image acquisition, automated test-line quantification, and uncertainty-aware calibration. The approach combines an automated strip and image analysis workflow (i.e., localization, background correction, test-line response extraction), with heteroscedastic Gaussian process regression for estimating the limit of detection and quantifiable dynamic range. This is integrated into a user-friendly app, termed LFAnalytics, enabling reproducible comparison of LFA assay performances during development. The use of heteroscedastic Gaussian process regression fitting provides a robust and standardized way to interpret and extract key analytical metrics from datasets, including where variance heteroscedasticity is present. This overcomes shortcomings of current analytical fitting methods, which require homoscedastic noise to determine analytical metrics. We demonstrate the workflow using model colorimetric gold nanoparticle and fluorescent nanoparticle assay formats, providing software outputs that support reproducible benchmarking from raw images or imported concentration-response tables. By linking image processing, calibration, uncertainty propagation, and data export in one interface, LFAnalytics provides a traceable route from raw data to assay-performance metrics.",
+        "authors": [
+          "Eskildsen CE",
+          "Sadler CJ",
+          "Ng HC",
+          "Sellam S",
+          "Abdelwahed A",
+          "Fernández-Galiana Á",
+          "Lafleur A",
+          "Van den Bossche I"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-10",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c04769",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 16.5
+        },
+        "total_score": 21.5,
+        "matched_keywords": [
+          "diagnostics",
+          "point-of-care",
+          "lateral flow"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：diagnostics、point-of-care、lateral flow。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Data Analytical Tools for Robust Lateral Flow Assay Development: Automated Image Analysis and Uncertainty-Aware Calibration》围绕生物传感/生物传感器方向开展研究，核心聚焦：Lateral flow assays are widely used for point-of-care diagnostics, but quantitative assay development remains limited by time-dependent signal drift, variable i。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 diagnostics、point-of-care、lateral flow 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-13 13:45:03"
       }
     ]
   }

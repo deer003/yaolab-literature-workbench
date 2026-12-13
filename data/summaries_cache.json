@@ -1300,5 +1300,29 @@
     "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 enzyme engineering 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
     "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06628": {
+    "what": "发表于《Analytical chemistry》的论文《Fe2+-Activated Theranostic Platforms via Carbamoyl Oxime Cleavage Enable Near-Infrared Imaging and Precision Therapy of Parkinson's Disease》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Parkinson's disease (PD) is a progressive neurodegenerative disorder that remains incurable, hindered by a lack of tools for concurrent early diagnosis and targ。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 near-infrared 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+    "source": "rule"
+  },
+  "doi:10.1002/adma.76085": {
+    "what": "发表于《Advanced materials (Deerfield Beach, Fla.)》的论文《Wearable Electrofluidic Biosensing System for Real-Time Quantitation and Adaptive Stratification of Fluctuating Trace Sweat Antibodies》围绕生物传感/生物传感器方向开展研究，核心聚焦：Rapidly advancing sweat detection is still largely confined to high-abundance biomarkers, such as glucose and lactate, making the detection of ultra-trace antib。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06714": {
+    "what": "发表于《Analytical chemistry》的论文《Tunable Bimetallic 2D Metal-Organic Framework Sensitized Plasmonic Biosensor for Multiplexed Immune Checkpoint Detection》围绕生物传感/生物传感器方向开展研究，核心聚焦：Immune checkpoint profiling is critical for tumor immunotherapy yet challenged by the lack of multiplexed, ultra-sensitive detection tools。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor、biomarker detection 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c04769": {
+    "what": "发表于《Analytical chemistry》的论文《Data Analytical Tools for Robust Lateral Flow Assay Development: Automated Image Analysis and Uncertainty-Aware Calibration》围绕生物传感/生物传感器方向开展研究，核心聚焦：Lateral flow assays are widely used for point-of-care diagnostics, but quantitative assay development remains limited by time-dependent signal drift, variable i。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 diagnostics、point-of-care、lateral flow 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }
