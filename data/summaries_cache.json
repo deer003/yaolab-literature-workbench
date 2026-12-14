@@ -1408,5 +1408,11 @@
     "innovation": "打破传统单细胞扰动分析依赖共享特征空间降维导致少数基因微弱变化被噪声淹没的局限，提出“扰动特异性基因空间检验（pertscan）”与“响应基因优先加权自编码器+分位数解码器（gpAE）”协同策略，兼顾统计检验效力、潜空间表征可分性与群体结构重建精度。",
     "help": "对Cas组（雷春阳）分析单细胞CRISPR/Cas筛选（Perturb-seq）数据具有直接实用价值：在评估低效应Cas编辑工具或仅引发少数下游基因变化的新型Cas系统时，采用pertscan与gpAE框架可显著减少共享空间分析造成的假阴性漏检，提高筛选灵敏度。",
     "source": "ai"
+  },
+  "doi:10.1021/acs.analchem.6c04810": {
+    "what": "发表于《Analytical chemistry》的论文《Ultrasensitive Antigen Detection Using Proximity-Enhanced Loop-Mediated Isothermal Nucleic Acid Amplification (PE-LAMP)》围绕生物分析/生物检测方向开展研究，核心聚焦：Highly sensitive protein detection is critical in research and healthcare diagnostics but remains limited to resource-intensive environments。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 bioanalytical、biomarker detection、diagnostics、lamp、isothermal amplification 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }
