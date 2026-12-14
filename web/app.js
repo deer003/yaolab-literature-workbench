@@ -409,6 +409,9 @@
     if (state.activePeriod !== "latest" && m.archive_month) {
       els.metaSummary.textContent =
         `${m.title || m.archive_month}（共 ${m.total_selected} 篇，累计覆盖 ${m.window_start || ""} ~ ${m.window_end || ""}） · 更新于 ${m.updated_at}${archTotal}`;
+    } else if (m.incremental_only) {
+      els.metaSummary.textContent =
+        `本期全新 ${m.window_start} ~ ${m.window_end} · 去重历史后新增 ${m.total_selected} 篇 · 更新于 ${m.updated_at}${archTotal}`;
     } else {
       els.metaSummary.textContent =
         `最新一周 ${m.window_start} ~ ${m.window_end} · 已筛选 ${m.total_selected} 篇（去重候选 ${m.total_unique || m.total_selected} 篇） · 更新于 ${m.updated_at}${archTotal}`;

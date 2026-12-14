@@ -786,11 +786,41 @@ def deduplicate_records(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
     return list(by_key.values())
 
 
+def load_archived_keys(output_root: Path) -> tuple[set[str], set[str]]:
+    """Load all paper IDs, normalized DOI keys, and normalized titles from data/archive/*.json."""
+    arch_dir = output_root / "data" / "archive"
+    archived_ids: set[str] = set()
+    archived_titles: set[str] = set()
+    if not arch_dir.exists():
+        return archived_ids, archived_titles
+    for shard_path in sorted(arch_dir.glob("*.json")):
+        if not re.match(r"^\d{4}-\d{2}$", shard_path.stem):
+            continue
+        try:
+            shard_data = json.loads(shard_path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for plist in (shard_data.get("papers") or {}).values():
+            for item in plist or []:
+                pid = item.get("id")
+                if pid:
+                    archived_ids.add(pid)
+                ndoi = normalize_doi(item.get("doi"))
+                if ndoi:
+                    archived_ids.add(f"doi:{ndoi}")
+                ntitle = normalize_title(item.get("title"))
+                if ntitle:
+                    archived_titles.add(ntitle)
+    return archived_ids, archived_titles
+
+
 def fetch_all(
     start_date: str,
     end_date: str,
     max_per_group: int = 20,
     min_score: float = 4.0,
+    exclude_ids: set[str] | None = None,
+    exclude_titles: set[str] | None = None,
 ) -> dict[str, Any]:
     load_dotenv(REPO_ROOT / ".env")
     raw_pool: list[dict[str, Any]] = []
@@ -889,6 +919,23 @@ def fetch_all(
 
     unique_records = deduplicate_records(raw_pool)
     safe_print(f"Deduplicated raw papers: {len(raw_pool)} -> {len(unique_records)}")
+
+    excluded_count = 0
+    if exclude_ids or exclude_titles:
+        ex_ids = exclude_ids or set()
+        ex_titles = exclude_titles or set()
+        kept_records: list[dict[str, Any]] = []
+        for rec in unique_records:
+            rid = rec.get("id") or ""
+            ndoi = normalize_doi(rec.get("doi"))
+            doi_key = f"doi:{ndoi}" if ndoi else ""
+            ntitle = normalize_title(rec.get("title"))
+            if (rid and rid in ex_ids) or (doi_key and doi_key in ex_ids) or (ntitle and ntitle in ex_titles):
+                excluded_count += 1
+                continue
+            kept_records.append(rec)
+        safe_print(f"Excluded already-archived papers: {excluded_count} ({len(unique_records)} -> {len(kept_records)})")
+        unique_records = kept_records
 
     buckets: dict[str, list[dict[str, Any]]] = {gid: [] for gid in SUBGROUPS}
 
@@ -1062,6 +1109,8 @@ def fetch_all(
             "total_unique": len(unique_records),
             "total_selected": sum(counts.values()),
             "counts": counts,
+            "incremental_only": bool(exclude_ids or exclude_titles),
+            "excluded_archived_count": excluded_count,
             "source_stats": source_stats,
         },
         "subgroups": {
@@ -1121,23 +1170,53 @@ def update_monthly_archive(payload: dict[str, Any], output_root: Path) -> dict[s
 
     now_iso = meta.get("updated_at") or dt.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     existing_papers = existing_arch.get("papers") or {}
-    merged_papers: dict[str, list[dict[str, Any]]] = {}
-    counts: dict[str, int] = {}
+
+    # Global cross-group deduplication across all 4 subgroups (by id and normalized title)
+    canonical_entries: dict[str, tuple[str, dict[str, Any]]] = {}
+    title_to_key: dict[str, str] = {}
 
     for gid in SUBGROUPS:
-        by_id: dict[str, dict[str, Any]] = {}
         for old_p in existing_papers.get(gid, []):
             pid = old_p.get("id")
-            if pid:
-                by_id[pid] = dict(old_p)
+            if not pid:
+                continue
+            ntitle = normalize_title(old_p.get("title"))
+            canon_key = title_to_key.get(ntitle, pid) if ntitle else pid
+            if ntitle and ntitle not in title_to_key:
+                title_to_key[ntitle] = canon_key
+            item = dict(old_p)
+            if canon_key not in canonical_entries:
+                canonical_entries[canon_key] = (gid, item)
+            else:
+                prev_gid, prev_item = canonical_entries[canon_key]
+                prev_ai = (prev_item.get("zh_summary") or {}).get("source") == "ai"
+                curr_ai = (item.get("zh_summary") or {}).get("source") == "ai"
+                prefer_curr = (
+                    (item.get("primary_group") == gid and prev_item.get("primary_group") != prev_gid)
+                    or (curr_ai and not prev_ai)
+                )
+                merged_item = dict(item if prefer_curr else prev_item)
+                merged_item["archived_at"] = prev_item.get("archived_at") or item.get("archived_at") or now_iso
+                if prev_ai and (merged_item.get("zh_summary") or {}).get("source") != "ai":
+                    merged_item["zh_summary"] = prev_item["zh_summary"]
+                canonical_entries[canon_key] = (gid if prefer_curr else prev_gid, merged_item)
 
+    for gid in SUBGROUPS:
         for new_p in (payload.get("papers") or {}).get(gid, []):
             pid = new_p.get("id")
             if not pid:
                 continue
+            ntitle = normalize_title(new_p.get("title"))
+            canon_key = pid
+            if canon_key not in canonical_entries and ntitle and ntitle in title_to_key:
+                canon_key = title_to_key[ntitle]
+            if ntitle and ntitle not in title_to_key:
+                title_to_key[ntitle] = canon_key
+
             incoming = dict(new_p)
-            old_p = by_id.get(pid)
-            if old_p:
+            prev_pair = canonical_entries.get(canon_key)
+            if prev_pair:
+                _, old_p = prev_pair
                 incoming["archived_at"] = old_p.get("archived_at") or now_iso
                 old_sum = old_p.get("zh_summary") or {}
                 new_sum = incoming.get("zh_summary") or {}
@@ -1145,10 +1224,19 @@ def update_monthly_archive(payload: dict[str, Any], output_root: Path) -> dict[s
                     incoming["zh_summary"] = old_sum
             else:
                 incoming["archived_at"] = now_iso
-            by_id[pid] = incoming
+            canonical_entries[canon_key] = (gid, incoming)
 
+    grouped_items: dict[str, list[dict[str, Any]]] = {gid: [] for gid in SUBGROUPS}
+    for owner_gid, item in canonical_entries.values():
+        target_gid = owner_gid if owner_gid in grouped_items else (item.get("primary_group") or "cas")
+        if target_gid in grouped_items:
+            grouped_items[target_gid].append(item)
+
+    merged_papers: dict[str, list[dict[str, Any]]] = {}
+    counts: dict[str, int] = {}
+    for gid in SUBGROUPS:
         sorted_list = sorted(
-            by_id.values(),
+            grouped_items[gid],
             key=lambda x: _sort_key_for_group(gid, x),
             reverse=True,
         )
@@ -1252,6 +1340,7 @@ def main() -> int:
     parser.add_argument("--min-score", type=float, default=4.0, help="Minimum relevance score (default: 4.0)")
     parser.add_argument("--output-root", type=str, default=str(REPO_ROOT), help="Output repository root")
     parser.add_argument("--refresh-summaries-only", action="store_true", help="Re-apply summaries to existing data/papers.json without fetching")
+    parser.add_argument("--exclude-archived", action="store_true", help="Exclude papers already present in data/archive/*.json from current selection")
     args = parser.parse_args()
 
     out_root = Path(args.output_root)
@@ -1275,11 +1364,19 @@ def main() -> int:
         end_dt = dt.date.fromisoformat(end_date)
         start_date = (end_dt - dt.timedelta(days=args.days)).strftime("%Y-%m-%d")
 
+    exclude_ids: set[str] | None = None
+    exclude_titles: set[str] | None = None
+    if args.exclude_archived:
+        exclude_ids, exclude_titles = load_archived_keys(out_root)
+        safe_print(f"Loaded {len(exclude_ids)} archived ID keys / {len(exclude_titles)} archived title keys for strict deduplication")
+
     payload = fetch_all(
         start_date=start_date,
         end_date=end_date,
         max_per_group=args.max_per_group,
         min_score=args.min_score,
+        exclude_ids=exclude_ids,
+        exclude_titles=exclude_titles,
     )
     enrich_payload_with_summaries(payload, out_root)
     written = write_outputs(payload, out_root)
