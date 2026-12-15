@@ -221,26 +221,26 @@ SUBGROUPS = {
         "pi": "旷实",
         "accent": "#059669",
         "accent_soft": "#ECFDF5",
-        "tagline": "荧光RNA发现/改造/创新应用 · RNA探针与传感 · 活细胞/超分辨及发光探针",
+        "tagline": "RNA成像与荧光RNA发现/改造/应用 · RNA探针 · 活细胞/超分辨及发光探针",
         "positioning": (
-            "以「RNA 作为探针」（新型荧光 RNA 发现、荧光 RNA 及其配体理性改造、荧光 RNA 与 RNA 探针创新应用）"
+            "以「使用 RNA 进行成像与 RNA 作为探针」（活细胞/单分子 RNA 成像、新型荧光 RNA 发现、荧光 RNA 及其配体理性改造、RNA 探针创新应用）"
             "与化学生物学分子探针为双核心，打通从 SELEX 筛选、荧光 RNA-生色团复合物结构解析、配体氢键与修饰核苷适配，"
-            "到活细胞/超分辨 RNA 成像、RhoBAST-ID 邻近标记、基因编码 RNA 生物传感、RNA 相分离无膜细胞器与生物/化学发光成像的完整链条。"
+            "到荧光 RNA / dCas13 / MS2 / PP7 / 分子信标活细胞 RNA 成像、RhoBAST-ID 邻近标记、基因编码 RNA 生物传感、RNA 相分离与生物/化学发光成像的完整链条。"
         ),
         "sub_directions": [
+            "使用 RNA 进行成像（活细胞/单分子 mRNA 追踪、荧光 RNA 成像、dCas13 / MS2 / PP7 / 分子信标）",
             "新型荧光 RNA 的发现与结构解析（Light-up RNA / FLAPs / SELEX / 荧光RNA-生色团复合物）",
             "荧光 RNA 的理性改造与化学适配（配体氢键工程 / 修饰核苷 m1Ψ 适配 / 亮度与光稳定性优化 / 镜像 L-RNA）",
-            "荧光 RNA 与 RNA 探针的创新应用（活细胞/超分辨成像 / RhoBAST-ID 邻近标记 / 基因编码 RNA 生物传感与核糖开关探针）",
-            "RNA 相分离、无膜细胞器与近红外/超分辨/生物化学发光多模态探针",
+            "荧光 RNA 传感应用、RNA 相分离与近红外/超分辨/生物化学发光多模态探针",
         ],
         "core_tools": [
-            "Light-up RNA (FLAPs)", "Pepper / RhoBAST / Clivia / Squash",
-            "RNA-based Biosensor", "SELEX & 荧光RNA改造",
-            "SMLM / STED 超分辨", "AIE / 分子转子", "Bioluminescence / Afterglow",
+            "Live-cell RNA Imaging", "Light-up RNA (FLAPs)", "Pepper / RhoBAST / Clivia / Squash",
+            "dCas13 / MS2 / Molecular Beacon", "RNA-based Biosensor", "SMLM / STED 超分辨",
+            "AIE / Bioluminescence",
         ],
         "benchmark_labs": [
             "Samie Jaffrey", "Andres Jäschke", "杨弋", "Ming Hammond",
-            "Peter Unrau", "Michael Z. Lin", "Doron Shabat", "张凡", "李乐乐",
+            "Peter Unrau", "Robert Singer", "Michael Z. Lin", "Doron Shabat", "张凡", "李乐乐",
         ],
         "pubmed_queries": [
             f'(("fluorescent RNA"[Title/Abstract] OR "fluorogenic"[Title/Abstract] OR "RNA aptamer"[Title/Abstract] OR "RNA imaging"[Title/Abstract] OR "RNA condensate"[Title/Abstract] OR "phase separation"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "fluorescence"[Title/Abstract] OR "live cell"[Title/Abstract] OR "condensate"[Title/Abstract] OR "probe"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
@@ -248,24 +248,39 @@ SUBGROUPS = {
         ],
         "rna_probe_pubmed_queries": [
             f'(("fluorescent RNA"[Title/Abstract] OR "fluorogenic RNA"[Title/Abstract] OR "light-up RNA"[Title/Abstract] OR "light-up aptamer"[Title/Abstract] OR "fluorogen-activating"[Title/Abstract] OR "fluorogenic aptamer"[Title/Abstract] OR "RNA-based biosensor"[Title/Abstract] OR "RNA-based sensor"[Title/Abstract] OR "RNA biosensor"[Title/Abstract] OR "RNA-based probe"[Title/Abstract] OR "fluorescent RNA probe"[Title/Abstract] OR "RNA probe"[Title/Abstract] OR "L-RNA sensor"[Title/Abstract] OR "RNA mimic"[Title/Abstract] OR "RhoBAST"[Title/Abstract] OR "DFHBI"[Title/Abstract] OR "DFHO"[Title/Abstract] OR "TO1-biotin"[Title/Abstract] OR "o-Coral"[Title/Abstract] OR "tDeg"[Title/Abstract] OR "Clivia"[Title/Abstract] OR "SiRA"[Title/Abstract] OR "Pepper"[Title/Abstract] OR "Broccoli"[Title/Abstract] OR "Spinach"[Title/Abstract] OR "Mango"[Title/Abstract] OR "Squash"[Title/Abstract] OR "Beetroot"[Title/Abstract] OR "Okra"[Title/Abstract] OR "RNA aptamer"[Title/Abstract] OR "riboswitch"[Title/Abstract] OR "FLAP"[Title/Abstract]) AND ("RNA"[Title/Abstract] AND ("fluorescen*"[Title/Abstract] OR "fluorogen*"[Title/Abstract] OR "fluorophore*"[Title/Abstract] OR "aptamer"[Title/Abstract] OR "biosensor"[Title/Abstract] OR "imaging"[Title/Abstract] OR "probe"[Title/Abstract] OR "SELEX"[Title/Abstract] OR "live-cell"[Title/Abstract] OR "live cell"[Title/Abstract] OR "proximity labeling"[Title/Abstract] OR "light-up"[Title/Abstract]))) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("RNA imaging"[Title/Abstract] OR "mRNA imaging"[Title/Abstract] OR "live-cell RNA"[Title/Abstract] OR "live cell RNA"[Title/Abstract] OR "single-molecule RNA"[Title/Abstract] OR "RNA visualization"[Title/Abstract] OR "RNA tracking"[Title/Abstract] OR "mRNA tracking"[Title/Abstract] OR "RNA labeling"[Title/Abstract] OR "RNA tag"[Title/Abstract] OR "dCas13"[Title/Abstract] OR "MS2"[Title/Abstract] OR "PP7"[Title/Abstract] OR "RNA-based imaging"[Title/Abstract] OR "RNA hairpin"[Title/Abstract] OR "molecular beacon"[Title/Abstract]) AND ("RNA"[Title/Abstract] OR "mRNA"[Title/Abstract] OR "transcript"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "fluorescence"[Title/Abstract] OR "fluorescent"[Title/Abstract] OR "microscopy"[Title/Abstract] OR "visualiz*"[Title/Abstract] OR "super-resolution"[Title/Abstract] OR "live-cell"[Title/Abstract] OR "live cell"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
         "rna_probe_epmc_query": (
             'SRC:PPR AND ("fluorescent RNA" OR "fluorogenic RNA" OR "light-up RNA" OR "light-up aptamer" OR '
             '"fluorogenic aptamer" OR "fluorogen-activating" OR "RNA-based biosensor" OR "RNA biosensor" OR '
             '"RNA-based probe" OR "fluorescent RNA probe" OR "L-RNA sensor" OR "RhoBAST" OR "DFHBI" OR '
-            '"DFHO" OR "TO1-biotin" OR "o-Coral" OR '
+            '"DFHO" OR "TO1-biotin" OR "o-Coral" OR "RNA imaging" OR "mRNA imaging" OR "live-cell RNA" OR '
+            '"single-molecule RNA" OR "RNA visualization" OR "RNA tracking" OR ("dCas13" AND "imaging") OR '
+            '("molecular beacon" AND "imaging") OR '
             '("RNA" AND ("RNA aptamer" OR "riboswitch" OR "Broccoli" OR "Spinach" OR "Mango" OR '
             '"Pepper" OR "Clivia" OR "Squash" OR "Beetroot" OR "Okra" OR "SiRA") AND '
             '("fluorogenic" OR "fluorophore" OR "fluorogen" OR "light-up" OR "biosensor" OR '
             '"proximity labeling" OR "live-cell RNA" OR "RNA imaging")))'
         ),
         "openalex_queries": [
+            "live-cell RNA imaging",
             "fluorogenic RNA aptamer",
-            "fluorescent RNA biosensor",
             "bioluminescence afterglow probe",
         ],
-        "epmc_preprint_query": 'SRC:PPR AND ("fluorescent RNA" OR "fluorogenic" OR "RNA aptamer" OR "RNA condensate" OR "bioluminescence" OR "chemiluminescence" OR "afterglow" OR "near-infrared" OR "fluorescent probe")',
+        "epmc_preprint_query": 'SRC:PPR AND ("fluorescent RNA" OR "RNA imaging" OR "mRNA imaging" OR "fluorogenic" OR "RNA aptamer" OR "RNA condensate" OR "bioluminescence" OR "chemiluminescence" OR "afterglow" OR "near-infrared" OR "fluorescent probe")',
         "keywords": {
+            "live-cell rna imaging": 7.5,
+            "rna imaging": 7.0,
+            "mrna imaging": 6.5,
+            "single-molecule rna": 6.5,
+            "rna-based imaging": 6.5,
+            "rna visualization": 6.0,
+            "rna tracking": 6.0,
+            "mrna tracking": 6.0,
+            "dcas13": 5.5,
+            "molecular beacon": 5.5,
+            "rna tag": 5.5,
+            "rna labeling": 5.5,
             "fluorescent rna": 6.0,
             "fluorogenic rna": 6.5,
             "light-up rna": 6.5,
@@ -280,7 +295,6 @@ SUBGROUPS = {
             "rna probe": 5.0,
             "l-rna sensor": 6.0,
             "rna aptamer": 5.0,
-            "rna imaging": 5.0,
             "rna mimic": 5.0,
             "rhobast": 6.5,
             "rhobast-id": 7.0,
@@ -329,86 +343,98 @@ SUBGROUPS = {
         "pi": "雷春阳",
         "accent": "#D97706",
         "accent_soft": "#FFFBEB",
-        "tagline": "蛋白质设计/定向进化 · 生物传感/传感器 · 生物分析/检测（顶刊及预印本白名单）",
+        "tagline": "改进Cas功能用于检测 · 蛋白质设计/定向进化 · 生物传感与生物分析（剔除CRISPR基因筛选）",
         "positioning": (
-            "严格对标 Cas 组三主题——「蛋白质设计/定向进化」「生物传感/生物传感器」「生物分析/生物检测」，"
-            "仅纳入 Nature / Science / Cell 系列、JACS、Angew、PNAS、ACS Nano、Nano Letters、ACS Central Science、"
-            "Adv Mater / AFM、Analytical Chemistry、Nucleic Acids Research 及 bioRxiv / ChemRxiv / Research Square / arXiv 原创研究论文，"
-            "同时叠加 31 位蛋白质设计核心学者一作/通讯追踪并自动剔除综述、社论、新闻、勘误与撤稿。"
+            "严格对标 Cas 组三大聚焦方向——「改进 Cas 功能用于检测（Cas12a/Cas13a/crRNA/PAM/变构改造）」「蛋白质设计/定向进化」「生物传感与生物分析」，"
+            "自动过滤纯 CRISPR 基因筛选（CRISPR screen / CRISPRi / 敲除建株）无关文献；"
+            "仅纳入 Nature / Science / Cell 系列等 36 核心顶刊及 4 大预印本原创研究，叠加 31 位蛋白质设计核心学者一作/通讯追踪。"
         ),
         "sub_directions": [
-            "蛋白质设计 / 定向进化（De novo设计、酶与Cas改造、定向进化、31学者追踪）",
-            "生物传感 / 生物传感器（CRISPR-Cas传感、无细胞传感、光电/电化学/荧光传感、POCT）",
-            "生物分析 / 生物检测（超敏核酸与标志物检测、单分子/微流控/等温扩增、液态活检）",
+            "改进 Cas 功能用于检测（Cas12a/Cas13a 改造、crRNA/分体式 crRNA 工程、PAM-free、反式/顺式切割调控与非 FRET 报告体系）",
+            "蛋白质设计 / 定向进化（De novo 设计、酶与 Cas 蛋白定向进化、31 学者追踪）",
+            "生物传感 / 生物传感器（CRISPR-Cas 传感、无细胞传感、光电/电化学/荧光传感、POCT）",
+            "生物分析 / 生物检测（超敏核酸与标志物检测、一锅法/免扩增/等温扩增、液态活检）",
         ],
         "core_tools": [
-            "蛋白质设计 / 定向进化", "Cas12a / Cas13a / Cas9",
-            "CRISPR & Cell-Free Biosensor", "生物分析 / 分子诊断",
-            "31学者定向追踪", "顶刊白名单 (宁缺毋滥)",
+            "Cas功能改造与检测工程", "Cas12a / Cas13a / crRNA 工程",
+            "PAM-free & Trans-cleavage", "蛋白质设计 / 定向进化",
+            "CRISPR & Cell-Free Biosensor", "31学者定向追踪",
         ],
         "benchmark_labs": [
             "Jennifer Doudna", "Feng Zhang", "Julius Lucks", "Yingfu Li", "Feng Li",
             "David Baker", "卢培龙", "曹龙兴", "吴边", "Brian Kuhlman", "Bruno Correia",
         ],
         "pubmed_queries": [
-            f'(("protein design"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "de novo protein"[Title/Abstract] OR "enzyme engineering"[Title/Abstract] OR "PAM variant"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
-            f'(("biosensor"[Title/Abstract] OR "biosensing"[Title/Abstract] OR "CRISPR"[Title/Abstract] OR "Cas12a"[Title/Abstract] OR "Cas13a"[Title/Abstract] OR "cell-free biosensor"[Title/Abstract] OR "aptasensor"[Title/Abstract] OR "point-of-care"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("protein design"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "de novo protein"[Title/Abstract] OR "enzyme engineering"[Title/Abstract] OR "PAM variant"[Title/Abstract] OR "Cas12a engineering"[Title/Abstract] OR "Cas13 engineering"[Title/Abstract] OR "engineered Cas"[Title/Abstract] OR "crRNA engineering"[Title/Abstract] OR "PAM-free"[Title/Abstract] OR "PAM-independent"[Title/Abstract] OR "trans-cleavage"[Title/Abstract] OR "collateral cleavage"[Title/Abstract] OR "split crRNA"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'((("CRISPR"[Title/Abstract] OR "Cas12a"[Title/Abstract] OR "Cas13a"[Title/Abstract] OR "Cas12"[Title/Abstract] OR "Cas13"[Title/Abstract] OR "Cas14"[Title/Abstract]) AND ("biosensor"[Title/Abstract] OR "biosensing"[Title/Abstract] OR "detection"[Title/Abstract] OR "diagnostic*"[Title/Abstract] OR "sensing"[Title/Abstract] OR "sensor"[Title/Abstract] OR "trans-cleavage"[Title/Abstract] OR "collateral cleavage"[Title/Abstract] OR "cis-cleavage"[Title/Abstract] OR "PAM-free"[Title/Abstract] OR "one-pot"[Title/Abstract] OR "amplification-free"[Title/Abstract] OR "crRNA"[Title/Abstract] OR "engineered Cas"[Title/Abstract] OR "reporter"[Title/Abstract] OR "point-of-care"[Title/Abstract])) OR ("biosensor"[Title/Abstract] OR "biosensing"[Title/Abstract] OR "cell-free biosensor"[Title/Abstract] OR "aptasensor"[Title/Abstract] OR "point-of-care"[Title/Abstract])) NOT ("CRISPR screen"[Title/Abstract] OR "CRISPR screens"[Title/Abstract] OR "CRISPR screening"[Title/Abstract] OR "CRISPRi"[Title/Abstract] OR "Perturb-seq"[Title/Abstract] OR "knockout screen"[Title/Abstract] OR "genome-wide CRISPR"[Title/Abstract] OR "genetic screen"[Title/Abstract]) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
             f'(("bioanalysis"[Title/Abstract] OR "bioanalytical"[Title/Abstract] OR "biodetection"[Title/Abstract] OR "molecular diagnostics"[Title/Abstract] OR "nucleic acid detection"[Title/Abstract] OR "single-molecule detection"[Title/Abstract] OR "liquid biopsy"[Title/Abstract] OR "biomarker detection"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
         "openalex_queries": [
             "directed evolution protein",
-            "biosensor CRISPR",
+            "CRISPR Cas12a Cas13a biosensor detection",
+            "engineered Cas12a Cas13 detection",
         ],
-        "epmc_preprint_query": 'SRC:PPR AND ("CRISPR" OR "Cas12a" OR "Cas13a" OR "biosensor" OR "directed evolution" OR "cell-free biosensor" OR "molecular diagnostics")',
+        "epmc_preprint_query": 'SRC:PPR AND ((("CRISPR" OR "Cas12a" OR "Cas13a" OR "Cas13" OR "Cas12") AND ("biosensor" OR "detection" OR "diagnostics" OR "trans-cleavage" OR "collateral cleavage" OR "PAM-free" OR "engineered Cas" OR "crRNA" OR "one-pot" OR "amplification-free")) OR "biosensor" OR "directed evolution" OR "cell-free biosensor" OR "molecular diagnostics") NOT ("CRISPR screen" OR "CRISPR screens" OR "CRISPR screening" OR "CRISPRi" OR "Perturb-seq" OR "knockout screen" OR "genome-wide CRISPR" OR "genetic screen")',
         "keywords": {
+            "trans-cleavage": 6.5,
+            "pam-free": 6.5,
+            "pam-independent": 6.5,
+            "split crrna": 6.5,
+            "crrna engineering": 6.5,
+            "engineered cas": 6.5,
+            "cas engineering": 6.5,
+            "collateral cleavage": 6.0,
+            "cas12a": 6.0,
+            "cas13a": 6.0,
+            "suboptimal pam": 6.0,
+            "allosteric cas": 6.0,
+            "cis-cleavage": 5.5,
+            "cas14": 5.5,
+            "amplification-free": 5.5,
+            "detectr": 5.5,
+            "sherlock": 5.5,
             "directed evolution": 5.5,
+            "cas12": 5.0,
+            "cas13": 5.0,
+            "one-pot": 5.0,
             "protein design": 4.5,
             "de novo protein": 4.5,
             "enzyme engineering": 4.5,
-            "cas12a": 5.0,
-            "cas12": 4.0,
-            "cas13a": 5.0,
-            "cas13": 4.0,
-            "cas14": 4.5,
-            "cas6": 4.0,
-            "crispr": 3.0,
-            "trans-cleavage": 5.5,
-            "collateral cleavage": 5.0,
             "biosensor": 4.5,
             "biosensing": 4.5,
             "aptasensor": 4.5,
             "bioanalysis": 4.5,
-            "bioanalytical": 4.0,
             "biodetection": 4.5,
-            "molecular diagnostics": 4.0,
             "nucleic acid detection": 4.5,
+            "non-fret": 4.5,
+            "cas6": 4.0,
+            "bioanalytical": 4.0,
+            "molecular diagnostics": 4.0,
+            "biomarker detection": 4.0,
+            "cell-free": 4.0,
+            "crrna": 4.0,
             "single-molecule": 3.5,
             "liquid biopsy": 3.5,
-            "biomarker detection": 4.0,
-            "diagnostics": 2.5,
             "point-of-care": 3.5,
-            "amplification-free": 4.5,
-            "one-pot": 4.0,
             "rpa": 3.5,
-            "lamp": 3.0,
             "isothermal amplification": 3.5,
-            "cell-free": 4.0,
             "riboswitch": 3.5,
             "pam": 3.5,
-            "crrna": 4.0,
-            "detectr": 5.0,
-            "sherlock": 5.0,
+            "lamp": 3.0,
             "lateral flow": 3.0,
+            "photoelectrochemical": 3.0,
+            "diagnostics": 2.5,
             "microfluidic": 2.5,
             "electrochemical": 2.5,
-            "photoelectrochemical": 3.0,
             "microrna": 2.5,
             "allosteric": 2.5,
+            "crispr": 1.0,
         },
         "subtopic_rules": [
-            ("蛋白质设计/定向进化", ["directed evolution", "protein design", "de novo protein", "enzyme engineering", "pam", "allosteric", "generative", "rfdiffusion", "proteinmpnn", "language model"]),
-            ("生物传感/生物传感器", ["biosensor", "biosensing", "aptasensor", "cell-free", "cas12a", "cas13a", "trans-cleavage", "collateral cleavage", "electrochemical", "photoelectrochemical", "point-of-care"]),
+            ("Cas功能改造/检测工程", ["trans-cleavage", "collateral cleavage", "cis-cleavage", "pam-free", "pam-independent", "suboptimal pam", "split crrna", "crrna engineering", "engineered cas", "cas engineering", "allosteric cas", "non-fret", "cas12a", "cas13a", "cas14", "crrna"]),
+            ("生物传感/生物传感器", ["biosensor", "biosensing", "aptasensor", "cell-free", "electrochemical", "photoelectrochemical", "point-of-care"]),
             ("生物分析/生物检测", ["bioanalysis", "bioanalytical", "biodetection", "molecular diagnostics", "nucleic acid detection", "single-molecule", "liquid biopsy", "biomarker detection", "microfluidic", "rpa", "lamp", "amplification-free", "one-pot"]),
+            ("蛋白质设计/定向进化", ["directed evolution", "protein design", "de novo protein", "enzyme engineering", "pam", "allosteric", "generative", "rfdiffusion", "proteinmpnn", "language model"]),
         ],
     },
 }
@@ -558,6 +584,17 @@ RNA_PROBE_STRONG_PHRASES = (
     "o-coral",
     "rna mimic of gfp",
     "rna mimic",
+    "rna imaging",
+    "mrna imaging",
+    "live-cell rna",
+    "live cell rna",
+    "single-molecule rna",
+    "rna visualization",
+    "rna tracking",
+    "mrna tracking",
+    "rna-based imaging",
+    "rna labeling",
+    "rna tag",
 )
 
 RNA_PROBE_FAMILY_TERMS = (
@@ -597,6 +634,43 @@ RNA_PROBE_APPLICATION_TRIGGERS = (
     "detection", "sensing", "probe", "multiplexed", "tracking",
     "intracellular", "endogenous", "cell-free", "in vivo",
     "metabolite", "diagnostics", "cascade-activatable",
+)
+
+RNA_IMAGING_TRIGGERS = (
+    "rna imaging", "mrna imaging", "live-cell rna", "live cell rna",
+    "single-molecule rna", "rna visualization", "rna tracking",
+    "mrna tracking", "rna-based imaging",
+    "dcas13", "molecular beacon", "rna labeling", "rna tag",
+    "live-cell", "live cell", "imaging", "super-resolution",
+    "microscopy", "tracking", "visualization",
+)
+
+# Cas 组 detection/engineering gate (exclude CRISPR genetic/knockout screens)
+CAS_CRISPR_SCREEN_EXCLUDE_TERMS = (
+    "crispr screen", "crispr screens", "crispr screening",
+    "crispr knockout screen", "knockout screen", "genome-wide crispr",
+    "genetic screen", "crispri", "crispra", "perturb-seq",
+    "pooled crispr", "arrayed crispr screen", "synthetic lethal",
+    "crispr-cas9 edits", "single-cell crispr", "sgrna efficacy",
+    "crispr-generated deficient", "allele-selective excision",
+)
+
+CAS_DETECTION_OR_ENG_ANCHORS = (
+    "biosensor", "biosensing", "detection", "diagnostic", "sensing",
+    "sensor", "trans-cleavage", "collateral cleavage", "cis-cleavage",
+    "pam-free", "pam-independent", "crrna engineering", "split crrna",
+    "engineered cas", "cas engineering", "directed evolution",
+    "protein design", "de novo protein", "enzyme engineering",
+    "amplification-free", "one-pot", "aptasensor", "point-of-care",
+    "assay", "lateral flow", "microfluidic", "electrochemical",
+    "photoelectrochemical", "detectr", "sherlock", "non-fret",
+)
+
+CAS_KNOCKOUT_ONLY_TERMS = (
+    "knockout", "deficient line", "allele-selective excision",
+    "crispr-cas9 edits", "crispr/cas9-generated", "sgrna efficacy",
+    "crispri", "crispra", "loss-of-function", "gene editing screen",
+    "screen",
 )
 
 # Journal tier matching (normalized lowercase without trailing parentheticals or subtitles)

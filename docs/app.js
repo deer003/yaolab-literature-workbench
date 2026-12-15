@@ -556,7 +556,7 @@
       ? `<span class="tag-scholar">学者追踪 · ${escapeHtml(ts.name_zh)}${ts.name_en && ts.name_en !== ts.name_zh ? "/" + escapeHtml(ts.name_en) : ""} (${escapeHtml(ts.line)}·${escapeHtml(ts.role)})</span>`
       : "";
     const rnaProbeBadge = paper.rna_probe_focus
-      ? `<span class="tag-rna-probe">RNA探针专项</span>`
+      ? `<span class="tag-rna-probe">RNA成像/探针</span>`
       : "";
 
     return `
@@ -620,7 +620,7 @@
       ? `<span class="tag-scholar">学者追踪 · ${escapeHtml(ts.name_zh)} (${escapeHtml(ts.line)}·${escapeHtml(ts.role)})</span>`
       : "";
     const rnaHeaderBadge = paper.rna_probe_focus
-      ? `<span class="tag-rna-probe">RNA探针专项</span>`
+      ? `<span class="tag-rna-probe">RNA成像/探针</span>`
       : "";
 
     els.drawerMetaBadges.innerHTML = `

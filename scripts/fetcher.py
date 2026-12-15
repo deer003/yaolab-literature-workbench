@@ -38,7 +38,10 @@ if str(SCRIPT_DIR) not in sys.path:
 from config import (
     CAS_ALLOWED_JOURNALS,
     CAS_ALLOWED_PREPRINTS,
+    CAS_CRISPR_SCREEN_EXCLUDE_TERMS,
     CAS_DESIGN_ORIENTED_KEYWORDS,
+    CAS_DETECTION_OR_ENG_ANCHORS,
+    CAS_KNOCKOUT_ONLY_TERMS,
     CAS_PURE_STRUCTURE_PREDICTION_TERMS,
     CAS_TRACKED_SCHOLARS,
     CELL_REQUIRED_ANCHORS,
@@ -46,6 +49,7 @@ from config import (
     NEGATIVE_KEYWORDS,
     PREPRINT_HINTS,
     PROTEIN_REQUIRED_ANCHORS,
+    RNA_IMAGING_TRIGGERS,
     RNA_PROBE_APPLICATION_TRIGGERS,
     RNA_PROBE_CONTEXT_TERMS,
     RNA_PROBE_DISCOVERY_ENG_TRIGGERS,
@@ -239,6 +243,32 @@ def passes_protein_gate(title: str, abstract: str) -> bool:
     """Require at least one protein/peptide/enzyme/metalloprotein anchor."""
     combined = f"{title} {abstract}".lower()
     return any(_kw_in_text(a, combined) for a in PROTEIN_REQUIRED_ANCHORS)
+
+
+def is_crispr_screen_noise(title: str, abstract: str) -> bool:
+    """Detect CRISPR genetic/knockout/CRISPRi screening or knockout-only papers unrelated to detection/engineering."""
+    combined = f"{title} {abstract}".lower()
+    strong_cas_det = (
+        "trans-cleavage", "collateral cleavage", "cis-cleavage",
+        "biosensor", "biosensing", "aptasensor", "nucleic acid detection",
+        "molecular diagnostics", "detectr", "sherlock", "pam-free",
+        "point-of-care",
+    )
+    if any(ex in combined for ex in CAS_CRISPR_SCREEN_EXCLUDE_TERMS):
+        if not any(det in combined for det in strong_cas_det):
+            return True
+
+    has_crispr_or_cas9 = ("crispr" in combined) or ("cas9" in combined)
+    if has_crispr_or_cas9 and any(k in combined for k in CAS_KNOCKOUT_ONLY_TERMS):
+        if not any(anc in combined for anc in CAS_DETECTION_OR_ENG_ANCHORS):
+            return True
+
+    return False
+
+
+def passes_cas_gate(title: str, abstract: str) -> bool:
+    """Filter out CRISPR genetic/knockout screening papers while preserving Cas detection engineering & biosensing."""
+    return not is_crispr_screen_noise(title, abstract)
 
 
 def is_rna_probe_paper(title: str, abstract: str) -> bool:
@@ -961,6 +991,9 @@ def fetch_all(
             if gid == "protein" and not passes_protein_gate(title, abstract):
                 sc = 0.0
                 kws = []
+            if gid == "cas" and not passes_cas_gate(title, abstract):
+                sc = 0.0
+                kws = []
             scores[gid] = sc
             matched_map[gid] = kws
 
@@ -972,7 +1005,7 @@ def fetch_all(
         rna_probe_hit = is_rna_probe_paper(title, abstract)
         if rna_probe_hit:
             scores["probe"] = round(
-                max(scores["probe"] + 6.0, scores["cas"] + 3.0, scores["cell"] + 3.0, 10.0),
+                max(scores["probe"] + 8.0, scores["cas"] + 3.0, scores["cell"] + 3.0, 11.0),
                 2,
             )
 
@@ -1023,12 +1056,14 @@ def fetch_all(
                 is_probe_rna_focus = True
                 combined_low = f"{title} {abstract}".lower()
                 rna_subs: list[str] = []
+                if any(trg in combined_low for trg in RNA_IMAGING_TRIGGERS):
+                    rna_subs.append("RNA成像/活细胞示踪")
                 if any(trg in combined_low for trg in RNA_PROBE_DISCOVERY_ENG_TRIGGERS):
                     rna_subs.append("荧光RNA发现与改造")
                 if any(trg in combined_low for trg in RNA_PROBE_APPLICATION_TRIGGERS):
                     rna_subs.append("荧光RNA/RNA探针应用")
                 if not rna_subs:
-                    rna_subs = ["荧光RNA发现与改造"]
+                    rna_subs = ["RNA成像/活细胞示踪"]
                 merged_subs = list(dict.fromkeys(rna_subs + [s for s in subtopics if s != "探针组核心相关"]))
                 subtopics = merged_subs[:3]
 
@@ -1041,7 +1076,7 @@ def fetch_all(
                 tier,
             )
             if is_probe_rna_focus:
-                zh_reason = f"【RNA探针/荧光RNA专项】{zh_reason}"
+                zh_reason = f"【RNA成像/探针专项】{zh_reason}"
 
         enriched = {
             **rec,
@@ -1087,7 +1122,7 @@ def fetch_all(
             other_items = [x for x in sorted_items if x["id"] not in scholar_ids]
             items = sorted((scholar_items + other_items)[:max_per_group], key=_bucket_sort_key, reverse=True)
         elif gid == "probe":
-            rna_items = [x for x in sorted_items if x.get("rna_probe_focus")][:8]
+            rna_items = [x for x in sorted_items if x.get("rna_probe_focus")][:12]
             rna_ids = {x["id"] for x in rna_items}
             other_items = [x for x in sorted_items if x["id"] not in rna_ids]
             items = sorted((rna_items + other_items)[:max_per_group], key=_bucket_sort_key, reverse=True)
