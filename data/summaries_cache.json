@@ -1678,5 +1678,41 @@
     "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、crrna、crispr 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
     "source": "rule"
+  },
+  "doi:10.1038/s41467-026-80508-6": {
+    "what": "发表于《Nature communications》的论文《Three-dimensional multi-target super-resolution microscopy of cells using Metal-Induced Energy Transfer and DNA-PAINT》围绕DNA力学探针/膜超分辨方向开展研究，核心聚焦：Achieving nanometer-scale precision in three dimensions remains a major challenge in super-resolution microscopy。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 dna-paint 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1038/s41563-026-02823-z": {
+    "what": "发表于《Nature materials》的论文《Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis》围绕DNA纳米支架/膜受体调控方向开展研究，核心聚焦：Stimuli-responsive supramolecular biomaterials that remodel their architecture in response to biological cues can perform adaptive functions unachievable by sta。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 dna scaffold 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.21203/rs.3.rs-11898069/v1": {
+    "what": "发表于《Research Square》的论文《Programmable tetrahedral DNA nanoplatform integrates molecular logic and redox- responsive therapy to suppress ovarian tumor regrowth》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Abstract Background: Postoperative regrowth and DNA-repair-associated therapeutic resistance remain major challenges in ovarian cancer。",
+    "innovation": "该研究属于预印本成果，重点围绕 aptamer、dna nanotechnology 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1002/anie.6151671": {
+    "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Coacervates of Single Amino Acid Derivative Act as Micro-Reactors En Route Their Supramolecular Assembly Into Nanotubes》围绕RNA相分离/无膜细胞器方向开展研究，核心聚焦：Peptides and proteins assemble into one-dimensional supramolecular architectures essential for cellular activities (e.g., actin and tubulin filaments) and patho。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 aie、aggregation-induced emission、amyloid、phase separation 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可拓展探针组在哺乳动物细胞内人工 RNA 凝聚体调控、相分离动态追踪及无膜亚细胞器成像工具构建上的研究思路。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.nanolett.6c05053": {
+    "what": "发表于《Nano letters》的论文《Generalized Photoactivatable Fluorescent Probes for Background-Suppressed Single-Molecule and Live-Cell Imaging》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Many single-molecule and super-resolution imaging techniques require efficient and precise spatiotemporal control of fluorescence, yet photoactivatable (PA) flu。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 fluorescent probe、super-resolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+    "source": "rule"
+  },
+  "doi:10.1038/s41467-026-79127-y": {
+    "what": "发表于《Nature communications》的论文《Continuous directed evolution using engineered human B cell lines》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：The B cells of the human immune system have evolved somatic hypermutation (SHM) mechanisms that introduce mutations at the immunoglobulin genomic loci at a sign。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }

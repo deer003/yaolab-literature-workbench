@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-15",
-    "updated_at": "2026-12-15 19:45:59",
-    "total_selected": 190,
+    "window_end": "2026-12-16",
+    "updated_at": "2026-12-16 11:52:40",
+    "total_selected": 196,
     "counts": {
-      "cell": 19,
+      "cell": 22,
       "protein": 28,
-      "probe": 51,
-      "cas": 92
+      "probe": 53,
+      "cas": 93
     }
   },
   "subgroups": {
@@ -325,6 +325,62 @@
         "archived_at": "2026-12-06 17:33:31"
       },
       {
+        "id": "doi:10.1038/s41467-026-80508-6",
+        "pmid": "43193533",
+        "doi": "10.1038/s41467-026-80508-6",
+        "title": "Three-dimensional multi-target super-resolution microscopy of cells using Metal-Induced Energy Transfer and DNA-PAINT",
+        "abstract": "Achieving nanometer-scale precision in three dimensions remains a major challenge in super-resolution microscopy. DNA-PAINT provides excellent lateral resolution and scalable multiplexing, but its axial localization precision is typically three-to-five-fold poorer, limiting quantitative 3D imaging. Here we introduce MIET-PAINT, which combines DNA-PAINT with Metal-Induced Energy Transfer (MIET) to achieve nanometer-scale axial localization while retaining the multiplexing and labeling flexibility of DNA-PAINT. We implement MIET-PAINT on both wide-field and confocal fluorescence lifetime single-molecule localization microscopy (FL-SMLM) microscopy platforms. Wide-field MIET-PAINT enables multiplexed 3D mapping of focal adhesion proteins and actin in fixed cells. Confocal MIET-PAINT achieves ~12 nm lateral precision while maintaining nanometer-scale axial localization, resolving the 3D organization of microtubules, vimentin, and actin. By combining nanometer-scale axial precision with dense molecular sampling, flexible fluorophore selection, and scalable multiplexing, MIET-PAINT expands the capabilities of quantitative 3D super-resolution microscopy for investigating cellular architecture.",
+        "authors": [
+          "Oleksiievets N",
+          "Mougios N",
+          "Basak S",
+          "Jans DC",
+          "Hauke L",
+          "Thiele JC",
+          "Jakobs S",
+          "Opazo F"
+        ],
+        "journal": "Nature communications",
+        "pub_date": "2026-12-15",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41467-026-80508-6",
+        "pdf_url": "",
+        "primary_group": "cell",
+        "cross_groups": [
+          "probe"
+        ],
+        "scores": {
+          "cell": 15.75,
+          "protein": 0.0,
+          "probe": 14.5,
+          "cas": 3.5
+        },
+        "total_score": 25.75,
+        "matched_keywords": [
+          "dna-paint"
+        ],
+        "zh_subtopics": [
+          "DNA力学探针/膜超分辨"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合细胞组「DNA力学探针/膜超分辨」方向，命中关键技术/靶点：dna-paint；同时交叉关联探针组。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature communications》的论文《Three-dimensional multi-target super-resolution microscopy of cells using Metal-Induced Energy Transfer and DNA-PAINT》围绕DNA力学探针/膜超分辨方向开展研究，核心聚焦：Achieving nanometer-scale precision in three dimensions remains a major challenge in super-resolution microscopy。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 dna-paint 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-16 11:52:40"
+      },
+      {
         "id": "doi:10.1073/pnas.2630429123",
         "pmid": "43117824",
         "doi": "10.1073/pnas.2630429123",
@@ -378,6 +434,60 @@
           "source": "ai"
         },
         "archived_at": "2026-12-06 17:33:31"
+      },
+      {
+        "id": "doi:10.1038/s41563-026-02823-z",
+        "pmid": "43193616",
+        "doi": "10.1038/s41563-026-02823-z",
+        "title": "Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis",
+        "abstract": "Stimuli-responsive supramolecular biomaterials that remodel their architecture in response to biological cues can perform adaptive functions unachievable by static scaffolds. We report Lipo-CSN, a lipopeptide co-assembly that undergoes lipopolysaccharide-triggered transformation from cationic nanomicelles into β-sheet-rich nanofibres, which then bind neutrophil extracellular traps and drive their associated DNA from the canonical right-handed B form to the left-handed Z form, producing a peptide-DNA scaffold. Molecular dynamics, circular dichroism and 19F nuclear magnetic resonance show that lipopolysaccharide-driven β-sheet assembly and high-affinity neutrophil extracellular traps engagement cooperatively drive the B-to-Z conformational transition, yielding a nuclease-resistant composite biomaterial that functions as a programmable depot for sustained, low-dose release of pathogen-associated molecular patterns. In a murine model of lethal multidrug-resistant Gram-negative sepsis, where antibiotics alone are insufficient, the scaffold rapidly clears bacteria, resists nuclease degradation for weeks (orders of magnitude beyond the hours-long lifetime of native neutrophil extracellular traps) and sustains the low-dose signalling that reprograms alveolar-macrophage chromatin to imprint durable innate immune memory. The study establishes the pathogen-cue-triggered B-to-Z conformational transition as a design principle for immune-instructive biomaterials.",
+        "authors": [
+          "Cheng C",
+          "Li J",
+          "Zou P",
+          "Ning Q",
+          "Du J",
+          "Wu Z",
+          "Bi Q",
+          "He Y"
+        ],
+        "journal": "Nature materials",
+        "pub_date": "2026-12-15",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41563-026-02823-z",
+        "pdf_url": "",
+        "primary_group": "cell",
+        "cross_groups": [],
+        "scores": {
+          "cell": 5.0,
+          "protein": 2.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 15.0,
+        "matched_keywords": [
+          "dna scaffold"
+        ],
+        "zh_subtopics": [
+          "DNA纳米支架/膜受体调控"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合细胞组「DNA纳米支架/膜受体调控」方向，命中关键技术/靶点：dna scaffold。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature materials》的论文《Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis》围绕DNA纳米支架/膜受体调控方向开展研究，核心聚焦：Stimuli-responsive supramolecular biomaterials that remodel their architecture in response to biological cues can perform adaptive functions unachievable by sta。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 dna scaffold 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-16 11:52:40"
       },
       {
         "id": "doi:10.1038/s41467-026-79496-4",
@@ -1142,6 +1252,62 @@
           "source": "ai"
         },
         "archived_at": "2026-12-11 09:40:20"
+      },
+      {
+        "id": "doi:10.21203/rs.3.rs-11898069/v1",
+        "pmid": "",
+        "doi": "10.21203/rs.3.rs-11898069/v1",
+        "title": "Programmable tetrahedral DNA nanoplatform integrates molecular logic and redox- responsive therapy to suppress ovarian tumor regrowth",
+        "abstract": "Abstract Background: Postoperative regrowth and DNA-repair-associated therapeutic resistance remain major challenges in ovarian cancer. Integrating molecular recognition with complementary tumor-cell killing mechanisms within a programmable nanostructure may improve the control of residual disease. Results: We engineered FDAL-RON-tFNA, a tetrahedral DNA nanoplatform combining folate-assisted targeting, a CA125/HE4-dependent AND-logic fluorescence reporter, RAD51-targeting siRNA, and disulfide-linked olaparib- and nigericin-bearing modules. Simultaneous recognition of CA125 and HE4 preferentially activated the fluorescence reporter, whereas glutathione promoted cargo-release-associated chromatographic signals, further enhanced by biomarker preactivation. In ovarian cancer cells, FDAL-RON-tFNA suppressed RAD51 expression, enhanced DNA-damage-associated signaling, and induced GSDMD-associated pyroptotic responses accompanied by inflammatory mediator release. Transcriptomic profiling identified changes in DNA-repair, cell-cycle, redox, and stress-response programs. The platform inhibited tumor growth in subcutaneous xenograft and peritoneal dissemination models. In immunocompetent mice, a murine-adapted IGFBP3/PD-L1 dual-aptamer formulation suppressed tumor growth, accompanied by increased dendritic-cell maturation, CD8⁺ T-cell activation, and type I interferon-associated responses. Perioperative administration reduced postoperative regrowth of residual tumors, while previously treated mice exhibited improved distant tumor rechallenge control and increased memory-phenotype CD8⁺ T-cell populations. Conclusions: This study highlights a modular DNA nanotechnology strategy that links biomarker-dependent molecular reporting with reduction-responsive therapeutic delivery and coordinated DNA-repair- and pyroptosis-associated antitumor effects. Such an approach may provide a basis for controlling residual ovarian tumors and limiting regrowth.",
+        "authors": [
+          "Wang C",
+          "Yao M",
+          "Xie J",
+          "Lu Y",
+          "Chen Y",
+          "Mao X",
+          "Lu C",
+          "Sun P"
+        ],
+        "journal": "Research Square",
+        "pub_date": "2026-12-15",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.21203/rs.3.rs-11898069/v1",
+        "pdf_url": "",
+        "primary_group": "cell",
+        "cross_groups": [],
+        "scores": {
+          "cell": 10.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 10.5,
+        "matched_keywords": [
+          "aptamer",
+          "dna nanotechnology"
+        ],
+        "zh_subtopics": [
+          "适配体门控/DNA逻辑电路",
+          "DNA纳米支架/膜受体调控"
+        ],
+        "zh_reason": "【预印本】契合细胞组「适配体门控/DNA逻辑电路 / DNA纳米支架/膜受体调控」方向，命中关键技术/靶点：aptamer、dna nanotechnology。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Research Square》的论文《Programmable tetrahedral DNA nanoplatform integrates molecular logic and redox- responsive therapy to suppress ovarian tumor regrowth》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Abstract Background: Postoperative regrowth and DNA-repair-associated therapeutic resistance remain major challenges in ovarian cancer。",
+          "innovation": "该研究属于预印本成果，重点围绕 aptamer、dna nanotechnology 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-16 11:52:40"
       },
       {
         "id": "doi:10.21203/rs.3.rs-11874736/v1",
@@ -3305,6 +3471,62 @@
         "archived_at": "2026-12-15 19:45:59"
       },
       {
+        "id": "doi:10.1002/anie.6151671",
+        "pmid": "43191420",
+        "doi": "10.1002/anie.6151671",
+        "title": "Coacervates of Single Amino Acid Derivative Act as Micro-Reactors En Route Their Supramolecular Assembly Into Nanotubes",
+        "abstract": "Peptides and proteins assemble into one-dimensional supramolecular architectures essential for cellular activities (e.g., actin and tubulin filaments) and pathological processes like amyloid fibrillation. Such aggregation often proceeds through liquid-liquid phase separation (LLPS) where coacervate droplets serve as dynamic microreactors for the nucleation and growth of supramolecular polymers. However, how reaction conditions regulate the mechanism and kinetics of such assemblies remains unclear. We report a minimalist single-component system using L-ArgPy, a pyrene-appended arginine derivative with zwitterionic character and aggregation-induced emission (AIE) that enabled fluorescence monitoring of the assembly process. Under charge-neutral conditions, L-ArgPy forms coacervate droplets that mediate supramolecular polymerization into tubular structures, while deviations from charge-neutral conditions bypass coacervation and lead directly to one-dimensional growth. Mechanistic studies reveal the role of cation-π interactions in stabilizing coacervates, anion-water interactions in promoting droplet coalescence, and π-π interactions driving polymerization via liquid-to-solid transition. Coacervate coalescence is critical for nucleation and growth of the supramolecular polymers, as surface passivation of coacervates inhibits the liquid-to-solid transition. L-ArgPy coacervates demonstrate biosensing capability and antibacterial activity against Gram-positive and Gram-negative bacteria, highlighting their potential as programmable supramolecular biomaterials.",
+        "authors": [
+          "Vishwakarma R",
+          "Nayak AK",
+          "Chib R",
+          "Prasun A",
+          "Sahu TK",
+          "Sarma TK"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-15",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.6151671",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 14.0,
+          "cas": 4.5
+        },
+        "total_score": 24.0,
+        "matched_keywords": [
+          "aie",
+          "aggregation-induced emission",
+          "amyloid",
+          "phase separation"
+        ],
+        "zh_subtopics": [
+          "RNA相分离/无膜细胞器",
+          "近红外/超分辨与分子探针"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「RNA相分离/无膜细胞器 / 近红外/超分辨与分子探针」方向，命中关键技术/靶点：aie、aggregation-induced emission、amyloid、phase separation。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Coacervates of Single Amino Acid Derivative Act as Micro-Reactors En Route Their Supramolecular Assembly Into Nanotubes》围绕RNA相分离/无膜细胞器方向开展研究，核心聚焦：Peptides and proteins assemble into one-dimensional supramolecular architectures essential for cellular activities (e.g., actin and tubulin filaments) and patho。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 aie、aggregation-induced emission、amyloid、phase separation 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可拓展探针组在哺乳动物细胞内人工 RNA 凝聚体调控、相分离动态追踪及无膜亚细胞器成像工具构建上的研究思路。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-16 11:52:40"
+      },
+      {
         "id": "doi:10.1126/sciadv.aek3615",
         "pmid": "43124183",
         "doi": "10.1126/sciadv.aek3615",
@@ -3800,62 +4022,6 @@
         "archived_at": "2026-12-11 09:40:20"
       },
       {
-        "id": "doi:10.1021/acs.analchem.6c06013",
-        "pmid": "43122852",
-        "doi": "10.1021/acs.analchem.6c06013",
-        "title": "CRISPR/dCas9-Mediated Multicolor Fluorescence In Situ Imaging for Detection of Fusion Gene Transcripts in Fixed Cells and FFPE Tissues",
-        "abstract": "We developed mRCasFISH, a multiplexed RNA in situ visualization method that adapts the CRISPR/dCas9 system for multiplex detection of fusion transcripts in fixed cells and formalin-fixed paraffin-embedded (FFPE) tissues. The method incorporates three orthogonal RNA aptamersMS2, PP7, and BoxBinto sgRNA scaffolds, which in turn recruit fluorescently labeled coat proteins and the λN22 peptide to amplify the signal at each target site. The workflow is completed within one working day on a standard confocal microscope, enabling simultaneous visualization of multiple regions of the same transcript as discrete fluorescent puncta, consistent with single-molecule-level detection, in fixed cells. Furthermore, mRCasFISH showed analytical performance similar to that of an RNAscope assay targeting ALK exons 20-29 under the conditions tested. Using EML4-ALK fusion transcripts in lung cancer as the primary application target, we demonstrate visualization and discrimination among the three most prevalent EML4-ALK fusion variants. These variants collectively account for over 94% of EML4-ALK fusions (approximately 80% of all ALK rearrangements) in lung adenocarcinoma, as validated in a two-center independent external cohort. This capability may offer preliminary insights relevant to therapeutic drug selection and resistance management in ALK rearrangement-positive lung cancer patients.",
-        "authors": [
-          "Chen K",
-          "Gao H",
-          "Tang X",
-          "Hu X",
-          "Wang J",
-          "Shentu Y",
-          "Lin R",
-          "Shi Y"
-        ],
-        "journal": "Analytical chemistry",
-        "pub_date": "2026-11-27",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.analchem.6c06013",
-        "pdf_url": "",
-        "primary_group": "probe",
-        "cross_groups": [
-          "cas"
-        ],
-        "scores": {
-          "cell": 5.5,
-          "protein": 0.0,
-          "probe": 17.0,
-          "cas": 14.0
-        },
-        "total_score": 22.0,
-        "matched_keywords": [
-          "rna aptamer"
-        ],
-        "zh_subtopics": [
-          "荧光RNA/RNA探针应用"
-        ],
-        "zh_reason": "【RNA探针/荧光RNA专项】【ACS / 高分子 / 权威】契合探针组「荧光RNA/RNA探针应用」方向，命中关键技术/靶点：rna aptamer；同时交叉关联Cas 组。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": true,
-        "zh_summary": {
-          "what": "该研究在《Analytical chemistry》报道了基于CRISPR/dCas9的多重RNA原位荧光成像方法mRCasFISH，用于固定细胞与FFPE组织中融合基因转录本的检测。作者在sgRNA支架中引入MS2、PP7和BoxB三种正交RNA适配体，分别招募荧光标记的衣壳蛋白及λN22肽在靶位点放大信号，可在普通共聚焦显微镜上于1个工作日内实现同一转录本多区域的单分子水平离散荧光点可视化。在ALK外显子20–29检测中其分析性能与RNAscope相近，并在双中心独立队列中成功区分占肺腺癌EML4-ALK融合94%以上的三种主要亚型。",
-          "innovation": "通过在dCas9 sgRNA支架上正交耦合三重RNA适配体与结合肽信号放大模块，无需复杂专用仪器即可在FFPE临床组织中实现与商业RNAscope相当的多色融合转录本精准分型。",
-          "help": "对Cas组（雷春阳老师）具有双重参考价值：一方面其正交sgRNA支架模块化改造策略可迁移至多重CRISPR生物传感信号转导；另一方面“RNA适配体-荧光蛋白/肽招募放大”设计也为联动荧光RNA成像与非扩增单分子检测提供思路。",
-          "source": "ai"
-        },
-        "archived_at": "2026-12-08 12:33:21"
-      },
-      {
         "id": "doi:10.1021/acs.analchem.6c05118",
         "pmid": "43183166",
         "doi": "10.1021/acs.analchem.6c05118",
@@ -4228,6 +4394,61 @@
         "archived_at": "2026-12-06 17:33:31"
       },
       {
+        "id": "doi:10.1021/acs.nanolett.6c05053",
+        "pmid": "43190661",
+        "doi": "10.1021/acs.nanolett.6c05053",
+        "title": "Generalized Photoactivatable Fluorescent Probes for Background-Suppressed Single-Molecule and Live-Cell Imaging",
+        "abstract": "Many single-molecule and super-resolution imaging techniques require efficient and precise spatiotemporal control of fluorescence, yet photoactivatable (PA) fluorophores remain limited in choice, owing to their commercial availability, complex custom synthesis routes, and in some cases suboptimal photophysical and photochemical properties. Here, we present a class of generalized and modular PA fluorescent probes based on DNA scaffolds. These probes are readily accessible, flexible with fluorophore cores and attachment moieties, and have improved performance over existing PA fluorophores. With these probes, we implement background-suppressed single-molecule imaging in hydrogels, overcoming the \"concentration barrier\", as well as real-time single-vesicle tracking in live cells. These versatile PA probes could facilitate wider adoption of many advanced imaging techniques.",
+        "authors": [
+          "Tang H",
+          "Liu S",
+          "Zhang X",
+          "Kang C",
+          "Xia XH",
+          "Hua B"
+        ],
+        "journal": "Nano letters",
+        "pub_date": "2026-12-15",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05053",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 5.0,
+          "protein": 0.0,
+          "probe": 15.25,
+          "cas": 12.25
+        },
+        "total_score": 20.25,
+        "matched_keywords": [
+          "fluorescent probe",
+          "super-resolution"
+        ],
+        "zh_subtopics": [
+          "近红外/超分辨与分子探针"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：fluorescent probe、super-resolution；同时交叉关联Cas 组。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nano letters》的论文《Generalized Photoactivatable Fluorescent Probes for Background-Suppressed Single-Molecule and Live-Cell Imaging》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Many single-molecule and super-resolution imaging techniques require efficient and precise spatiotemporal control of fluorescence, yet photoactivatable (PA) flu。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 fluorescent probe、super-resolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-16 11:52:40"
+      },
+      {
         "id": "doi:10.1021/acs.analchem.6c05532",
         "pmid": "43184691",
         "doi": "10.1021/acs.analchem.6c05532",
@@ -4281,6 +4502,61 @@
           "source": "ai"
         },
         "archived_at": "2026-12-15 09:51:07"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c06013",
+        "pmid": "43122852",
+        "doi": "10.1021/acs.analchem.6c06013",
+        "title": "CRISPR/dCas9-Mediated Multicolor Fluorescence In Situ Imaging for Detection of Fusion Gene Transcripts in Fixed Cells and FFPE Tissues",
+        "abstract": "We developed mRCasFISH, a multiplexed RNA in situ visualization method that adapts the CRISPR/dCas9 system for multiplex detection of fusion transcripts in fixed cells and formalin-fixed paraffin-embedded (FFPE) tissues. The method incorporates three orthogonal RNA aptamersMS2, PP7, and BoxBinto sgRNA scaffolds, which in turn recruit fluorescently labeled coat proteins and the λN22 peptide to amplify the signal at each target site. The workflow is completed within one working day on a standard confocal microscope, enabling simultaneous visualization of multiple regions of the same transcript as discrete fluorescent puncta, consistent with single-molecule-level detection, in fixed cells. Furthermore, mRCasFISH showed analytical performance similar to that of an RNAscope assay targeting ALK exons 20-29 under the conditions tested. Using EML4-ALK fusion transcripts in lung cancer as the primary application target, we demonstrate visualization and discrimination among the three most prevalent EML4-ALK fusion variants. These variants collectively account for over 94% of EML4-ALK fusions (approximately 80% of all ALK rearrangements) in lung adenocarcinoma, as validated in a two-center independent external cohort. This capability may offer preliminary insights relevant to therapeutic drug selection and resistance management in ALK rearrangement-positive lung cancer patients.",
+        "authors": [
+          "Chen K",
+          "Gao H",
+          "Tang X",
+          "Hu X",
+          "Wang J",
+          "Shentu Y",
+          "Lin R",
+          "Shi Y"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-02",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06013",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 5.5,
+          "protein": 0.0,
+          "probe": 13.0,
+          "cas": 7.0
+        },
+        "total_score": 18.0,
+        "matched_keywords": [
+          "rna aptamer"
+        ],
+        "zh_subtopics": [
+          "RNA成像/活细胞示踪",
+          "荧光RNA/RNA探针应用"
+        ],
+        "zh_reason": "【RNA成像/探针专项】【ACS / 高分子 / 权威】契合探针组「RNA成像/活细胞示踪 / 荧光RNA/RNA探针应用」方向，命中关键技术/靶点：rna aptamer。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": true,
+        "zh_summary": {
+          "what": "该研究在《Analytical chemistry》报道了基于CRISPR/dCas9的多重RNA原位荧光成像方法mRCasFISH，用于固定细胞与FFPE组织中融合基因转录本的检测。作者在sgRNA支架中引入MS2、PP7和BoxB三种正交RNA适配体，分别招募荧光标记的衣壳蛋白及λN22肽在靶位点放大信号，可在普通共聚焦显微镜上于1个工作日内实现同一转录本多区域的单分子水平离散荧光点可视化。在ALK外显子20–29检测中其分析性能与RNAscope相近，并在双中心独立队列中成功区分占肺腺癌EML4-ALK融合94%以上的三种主要亚型。",
+          "innovation": "通过在dCas9 sgRNA支架上正交耦合三重RNA适配体与结合肽信号放大模块，无需复杂专用仪器即可在FFPE临床组织中实现与商业RNAscope相当的多色融合转录本精准分型。",
+          "help": "对Cas组（雷春阳老师）具有双重参考价值：一方面其正交sgRNA支架模块化改造策略可迁移至多重CRISPR生物传感信号转导；另一方面“RNA适配体-荧光蛋白/肽招募放大”设计也为联动荧光RNA成像与非扩增单分子检测提供思路。",
+          "source": "ai"
+        },
+        "archived_at": "2026-12-08 12:33:21"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c04938",
@@ -5754,6 +6030,60 @@
         "archived_at": "2026-12-11 09:40:20"
       },
       {
+        "id": "doi:10.1038/s41467-026-79127-y",
+        "pmid": "43193489",
+        "doi": "10.1038/s41467-026-79127-y",
+        "title": "Continuous directed evolution using engineered human B cell lines",
+        "abstract": "The B cells of the human immune system have evolved somatic hypermutation (SHM) mechanisms that introduce mutations at the immunoglobulin genomic loci at a significantly higher frequency than the rest of the genome thereby allowing them to evolve antibody sequences without compromising fitness due to genome-wide mutations. Inspired by these observations, here we develop a continuous directed evolution platform in human B cell lines (CODE-HB) that repurposes the SHM mechanisms to a stable, non-immunoglobulin genomic locus of the human B cell lines to continuously evolve cytosolic and surface displayed proteins with a broad mutational spectrum comprising of substitutions, deletions and insertions. Using our human B cell surface display platform and CODE-HB, we evolve neutralizing antibodies targeting avian influenza and escape variants of influenza. Given the modularity and simplicity of CODE-HB, we anticipate that this platform can be used for rapidly evolving biotechnologically relevant biomolecules directly in human cells.",
+        "authors": [
+          "Bram S",
+          "Orea DJ",
+          "Lindsey G",
+          "Zi S",
+          "Quenneville J",
+          "Xu H",
+          "Leach S",
+          "Guthmiller JJ"
+        ],
+        "journal": "Nature communications",
+        "pub_date": "2026-11-06",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41467-026-79127-y",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 19.25
+        },
+        "total_score": 29.25,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature communications》的论文《Continuous directed evolution using engineered human B cell lines》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：The B cells of the human immune system have evolved somatic hypermutation (SHM) mechanisms that introduce mutations at the immunoglobulin genomic loci at a sign。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-16 11:52:40"
+      },
+      {
         "id": "doi:10.1038/s41467-026-79287-x",
         "pmid": "43187601",
         "doi": "10.1038/s41467-026-79287-x",
@@ -6951,7 +7281,7 @@
         "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.10.771778",
-        "pdf_url": "https://doi.org/10.64898/2026.12.10.771778",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/14/2026.12.10.771778.full.pdf",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "David Baker",
@@ -7148,7 +7478,7 @@
         "source": "EuropePMC(学者追踪)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.21203/rs.3.rs-10964182/v1",
-        "pdf_url": "https://doi.org/10.21203/rs.3.rs-10964182/v1",
+        "pdf_url": "https://www.researchsquare.com/article/rs-10964182/v1.pdf?c=1797280640000",
         "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "王顺智",
