@@ -3,15 +3,15 @@ window.__YAOLAB_PAPERS__ = {
   "meta": {
     "lab": "YAO LAB",
     "title": "YAO LAB 文献情报工作台",
-    "updated_at": "2026-12-17 09:55:31",
+    "updated_at": "2026-12-17 19:14:09",
     "window_start": "2026-12-10",
     "window_end": "2026-12-17",
-    "total_raw": 146,
-    "total_unique": 123,
-    "total_selected": 49,
+    "total_raw": 215,
+    "total_unique": 184,
+    "total_selected": 53,
     "counts": {
       "cell": 7,
-      "protein": 2,
+      "protein": 6,
       "probe": 20,
       "cas": 20
     },
@@ -19,16 +19,12 @@ window.__YAOLAB_PAPERS__ = {
     "excluded_archived_count": 0,
     "source_stats": {
       "pubmed_queries": 12,
-      "epmc_preprint_queries": 0,
+      "epmc_preprint_queries": 4,
       "openalex_queries": 10,
       "cas_scholar_hits": 4,
       "openalex_rate_limited": false,
       "errors": [
-        "EuropePMC preprint error (cell): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22aptamer%22+OR+%22DNA+origami%22+OR+: curl rc=22: curl: (22) The requested URL returned error: 503",
-        "EuropePMC preprint error (protein): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22de+novo+protein%22+OR+%22protein+de: HTTP Error 503: Service Temporarily Unavailable",
-        "EuropePMC preprint error (probe): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22fluorescent+RNA%22+OR+%22RNA+imagin: HTTP Error 503: ",
-        "EuropePMC RNA-probe error (probe): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22fluorescent+RNA%22+OR+%22fluorogeni: HTTP Error 503: ",
-        "EuropePMC preprint error (cas): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%28%28%22CRISPR%22+OR+%22Cas12a%22+OR+: HTTP Error 503: "
+        "EuropePMC preprint error (cell): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22aptamer%22+OR+%22DNA+origami%22+OR+: HTTP Error 503: Service Temporarily Unavailable"
       ]
     }
   },
@@ -609,6 +605,62 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
+        "id": "doi:10.1038/s41586-026-11398-3",
+        "pmid": "43199587",
+        "doi": "10.1038/s41586-026-11398-3",
+        "title": "Computational design of a zero-radius proximity labelling enzyme",
+        "abstract": "Accurate mapping of interactomes and organelle proteomes is foundational for achieving a molecular understanding of living cells1. Proximity labelling provides a powerful strategy, but existing enzymes2-4 and photocatalysts5,6 are limited by their spatial resolution, reliance on biotin and/or in vivo compatibility. Here we report FlexID, an engineered promiscuous ligase that catalyses the rapid attachment of diverse small-molecule probes to proximal endogenous proteins in living cells. Critically, FlexID operates through a zero-radius, direct-contact mechanism, offering superior spatial specificity compared with other proximity labelling methods. We engineered FlexID by combining sequence- and structure-trained computational models7-9 to increase the promiscuous activity and structural stability of our starting template, lipoic acid ligase. FlexID was used for in vivo proximity labelling, organelle proteome mapping, molecular glue target identification, and a high-throughput, fluorescence-based screen for drug-modulated protein-protein interactions. Our study shows that computational protein design methods can be harnessed to create mechanistically distinct proximity labelling enzymes and establishes FlexID as a flexible, high-resolution tool for mapping protein interactions and organelle proteomes in living cells.",
+        "authors": [
+          "Dai SA",
+          "Cavanagh PE",
+          "Qiang A",
+          "Geng Q",
+          "Zhang Z",
+          "Dwyer BG",
+          "Anguiano M",
+          "Lin C"
+        ],
+        "journal": "Nature",
+        "pub_date": "2026-12-16",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41586-026-11398-3",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 4.5,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 14.5,
+        "matched_keywords": [
+          "protein design"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合",
+          "从头酶与功能蛋白"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合 / 从头酶与功能蛋白」方向，命中关键技术/靶点：protein design；同时交叉关联Cas 组。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对邻近标记空间分辨率与生物素依赖瓶颈，作者以硫辛酸连接酶为模板，结合序列和结构计算模型设计出广谱连接酶FlexID，实现活细胞内多种小分子探针对邻近内源蛋白的快速标记，并用于细胞器蛋白组测绘、分子胶靶点鉴定及药物调控蛋白互作高通量荧光筛选。",
+          "innovation": "不同于依赖自由基扩散或生物素的常规邻近标记法，FlexID通过零半径直接接触机制催化标记，显著提升空间特异性；同时以计算蛋白设计同步增强了起始连接酶的混杂催化活性与结构稳定性，拓展了非生物素小分子探针的活体兼容应用。",
+          "help": "对蛋白组（黄燕方向）的AI酶设计与功能蛋白改造极具启发：可借鉴“天然酶模板+序列/结构联合计算模型”思路提升工具酶混杂活性与稳定性，或将FlexID零半径标记与高通量荧光筛选体系引入蛋白互作网络解析及分子胶靶点发现。",
+          "source": "ai"
+        }
+      },
+      {
         "id": "doi:10.1021/acsnano.6c14356",
         "pmid": "43172882",
         "doi": "10.1021/acsnano.6c14356",
@@ -659,6 +711,169 @@ window.__YAOLAB_PAPERS__ = {
           "what": "针对肿瘤源性细胞外囊泡（TEVs）缺乏配体导向高选择性分离手段的瓶颈，构建了Eu3+标记分离策略，利用Co2+/Eu3+配合物靶向TEVs高唾液酸化表面，结合光谱、DFT/MD模拟与三阴性乳腺癌模型验证，借助台式离心获得膜蛋白完整且具抑瘤免疫活性的aEVs。",
           "innovation": "不同于依赖抗体的传统捕获方式，首创基于唾液酸触发Co2+/Eu3+配合物部分置换并生成Eu3+-聚糖螯合物的配位化学识别手柄，实现聚糖结合荧光激活与复杂生物环境中无抗体高选择性温和分离，同步完成聚糖谱分析与免疫治疗评估。",
           "help": "为蛋白组（黄燕组）拓展稀土配位化学的生物医学应用提供新思路：将镧系离子的高配位选择性从纯金属分离延伸至细胞外囊泡聚糖识别与功能化分选，其双金属置换触发机制及DFT/MD联合解析范式亦可反哺人工稀土结合蛋白与糖蛋白探针界面设计。",
+          "source": "ai"
+        }
+      },
+      {
+        "id": "doi:10.64898/2026.12.11.773404",
+        "pmid": "",
+        "doi": "10.64898/2026.12.11.773404",
+        "title": "Interpretable determinants of protein thermostability in protein design and foundation models",
+        "abstract": "Protein thermostability is determined by favourable and unfavourable structural and sequence interactions. Protein machine-learning models have demonstrably learned these thermostabilizing interactions, as they can generate stable proteins. Such interactions may be superimposed with other, unrelated protein concepts within the latent representations of these models and are hard to directly interpret. In this work, we show that protein design and foundation model latent representations are predictive of thermophilic adaptation. Sparse Autoencoders trained on these latent representations discover interpretable, established thermostability determinants. A dictionary assembled from these thermostability determinants is competitive with state-of-the-art supervised learning models at identifying stabilizing residues within protein structures and sequences. This represents a novel method for identifying known thermostability determinants within proteins.",
+        "authors": [
+          "Hameedi MA",
+          "Martinez ZA",
+          "Schaus L",
+          "Thomson M",
+          "Mayo SL"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-14",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.11.773404",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 15.75,
+          "probe": 0.0,
+          "cas": 15.75
+        },
+        "total_score": 16.25,
+        "matched_keywords": [
+          "protein design"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：protein design；同时交叉关联Cas 组。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "为解析蛋白模型潜层表征中混杂的热稳定信号，作者证实蛋白设计与基础模型的隐空间可预测嗜热适应性，并利用稀疏自编码器（SAE）从潜层表征中提取出可解释的热稳定决定因子；由这些因子构建的词典在识别序列和结构中的稳定化残基方面可媲美最优监督模型。",
+          "innovation": "打破了深度学习模型虽能生成稳定蛋白但内部机制黑箱化的局限，首次引入稀疏自编码器对蛋白基础模型与设计模型的叠加潜层表征进行解耦，无需纯监督训练即能系统发掘与已知机制相符的局部热稳定决定因子。",
+          "help": "对蛋白组（黄燕方向）的AI蛋白设计与耐热改造具有重要方法论价值：在使用蛋白生成模型开展酶与功能蛋白热稳定性优化时，可借鉴SAE潜层特征解耦思路定位关键稳定化位点，提升理性设计的可解释性与突变筛选效率。",
+          "source": "ai"
+        }
+      },
+      {
+        "id": "doi:10.64898/2026.12.14.773951",
+        "pmid": "",
+        "doi": "10.64898/2026.12.14.773951",
+        "title": "De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation",
+        "abstract": "De novo protein design enables programmable molecular recognition, yet intrinsically disordered proteins (IDPs) remain challenging targets because they lack well-defined structural interfaces. α-synuclein (αSyn), a protein involved in synaptic vesicle regulation, undergoes pathological aggregation into amyloid fibrils associated with Parkinson's disease and related synucleinopathies. Selective stabilization of local conformational states offers a potential strategy for modulating amyloid assembly. Here, we use β-strand augmentation as a design principle and the αSyn segment encompassing the AS69-bound β-hairpin core as a biologically informed template to generate miniproteins that inhibit fibril formation. Combining generative protein design with rapid cell-free expression and biolayer interferometry (BLI), we identified BB-6, a single-domain miniprotein with a dissociation constant (KD) of 60.1 nM for full-length αSyn, from an initial panel of 24 designs. Flow-induced dispersion analysis (FIDA) independently supported recognition of full-length monomeric αSyn in solution, yielding an apparent KD of 31 nM. Subsequent phage-display screening of 1,000 computationally designed miniproteins expanded the sequence and predicted scaffold diversity of the binder panel. Selected fragment crystallizable (Fc) fusions exhibited apparent single-digit nanomolar binding affinities. BB-6 and HS-31 retained nanomolar binding to the familial Parkinson's disease-associated A53T and E46K variants. Chemical protein footprinting and residue-resolved nuclear magnetic resonance (NMR) measurements supported recognition of the intended αSyn region, while circular dichroism (CD) revealed binding-associated gains in ordered secondary structure. BB-6 exhibited low nonspecific binding in a baculovirus-particle enzyme-linked immunosorbent assay (BVP ELISA) in both His-tagged and Fc-fused formats. HS-31 displayed an apparent melting temperature of 76 °C, and BB-6 remained incompletely unfolded at 90 °C. Both miniproteins inhibited spontaneous aggregation at substoichiometric concentrations, reduced elongation-dominated seeded growth by more than 90% at equimolar concentrations relative to αSyn monomer. Together, these findings demonstrate that biologically informed conformational templates, generative protein design and experimental optimization enable the engineering of high-affinity, thermally robust miniproteins that modulate the assembly of IDPs, providing a framework for targeting pathological protein aggregation.",
+        "authors": [
+          "Bachas S",
+          "Tran VQ",
+          "Werner S",
+          "Collins KM",
+          "Kunka A",
+          "Sangkhapreecha P",
+          "Calman I",
+          "lawton a"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-16",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)+OpenAlex",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.14.773951",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/16/2026.12.14.773951.full.pdf",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 14.7,
+          "probe": 3.0,
+          "cas": 13.0
+        },
+        "total_score": 15.2,
+        "matched_keywords": [
+          "de novo protein",
+          "protein design",
+          "binder",
+          "generative"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合",
+          "从头酶与功能蛋白"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合 / 从头酶与功能蛋白」方向，命中关键技术/靶点：de novo protein、protein design、binder、generative；同时交叉关联Cas 组。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对固有无序蛋白α-突触核蛋白（αSyn）缺乏稳定界面的难题，作者以β-发夹核心区为模板开展生成式蛋白设计，经无细胞表达、BLI与千例噬菌体展示筛选获得微蛋白BB-6（KD=60.1 nM）和HS-31；二者可纳摩尔结合A53T/E46K突变体，等摩尔下抑制>90%种子介导纤维延伸。",
+          "innovation": "提出“生物学启发的局部构象模板+β-链延伸”从头设计策略，利用高热稳定性微蛋白（HS-31熔点76 °C，BB-6至90 °C未完全去折叠）锁定无序蛋白的局部β-发夹构象态，突破了靶向无序蛋白缺乏刚性结合口袋的瓶颈。",
+          "help": "对蛋白组（黄燕方向）的AI结合蛋白与功能蛋白从头设计具有直接借鉴意义：其“生成式设计+无细胞快筛+噬菌体展示扩增+NMR/足迹法表征”闭环流程，可用于指导靶向柔性表位或疾病聚集蛋白的高稳健微蛋白结合剂研发。",
+          "source": "ai"
+        }
+      },
+      {
+        "id": "doi:10.64898/2026.12.11.773289",
+        "pmid": "",
+        "doi": "10.64898/2026.12.11.773289",
+        "title": "Comparison of physics-based and machine-learned predictors for conformational biasing mutations in MAD2",
+        "abstract": "Metamorphic proteins such as MAD2 can reversibly switch between two structurally and functionally distinct conformers. This unusual protein behavior is the basis for creating regulated master switches in a variety of biological pathways. Single point mutations can shift the equilibrium between conformers and even result in the loss of this metamorphic behavior. Predicting such mutations would allow to study and control protein metamorphosis and thus cellular fates, but it remains challenging. Here, we use alchemical free energy calculations to compute the effect of mutations on the conformational equilibrium of MAD2. An alanine scan of 190 positions identified 25 mutants with state-shifting effects of at least 10 kJ/mol, with 19 favouring the 'open' and 6 the 'closed' fold. Of the six mutants tested experimentally, five shifted the equilibrium in the predicted direction, while all remained metamorphic. Machine-learning predictors (ProteinMPNN, Frame2seq, ESM-IF1, ThermoMPNN and their ensemble) reproduced the direction of the computed effects only modestly (58-65 % sign agreement), and ThermoMPNN performed no better than chance. Charge and helix-propensity terms correlate with the free-energy results but not with the ML scores, which is consistent with electrostatic and secondary-structure effects being resolved by explicit-solvent simulations but not by inverse-folding scores. Large effects arise where side chains sit in rigid, densely packed environments of one state. Residue-interaction networks differ between the states, but we find no clear evidence for an allosteric role of the hub residues beyond local packing.",
+        "authors": [
+          "Schmidt L",
+          "Dukic M",
+          "Schneider S",
+          "Faesen A",
+          "de Groot BL"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-14",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.11.773289",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 7.0,
+          "probe": 0.0,
+          "cas": 2.5
+        },
+        "total_score": 7.5,
+        "matched_keywords": [
+          "proteinmpnn",
+          "allosteric"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合",
+          "从头酶与功能蛋白"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合 / 从头酶与功能蛋白」方向，命中关键技术/靶点：proteinmpnn、allosteric。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "作者对变态蛋白MAD2开展190位点炼金术自由能丙氨酸扫描，筛选出25个构象平衡偏移≥10 kJ/mol的突变体（19个偏向open态、6个偏向closed态）；实验测试6个突变体中有5个符合预测方向且保留双态转换能力，而ProteinMPNN等ML模型符号一致率仅58–65%。",
+          "innovation": "系统对比了显式溶剂自由能计算与逆折叠机器学习模型在预测多构象平衡调控上的差异，揭示当前ML评分忽略了静电荷与螺旋倾向性效应，并阐明显著平衡偏移主要源自单态紧密堆积刚性微环境而非经典变构枢纽。",
+          "help": "对蛋白组（黄燕方向）的可控分子开关与功能蛋白设计具有警示与指导意义：仅依赖ProteinMPNN或ThermoMPNN等静态结构模型难以准确调控多构象平衡，开展构象切换蛋白改造时应结合物理自由能计算进行互补评估。",
           "source": "ai"
         }
       }
@@ -1107,6 +1322,112 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
+        "id": "doi:10.1021/jacs.6c11797",
+        "pmid": "43200197",
+        "doi": "10.1021/jacs.6c11797",
+        "title": "Killing Two Birds with One Stone: Supramolecular Assembly Synergistically Enhances 1O2 Generation and NIR-II Luminescence in Yb3+ Complexes",
+        "abstract": "Simultaneous optimization of singlet oxygen (1O2) generation and near-infrared-II (NIR-II) luminescence remains a critical bottleneck in phototheranostics because both functions compete for the same triplet-state (T1) excitons. Lanthanide complexes, with their characteristic antenna effect and high coordination numbers, offer a unique opportunity for molecular-level integration of photosensitization and emission. However, a strategy that actively resolves this excited-state trade-off, rather than relying on static ligand design, is urgently needed. Herein, we report a meticulously designed Yb3+ ternary complex, Yb(Lx)3Phen-R, in which the Lx ligand serves as the primary photosensitizer for 1O2 generation, while the Phen-R coligand acts as a secondary antenna to sensitize its characteristic NIR-II emission. Capitalizing on the versatile eight-coordinate geometry of Yb3+, these two functions are integrated within a single coordination sphere. In aqueous solution, the complexes spontaneously self-assemble into uniform J-aggregate nanoparticles. The resulting rigid, confined microenvironment functions as a \"molecular lock\" that effectively suppresses nonradiative vibrational relaxation of the ligand triplet state and significantly prolongs its lifetime. This amplified triplet energy reservoir is then efficiently channeled to both O2 and the Yb3+ center, achieving synergistically enhanced photodynamic therapy and NIR-II imaging. By coupling coordination-driven molecular integration with supramolecular assembly, this work establishes a promising approach for constructing supramolecular theranostic platforms that seamlessly combine efficient photodynamic therapy and real-time NIR-II imaging.",
+        "authors": [
+          "Liang L",
+          "Guo Y",
+          "Zhao Z",
+          "Yan X",
+          "Zhang Y",
+          "Zhang JL",
+          "Su P",
+          "Yan CH"
+        ],
+        "journal": "Journal of the American Chemical Society",
+        "pub_date": "2026-12-17",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/jacs.6c11797",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 17.0,
+          "cas": 0.0
+        },
+        "total_score": 27.0,
+        "matched_keywords": [
+          "near-infrared",
+          "nir-ii"
+        ],
+        "zh_subtopics": [
+          "近红外/超分辨与分子探针"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：near-infrared、nir-ii。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对光诊疗中1O2生成与NIR-II发光竞争同一T1激子的瓶颈，作者构建三元配合物Yb(Lx)3Phen-R，以Lx为主光敏配体产1O2、Phen-R为辅助天线敏化NIR-II发射，在八配位体系中整合双功能；水相自组装为均一J-聚集体纳米粒后，协同增强了光动力与NIR-II成像。",
+          "innovation": "不同于静态单分子配体设计，该工作将配位整合与超分子J-聚集组装耦合，利用纳米粒内部刚性受限微环境充当“分子锁”，抑制配体T1态非辐射振动弛豫并延长寿命，从而扩大三线态能量库以同时高效敏化O2与Yb3+中心。",
+          "help": "对探针组（旷实方向）开发NIR-II诊疗一体化探针具有直接参考价值：在构建高亮度近红外光学/光敏探针时，可借鉴“双配体协同配位+超分子聚集分子锁抑制非辐射跃迁”策略，缓解高发光亮度与高效活性氧生成间的竞争矛盾。",
+          "source": "ai"
+        }
+      },
+      {
+        "id": "doi:10.1002/anie.1830350",
+        "pmid": "43199808",
+        "doi": "10.1002/anie.1830350",
+        "title": "Pyreneimide-Based Ratiometric NIR-II Photoacoustic Probe for H2S Imaging in Colorectal Cancer",
+        "abstract": "Photoacoustic (PA) imaging in the second near-infrared (NIR-II) window enables deep-tissue visualization but is hindered by the lack of small-molecule probes that combine biomarker activation with built-in self-calibration. Here, we report a molecular platform based on pyreneimide derivatives that addresses this challenge. Through linear π-extension and bay-position donor functionalization, we synthesized a library of chromophores whose absorption maxima are continuously tunable from the visible to the NIR‑II window. Density functional theory calculations corroborate the design rationale: π-extension narrows the HOMO-LUMO gap, and donor substitution imparts pronounced intramolecular charge-transfer (ICT) character. Systematic investigations reveal that this scaffold generally responds to hydrogen sulfide (H2S), where the aromatic system of perylene undergoes a reduction-protonation cascade, converting the probe molecule into a stable aromatic dianion with a new absorption band, while the original absorption remains invariant. Serving as a proof of concept, the optimized probe QDI, formulated as polymer-encapsulated nanoprobes (QDP), enables ratiometric PA imaging of endogenous H2S in both subcutaneous and orthotopic colorectal cancer mouse models, achieving a 5.7-fold enhancement in PA1255/PA790. These comparative results highlight the modular design of pyreneimide and demonstrate its potential as a promising platform for engineering activatable ratiometric NIR-II PA probes for precise molecular imaging of deep-seated tumors.",
+        "authors": [
+          "Yuan M",
+          "Cai M",
+          "Bao S",
+          "Fang X",
+          "Gao J",
+          "Yang H"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-16",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.1830350",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 17.0,
+          "cas": 0.0
+        },
+        "total_score": 27.0,
+        "matched_keywords": [
+          "near-infrared",
+          "nir-ii"
+        ],
+        "zh_subtopics": [
+          "近红外/超分辨与分子探针"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：near-infrared、nir-ii。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对自校准NIR-II光声小分子探针匮乏的难题，作者通过线性π扩展与湾位给体修饰合成波长覆盖可见至NIR-II区的芘酰亚胺分子库，将优选探针QDI制成聚合物纳米探针QDP，在皮下及原位结直肠癌小鼠中实现内源H2S比率光声成像，PA1255/PA790提升5.7倍。",
+          "innovation": "基于DFT揭示的“π扩展缩窄HOMO-LUMO能隙+给体增强ICT”机理，利用该骨架与H2S发生还原-质子化级联反应生成稳定芳香双阴离子，在产生新吸收带的同时保持原有吸收不变，由此构筑了内源性自校准比率光声响应平台。",
+          "help": "对探针组（旷实方向）的肿瘤微环境NIR-II比率光学/光声探针开发颇具启发：可参考芘酰亚胺母核的“还原-质子化生成稳定双阴离子”光声开关机制，将不变原吸收峰作为内参通道，提升深层肿瘤标志物定量成像的信噪比与精度。",
+          "source": "ai"
+        }
+      },
+      {
         "id": "doi:10.1021/jacs.6c20149",
         "pmid": "43185911",
         "doi": "10.1021/jacs.6c20149",
@@ -1363,113 +1684,6 @@ window.__YAOLAB_PAPERS__ = {
           "what": "为揭示BRD4激活转录延伸因子P-TEFb的结构基础，作者综合冷冻电镜、AlphaFold建模与生化分析，证实BRD4-PID结合CDK9的C叶与CYCT1第二细胞周期蛋白盒，重塑激酶αC螺旋，且BRD4-PID与AFF4 N端均可将P-TEFb从7SK RNP复合物中释放。",
           "innovation": "首次阐明BRD4-PID识别P-TEFb的高分辨结构界面，发现其在CDK9上的结合位点与超级延伸复合体组分AFF4重叠，并提出BRD4通过重塑激酶αC螺旋激活P-TEFb的新机制，揭示了P-TEFb在不同调控复合物及7SK RNP间动态切换的分子基础。",
           "help": "对探针组/旷实研究转录调控与RNP复合物动态监测有参考价值：该工作揭示了P-TEFb与7SK非编码RNA核糖核蛋白复合物（7SK RNP）之间受BRD4和AFF4竞争释放的精密结构界面，可启发课题组围绕7SK RNP解离或BRD4-CDK9互作开发靶向分子探针与调控工具。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1002/anie.6151671",
-        "pmid": "43191420",
-        "doi": "10.1002/anie.6151671",
-        "title": "Coacervates of Single Amino Acid Derivative Act as Micro-Reactors En Route Their Supramolecular Assembly Into Nanotubes",
-        "abstract": "Peptides and proteins assemble into one-dimensional supramolecular architectures essential for cellular activities (e.g., actin and tubulin filaments) and pathological processes like amyloid fibrillation. Such aggregation often proceeds through liquid-liquid phase separation (LLPS) where coacervate droplets serve as dynamic microreactors for the nucleation and growth of supramolecular polymers. However, how reaction conditions regulate the mechanism and kinetics of such assemblies remains unclear. We report a minimalist single-component system using L-ArgPy, a pyrene-appended arginine derivative with zwitterionic character and aggregation-induced emission (AIE) that enabled fluorescence monitoring of the assembly process. Under charge-neutral conditions, L-ArgPy forms coacervate droplets that mediate supramolecular polymerization into tubular structures, while deviations from charge-neutral conditions bypass coacervation and lead directly to one-dimensional growth. Mechanistic studies reveal the role of cation-π interactions in stabilizing coacervates, anion-water interactions in promoting droplet coalescence, and π-π interactions driving polymerization via liquid-to-solid transition. Coacervate coalescence is critical for nucleation and growth of the supramolecular polymers, as surface passivation of coacervates inhibits the liquid-to-solid transition. L-ArgPy coacervates demonstrate biosensing capability and antibacterial activity against Gram-positive and Gram-negative bacteria, highlighting their potential as programmable supramolecular biomaterials.",
-        "authors": [
-          "Vishwakarma R",
-          "Nayak AK",
-          "Chib R",
-          "Prasun A",
-          "Sahu TK",
-          "Sarma TK"
-        ],
-        "journal": "Angewandte Chemie (International ed. in English)",
-        "pub_date": "2026-12-15",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1002/anie.6151671",
-        "pdf_url": "",
-        "primary_group": "probe",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 14.0,
-          "cas": 4.5
-        },
-        "total_score": 24.0,
-        "matched_keywords": [
-          "aie",
-          "aggregation-induced emission",
-          "amyloid",
-          "phase separation"
-        ],
-        "zh_subtopics": [
-          "RNA相分离/无膜细胞器",
-          "近红外/超分辨与分子探针"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合探针组「RNA相分离/无膜细胞器 / 近红外/超分辨与分子探针」方向，命中关键技术/靶点：aie、aggregation-induced emission、amyloid、phase separation。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "为探究相分离液滴如何调控一维超分子组装动力学，作者构建了具两性离子与AIE荧光特性的单组分精氨酸衍生物L-ArgPy。电中性时L-ArgPy形成凝聚微滴并经液-固转变生长为纳米管，偏离电中性则直接一维组装，且该体系兼具生物传感与广谱抗菌能力。",
-          "innovation": "以极简单分子实现“凝聚微反应器→液-固转变→超分子纳米管”的可控演变，利用AIE效应实时示踪组装进程，并揭示了阳离子-π作用稳液滴、阴离子-水合作用促液滴融合及π-π堆积驱动聚合的三重非共价协同机制，证实液滴融合及表面状态决定成核动力学。",
-          "help": "对探针组/旷实的相分离与AIE分子探针研究具有明显启发：将两性离子基元与AIE荧光团耦合于极简小分子中，通过阳离子-π及电荷中性条件精确开关相分离液滴微反应器与液-固相变过程，可为课题组开发可视化监测RNA/蛋白相分离微环境及无膜细胞器转化的AIE探针提供新思路。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1021/jacs.6c17854",
-        "pmid": "43196749",
-        "doi": "10.1021/jacs.6c17854",
-        "title": "Metabolically-Selective Super-Resolution Imaging Reveals Bacterial Capsular Polysaccharide Dynamics During Antimicrobial Tolerance-To-Resistance Evolution",
-        "abstract": "Antimicrobial tolerance (AMT) is a key mechanism by which bacteria survive antibiotic treatment. Long-term AMT can result in the emergence of populations with antimicrobial resistance (AMR). However, chemical tools for the in situ monitoring of AMT-mediated bacterial dynamics are all but unknown. Here, we develop a new super-resolution metabolic imaging strategy for the target-selective imaging of capsular polysaccharides (CPS; the outmost glycan layer surrounding pathogenic bacteria) during the AMT-to-AMR evolution of Escherichia coli (E. coli). Using stochastic optical reconstruction microscopy, we visualize accentuated CPS biosynthesis and outer-membrane localization in situ under the stress of antibiotics. Specifically, we observe a gradually thickened bacterial CPS layer from AMT to AMR, with the latter phenotype (AMR) exhibiting significantly attenuated phagocytosis by macrophages. Using RNA sequencing, we identify upregulated sugar-transport and copper ion-detoxification pathways associated with bacterial AMR, as well as evidence that copper ions enhance the susceptibility of E. coli to antibiotics.",
-        "authors": [
-          "Gan HQ",
-          "Hu XL",
-          "Gui WZ",
-          "Sessler JL",
-          "Zhu WH",
-          "Tian H",
-          "He XP"
-        ],
-        "journal": "Journal of the American Chemical Society",
-        "pub_date": "2026-12-16",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/jacs.6c17854",
-        "pdf_url": "",
-        "primary_group": "probe",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 10.5,
-          "cas": 0.0
-        },
-        "total_score": 20.5,
-        "matched_keywords": [
-          "super-resolution"
-        ],
-        "zh_subtopics": [
-          "近红外/超分辨与分子探针"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：super-resolution。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对抗生素耐受（AMT）向耐药（AMR）演化缺乏原位监测工具的问题，作者建立代谢选择性超分辨成像策略，结合STORM与RNA测序，揭示大肠杆菌从AMT到AMR演化中荚膜多糖（CPS）层增厚、AMR菌被巨噬细胞吞噬减弱，且糖转运与铜离子解毒通路上调、铜离子可增强抗生素敏感性。",
-          "innovation": "区别于传统难以原位分辨细菌表层聚糖动态的方法，该研究将代谢糖标记选择性与单分子定位超分辨成像结合，在纳米尺度直接捕获抗生素压力下细菌最外层CPS合成及外膜定位演化，并联合转录组解析金属解毒通路关联。",
-          "help": "对探针组（旷实）微生物成像课题具直接启发：可借鉴代谢选择性标记与STORM联用策略，开发靶向致病菌表层多糖或膜结构的荧光探针，用于耐药演化原位示踪及宿主免疫逃逸过程的实时可视化解析。",
           "source": "ai"
         }
       },
@@ -2087,23 +2301,26 @@ window.__YAOLAB_PAPERS__ = {
         "title": "Zero-shot design of potent and selective MC4R agonists with biased signaling and in vivo activity",
         "abstract": "De novo protein design has enabled the generation of miniproteins targeting G protein-coupled receptors (GPCRs), but designing agonists with desired pharmacological properties remains challenging and often requires screening large miniprotein libraries or optimizing initially identified binders. Here, we introduce novocortins (NVCs), a class of de novo miniprotein agonists targeting the melanocortin 4 receptor (MC4R). Using free RFdiffusion and experimentally testing only 32 designs, we identify three agonists, of which NVC4-20 and NVC4-3 are full agonists with nanomolar potencies and no detectable activity at the other melanocortin receptors tested. Both agonists robustly activate cAMP signaling and recruit β-arrestin-2, while eliciting limited ERK and RhoA activation compared with an endogenous MC4R agonist. Cryo-EM structures of both agonists bound to MC4R closely match their design models. NVC4-3 also produces a physiological response in an obese mouse model. Our results indicate that de novo protein design can yield GPCR miniprotein agonists with favorable pharmacological profiles from a limited number of experimentally tested designs.",
         "authors": [
-          "Edin Muratspahić",
-          "Emina Muratspahić",
-          "Shachie Sinha",
-          "Nabarun Roy",
-          "Cunjin Su",
-          "Manisankar Ganguly",
-          "Aru Su",
-          "Navneet Singh"
+          "Muratspahic E",
+          "Muratspahic E",
+          "Sinha S",
+          "Roy N",
+          "Su C",
+          "Ganguly M",
+          "Su A",
+          "Singh N"
         ],
-        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "journal": "bioRxiv",
         "pub_date": "2026-12-14",
-        "pub_types": [],
+        "pub_types": [
+          "preprint"
+        ],
         "oa_type": "preprint",
-        "source": "OpenAlex+OpenAlex(学者追踪)",
+        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.10.771778",
         "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/14/2026.12.10.771778.full.pdf",
+        "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "David Baker",
           "name_en": "David Baker",
@@ -2111,7 +2328,6 @@ window.__YAOLAB_PAPERS__ = {
           "line": "A线",
           "role": "通讯/末作"
         },
-        "force_group": "cas",
         "primary_group": "cas",
         "cross_groups": [
           "protein"
@@ -2147,11 +2363,71 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
+        "id": "doi:10.21203/rs.3.rs-10964182/v1",
+        "pmid": "",
+        "doi": "10.21203/rs.3.rs-10964182/v1",
+        "title": "Functional de novo genes frequently arise from random sequences via proteome rewiring",
+        "abstract": "Abstract Cellular innovation is usually attributed to modification of existing genes, yet comparative genomics indicates that functional proteins can also arise de novo from previously non-coding DNA. However, the extent to which random polypeptides can enhance organismal fitness remains debated. Here, we transiently expressed ~100000 semi-random DNA sequences in E. coli and quantified their effects on growth recovery after heat treatment. We found that 11.8% of sequences significantly increased post-heat viability, whereas nearly none improved viability in the absence of heat treatment, and a matched mRNA-only library showed that this rescue was driven primarily by the translated polypeptides. Quantitative proteomics and His-tag pull-down assays revealed that these random polypeptides extensively reprogram the host proteome and engage in promiscuous interactions with native proteins. Overexpression of selected host targets confirmed their positive effects on post-heat viability, supporting a causal role for proteome remodeling. Beneficial sequences tended to be longer, and directed evolution further enhanced their effects by enriching beneficial mutations. These findings show that random polypeptides can generate phenotypic variation and rapidly integrate into cellular networks, suggesting that de novo gene birth may be a more prevalent source of evolutionary innovation than previously recognized. Random-polypeptide libraries also provide a platform for discovering molecular binders and engineering microbial fitness through targeted proteome rewiring.",
+        "authors": [
+          "Zheng J",
+          "Huang Y",
+          "Wang S"
+        ],
+        "journal": "Research Square",
+        "pub_date": "2026-12-14",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(学者追踪)+OpenAlex",
+        "is_preprint": true,
+        "url": "https://doi.org/10.21203/rs.3.rs-10964182/v1",
+        "pdf_url": "https://www.researchsquare.com/article/rs-10964182/v1.pdf?c=1797280640000",
+        "force_group": "cas",
+        "tracked_scholar": {
+          "name_zh": "王顺智",
+          "name_en": "Shunzhi Wang",
+          "institution": "华盛顿大学蛋白质设计研究所",
+          "line": "B线",
+          "role": "通讯/末作"
+        },
+        "primary_group": "cas",
+        "cross_groups": [
+          "protein"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 3.0,
+          "probe": 0.0,
+          "cas": 5.5
+        },
+        "total_score": 20.5,
+        "matched_keywords": [
+          "directed evolution",
+          "binder"
+        ],
+        "zh_subtopics": [
+          "蛋白设计·B线",
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【预印本】命中 Cas 组追踪学者 王顺智（华盛顿大学蛋白质设计研究所·B线·通讯/末作），方向契合「蛋白设计·B线 / 蛋白质设计/定向进化」。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "作者在大肠杆菌中瞬时表达约10万条半随机DNA序列，发现11.8%显著提升热处理后存活率（非热应激下几乎无增益），仅表达mRNA对照库证实效果源自翻译多肽；定量蛋白组与Pull-down显示随机多肽广泛重塑宿主蛋白组，且定向进化可进一步强化该效应。",
+          "innovation": "打破了功能蛋白只能源自既有基因修饰的传统认识，证明随机多肽即可通过与内源蛋白的混杂相互作用驱动全局蛋白组重编程并赋予抗逆适应性，同时为高通量发现分子结合剂及定向重塑微生物表型提供了随机多肽库平台。",
+          "help": "对Cas组（雷春阳方向）在蛋白质设计与定向进化上具有启发：研究提示除常规结构导向设计外，也可利用高通量半随机多肽库筛选与定向进化挖掘新型蛋白互作调节肽，或用以提升工程菌株表达工具酶与Cas蛋白时的热应激耐受能力。",
+          "source": "ai"
+        }
+      },
+      {
         "id": "doi:10.64898/2026.12.09.771118",
         "pmid": "",
         "doi": "10.64898/2026.12.09.771118",
         "title": "Interface mimicry enables proteome-scale interaction discovery and modeling beyond coevolution",
-        "abstract": "Protein-protein interactions (PPIs) are governed by geometric and physicochemical complementarity at binding interfaces. Although PPI modeling has advanced significantly in recent years, it remains challenging when protein partners lack coevolutionary signals in their sequences. We reason that this limitation can be addressed by a complementary approach that leverages recurring local geometric and physicochemical patterns at the surface level. Here, we apply MaSIF-mimicry, a previously introduced framework for identifying interface mimicry, to discover PPIs at proteome-scale. Evidence from our analysis of two predicted human interactomes supports this strategy: structurally diverse proteins extensively reused related interfaces across a range of interface-backbone similarity levels. We applied this framework to uncover cross-species host-pathogen interactions and chemically induced interactions with the ubiquitin ligase cereblon. Across these cases, MaSIF-mimicry-derived binding poses provided structural priors that improved co-folding predictions and enabled prioritization of experimentally validated binders. Together, these findings establish interface similarity as a transferable source of structural information for discovering and modeling interactions beyond sequence homology and coevolution.",
+        "abstract": "SUMMARY Protein-protein interactions (PPIs) are governed by geometric and physicochemical complementarity at binding interfaces. Although PPI modeling has advanced significantly in recent years, it remains challenging when protein partners lack coevolutionary signals in their sequences. We reason that this limitation can be addressed by a complementary approach that leverages recurring local geometric and physicochemical patterns at the surface level. Here, we apply MaSIF-mimicry, a previously introduced framework for identifying interface mimicry, to discover PPIs at proteome-scale. Evidence from our analysis of two predicted human interactomes supports this strategy: structurally diverse proteins extensively reused related interfaces across a range of interface-backbone similarity levels. We applied this framework to uncover cross-species host-pathogen interactions and chemically induced interactions with the ubiquitin ligase cereblon. Across these cases, MaSIF-mimicry-derived binding poses provided structural priors that improved co-folding predictions and enabled prioritization of experimentally validated binders. Together, these findings establish interface similarity as a transferable source of structural information for discovering and modeling interactions beyond sequence homology and coevolution.",
         "authors": [
           "Shuhao Xiao",
           "Pius Galli",
@@ -2815,79 +3091,26 @@ window.__YAOLAB_PAPERS__ = {
           "help": "对Cas组（雷春阳）蛋白支架改造与稳定性设计富有启发：在构建工程化重复蛋白识别支架或高耐受性生物传感蛋白元件时，可应用分子内交联封闭末端弱界面路径的策略，从折叠动力学层面提升人工蛋白结构稳定性。",
           "source": "ai"
         }
-      },
-      {
-        "id": "doi:10.1021/acs.analchem.6c03596",
-        "pmid": "43183142",
-        "doi": "10.1021/acs.analchem.6c03596",
-        "title": "Transfer Learning for SERS-Based Virus Classification with Extremely Limited Target-Domain Training Spectra",
-        "abstract": "Transfer learning (TL) is increasingly valuable in spectral analysis, particularly when biosafety concerns and cost constraints limit the acquisition of large labeled spectral datasets. However, existing spectral TL methods often struggle with limited target-domain training spectra and class imbalance. This study proposes a biologically informed TL framework using surface-enhanced Raman spectra (SERS) of the coronavirus spike protein as the source domain and whole-virus SERS spectra as the target domain. By progressively reducing the number of target-domain training spectra, we evaluated model performance under severely data-limited and class-imbalanced training conditions relevant to practical biosensing applications. Experimental results demonstrate that, after 1% target-domain training-data reduction and class balancing, the final training subset contained only 30 spectra, yet the TL model achieved an average F1 score of 80.6%. This represents a 3.4 percentage-point improvement over an identically structured baseline model trained from scratch, while also significantly accelerating convergence. These performance gains were validated through 10 independent computational repetitions with different random seeds and statistical testing, demonstrating consistent performance across repeated computational runs. This study presents an effective TL strategy for SERS-based spectral classification with extremely limited target-domain training spectra, making it potentially useful for early-stage model development and resource-constrained screening applications.",
-        "authors": [
-          "Sun H",
-          "Ma F",
-          "Cui J",
-          "Li X",
-          "Wang L",
-          "Kumar A",
-          "Yang Y",
-          "Tripp RA"
-        ],
-        "journal": "Analytical chemistry",
-        "pub_date": "2026-12-14",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.analchem.6c03596",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 9.5,
-        "matched_keywords": [
-          "biosensing"
-        ],
-        "zh_subtopics": [
-          "生物传感/生物传感器"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensing。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对病毒SERS光谱稀缺与类不平衡难题，提出以冠状病毒刺突蛋白SERS光谱为源域、全病毒光谱为目标域的迁移学习框架。经1%数据缩减与类平衡后仅用30条目标域光谱训练，仍获80.6%平均F1分数，并经10次独立随机种子验证。",
-          "innovation": "区别于常规纯数据驱动微调，提出生物学信息引导的跨层级迁移学习（TL）策略，充分利用重组蛋白与完整病毒颗粒间的表面特征关联，在极少标注样本下较从头训练同构基线提升3.4个百分点且显著加速收敛，突破了生物安全与成本受限下的谱学建模瓶颈。",
-          "help": "对Cas组（雷春阳）智能化生物传感数据分析具有直接借鉴意义：当面临临床病毒或罕见突变体SERS/电化学光谱样本量不足时，利用易获取的标准靶标蛋白（或纯化核酸）作为源域迁移至复杂实样目标域，可大幅降低建模采样成本并提升传感器泛化能力。",
-          "source": "ai"
-        }
       }
     ]
   }
 };
 window.__YAOLAB_ARCHIVE_INDEX__ = {
-  "updated_at": "2026-12-17 09:55:31",
-  "total_archived": 204,
+  "updated_at": "2026-12-17 19:14:09",
+  "total_archived": 211,
   "months": [
     {
       "month": "2026-12",
       "label": "2026年12月 归档",
       "file": "data/archive/2026-12.json",
-      "total": 204,
+      "total": 211,
       "counts": {
         "cell": 22,
-        "protein": 26,
-        "probe": 62,
-        "cas": 94
+        "protein": 30,
+        "probe": 64,
+        "cas": 95
       },
-      "updated_at": "2026-12-17 09:55:31"
+      "updated_at": "2026-12-17 19:14:09"
     }
   ]
 };
