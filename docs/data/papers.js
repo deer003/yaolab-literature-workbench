@@ -3,7 +3,7 @@ window.__YAOLAB_PAPERS__ = {
   "meta": {
     "lab": "YAO LAB",
     "title": "YAO LAB 文献情报工作台",
-    "updated_at": "2026-12-17 09:55:31",
+    "updated_at": "2026-12-17 06:22:40",
     "window_start": "2026-12-10",
     "window_end": "2026-12-17",
     "total_raw": 146,
@@ -24,7 +24,7 @@ window.__YAOLAB_PAPERS__ = {
       "cas_scholar_hits": 4,
       "openalex_rate_limited": false,
       "errors": [
-        "EuropePMC preprint error (cell): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22aptamer%22+OR+%22DNA+origami%22+OR+: curl rc=22: curl: (22) The requested URL returned error: 503",
+        "EuropePMC preprint error (cell): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22aptamer%22+OR+%22DNA+origami%22+OR+: HTTP Error 503: Service Temporarily Unavailable",
         "EuropePMC preprint error (protein): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22de+novo+protein%22+OR+%22protein+de: HTTP Error 503: Service Temporarily Unavailable",
         "EuropePMC preprint error (probe): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22fluorescent+RNA%22+OR+%22RNA+imagin: HTTP Error 503: ",
         "EuropePMC RNA-probe error (probe): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22fluorescent+RNA%22+OR+%22fluorogeni: HTTP Error 503: ",
@@ -2873,7 +2873,7 @@ window.__YAOLAB_PAPERS__ = {
   }
 };
 window.__YAOLAB_ARCHIVE_INDEX__ = {
-  "updated_at": "2026-12-17 09:55:31",
+  "updated_at": "2026-12-17 06:22:40",
   "total_archived": 204,
   "months": [
     {
@@ -2887,7 +2887,7 @@ window.__YAOLAB_ARCHIVE_INDEX__ = {
         "probe": 62,
         "cas": 94
       },
-      "updated_at": "2026-12-17 09:55:31"
+      "updated_at": "2026-12-17 06:22:40"
     }
   ]
 };
