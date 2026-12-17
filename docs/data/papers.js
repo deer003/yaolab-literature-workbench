@@ -3,11 +3,11 @@ window.__YAOLAB_PAPERS__ = {
   "meta": {
     "lab": "YAO LAB",
     "title": "YAO LAB 文献情报工作台",
-    "updated_at": "2026-12-17 19:14:09",
+    "updated_at": "2026-12-17 21:16:03",
     "window_start": "2026-12-10",
     "window_end": "2026-12-17",
-    "total_raw": 215,
-    "total_unique": 184,
+    "total_raw": 153,
+    "total_unique": 129,
     "total_selected": 53,
     "counts": {
       "cell": 7,
@@ -18,13 +18,20 @@ window.__YAOLAB_PAPERS__ = {
     "incremental_only": false,
     "excluded_archived_count": 0,
     "source_stats": {
-      "pubmed_queries": 12,
-      "epmc_preprint_queries": 4,
-      "openalex_queries": 10,
+      "pubmed_queries": 10,
+      "epmc_preprint_queries": 1,
+      "openalex_queries": 9,
       "cas_scholar_hits": 4,
       "openalex_rate_limited": false,
       "errors": [
-        "EuropePMC preprint error (cell): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22aptamer%22+OR+%22DNA+origami%22+OR+: HTTP Error 503: Service Temporarily Unavailable"
+        "PubMed error (cell): HTTP POST failed for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed",
+        "EuropePMC preprint error (cell): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22aptamer%22+OR+%22DNA+origami%22+OR+: curl rc=28: curl: (28) Operation timed out after 25002 milliseconds with 0 bytes received",
+        "PubMed error (protein): HTTP POST failed for https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed",
+        "EuropePMC preprint error (protein): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22de+novo+protein%22+OR+%22protein+de: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed",
+        "OpenAlex error (protein): HTTP GET failed for https://api.openalex.org/works?filter=from_publication_date%3A2026-12-10%2Cto_publication_date%3A2026-12-17%2Ctitle_and_: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed",
+        "OpenAlex error (protein): HTTP GET failed for https://api.openalex.org/works?filter=from_publication_date%3A2026-12-10%2Cto_publication_date%3A2026-12-17%2Ctitle_and_: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed",
+        "EuropePMC preprint error (probe): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%22fluorescent+RNA%22+OR+%22RNA+imagin: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed",
+        "EuropePMC preprint error (cas): HTTP GET failed for https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28SRC%3APPR+AND+%28%28%28%22CRISPR%22+OR+%22Cas12a%22+OR+: curl rc=35: curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed"
       ]
     }
   },
@@ -102,26 +109,27 @@ window.__YAOLAB_PAPERS__ = {
       "pi": "旷实",
       "accent": "#059669",
       "accent_soft": "#ECFDF5",
-      "tagline": "荧光RNA · RNA成像 · 荧光RNA结构改造 · 活细胞/超分辨及发光探针",
-      "positioning": "以「荧光 RNA 发现与结构改造」「使用 RNA 进行活细胞/原位成像」「RNA 探针创新应用」为第一核心，联动化学生物学分子探针，打通从 SELEX 筛选、荧光 RNA-生色团复合物晶体/电镜结构解析、氢键与修饰核苷 m1Ψ 改造，到 dCas13 / 荧光 RNA / GlycoRNA / 分子信标成像、RhoBAST-ID 邻近标记、RNA 相分离与近红外/超分辨/发光成像的完整链条。",
+      "tagline": "荧光RNA · RNA成像 · RNA折纸与结构改造 · 活细胞/超分辨及发光探针",
+      "positioning": "以「荧光 RNA 发现与结构改造」「RNA 折纸（RNA Origami）与化学修饰纳米器件」「使用 RNA 进行活细胞/原位成像」为第一核心，联动化学生物学分子探针，打通从 SELEX 筛选、荧光 RNA-生色团复合物晶体/电镜结构解析、氢键与修饰核苷（m1Ψ / 2'-F）改造，到 iSpinach / Pepper / RhoBAST / GlycoRNA / dCas13 / 分子信标成像、邻近标记、RNA 相分离与近红外/超分辨/发光成像的完整链条。",
       "sub_directions": [
         "荧光 RNA 的发现与结构改造（Light-up RNA / FLAPs / 晶体与冷冻电镜结构 / 配体氢键与修饰核苷 m1Ψ 工程）",
+        "RNA 折纸与化学修饰荧光 RNA 纳米器件（RNA Origami / 2'-F / iSpinach / Pepper / Broccoli / 血清稳定纳米开关）",
         "使用 RNA 进行活细胞与原位成像（荧光 RNA 成像 / mRNA & miRNA 成像 / GlycoRNA 成像 / dCas13 / 分子信标）",
-        "荧光 RNA 传感与多模态应用（RhoBAST-ID 邻近标记 / 镜像 L-RNA 传感器 / 核糖开关探针）",
-        "RNA 相分离、无膜细胞器与近红外/超分辨/生物化学发光探针"
+        "荧光 RNA 传感应用、RNA 相分离与近红外/超分辨/生物化学发光探针"
       ],
       "core_tools": [
         "Fluorogenic RNA (FLAPs)",
+        "RNA Origami / Nanodevice",
         "RNA Structure Engineering",
-        "Pepper / RhoBAST / Clivia / Squash",
+        "Pepper / RhoBAST / iSpinach / Clivia",
         "Live-cell RNA / GlycoRNA Imaging",
         "dCas13 / Molecular Beacon",
-        "SMLM / STED 超分辨",
-        "Bioluminescence / NIR"
+        "SMLM / STED 超分辨"
       ],
       "benchmark_labs": [
         "Samie Jaffrey",
         "Andres Jäschke",
+        "Ebbe Sloth Andersen",
         "杨弋",
         "Ming Hammond",
         "Peter Unrau",
@@ -880,6 +888,67 @@ window.__YAOLAB_PAPERS__ = {
     ],
     "probe": [
       {
+        "id": "doi:10.1038/s41565-026-02359-y",
+        "pmid": "43199630",
+        "doi": "10.1038/s41565-026-02359-y",
+        "title": "Principles of fluorinated RNA origami for serum-stable nanodevices",
+        "abstract": "Chemical modification can improve RNA stability, but the molecular principles governing the folding and function of modified RNA nanostructures remain poorly understood. Here we investigate co-transcriptionally folded 2'-fluoropyrimidine RNA (FY-RNA) origami using cryogenic electron microscopy, molecular dynamics simulations and functional assays. FY-RNA generally preserves RNA origami architecture, but altered tertiary interactions can redirect folding and promote intermolecular assembly. Simulations reveal a network of 2'-OH-mediated hydrogen bonds between neighbouring RNA helices that stabilizes their parallel alignment and is diminished by fluorination. FY-RNA origami shows improved nuclease resistance, with one nanodevice remaining intact for up to 52 h in 25% human serum. Although fluorination reduces the activity of the fluorogenic aptamers, Pepper, Broccoli and iSpinach, FY-RNA origami supports AND-gated fluorescence switching and retains key-triggered activation in 2.5% human serum. Furthermore, an origami scaffold enables structural characterization of an FY-RNA anti-Spike aptamer bound to the SARS-CoV-2 receptor-binding domain at a 3.4 Å resolution, revealing fluorine-associated interactions at the protein interface. Together, these findings establish molecular design principles for fluorinated RNA origami and demonstrate their potential for engineering serum-stable nanodevices.",
+        "authors": [
+          "Kristoffersen EL",
+          "Zwergius NH",
+          "Vallina NS",
+          "Stange AD",
+          "Desdorf LM",
+          "Thomsen S",
+          "Birkedal V",
+          "Glück N"
+        ],
+        "journal": "Nature nanotechnology",
+        "pub_date": "2026-12-16",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41565-026-02359-y",
+        "pdf_url": "https://www.nature.com/articles/s41565-026-02359-y.pdf",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 6.5,
+          "protein": 2.0,
+          "probe": 94.0,
+          "cas": 0.0
+        },
+        "total_score": 104.0,
+        "matched_keywords": [
+          "rna origami",
+          "ispinach",
+          "rna nanostructure",
+          "fluorinated rna",
+          "2'-fluoropyrimidine",
+          "co-transcriptional",
+          "fluorescence switching",
+          "fluorogenic aptamer"
+        ],
+        "zh_subtopics": [
+          "荧光RNA结构改造",
+          "RNA成像/活细胞示踪"
+        ],
+        "zh_reason": "【RNA成像/探针专项】【CNS / JACS / Angew】契合探针组「荧光RNA结构改造 / RNA成像/活细胞示踪」方向，命中关键技术/靶点：rna origami、ispinach、rna nanostructure、fluorinated rna。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": true,
+        "zh_summary": {
+          "what": "结合冷冻电镜、分子动力学模拟和功能实验，研究共转录折叠2'-氟嘧啶RNA（FY-RNA）折纸的折叠规律与稳定性。该器件在25%人血清中稳定长达52小时，支持2.5%血清中AND门控与钥匙触发荧光开关，并借折纸支架以3.4 Å解析抗Spike适配体复合物。",
+          "innovation": "阐明螺旋间2'-OH氢键网络维系平行排列，而氟化会削弱该网络并重塑三级作用以改变折叠与分子间组装；同时证明尽管氟化会降低Pepper、Broccoli和iSpinach活性，仍可保留血清门控开关能力，构建出血清稳定氟化RNA折纸设计原则。",
+          "help": "为旷实老师探针组开发复杂生物介质耐受的荧光RNA纳米开关提供直接准则：在构建2'-氟修饰RNA探针时可兼顾血清稳定性与门控信号输出，同时规避Pepper/Broccoli活性衰减，并可用折纸支架辅助解析荧光RNA三维结构。",
+          "source": "ai"
+        }
+      },
+      {
         "id": "doi:10.1002/anie.8507021",
         "pmid": "42946975",
         "doi": "10.1002/anie.8507021",
@@ -1235,17 +1304,16 @@ window.__YAOLAB_PAPERS__ = {
         "url": "https://doi.org/10.1038/s41589-026-02404-w",
         "pdf_url": "",
         "primary_group": "probe",
-        "cross_groups": [
-          "cas"
-        ],
+        "cross_groups": [],
         "scores": {
           "cell": 0.0,
           "protein": 0.0,
-          "probe": 19.75,
+          "probe": 23.25,
           "cas": 11.75
         },
-        "total_score": 29.75,
+        "total_score": 33.25,
         "matched_keywords": [
+          "co-transcriptional",
           "riboswitch"
         ],
         "zh_subtopics": [
@@ -1253,7 +1321,7 @@ window.__YAOLAB_PAPERS__ = {
           "RNA成像/活细胞示踪",
           "荧光RNA发现与应用"
         ],
-        "zh_reason": "【RNA成像/探针专项】【CNS / JACS / Angew】契合探针组「荧光RNA结构改造 / RNA成像/活细胞示踪」方向，命中关键技术/靶点：riboswitch；同时交叉关联Cas 组。",
+        "zh_reason": "【RNA成像/探针专项】【CNS / JACS / Angew】契合探针组「荧光RNA结构改造 / RNA成像/活细胞示踪」方向，命中关键技术/靶点：co-transcriptional、riboswitch。",
         "journal_tier": "S",
         "journal_priority": 4,
         "journal_tier_label": "CNS / JACS / Angew",
@@ -1804,6 +1872,62 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
+        "id": "doi:10.1021/acs.nanolett.6c03022",
+        "pmid": "43012600",
+        "doi": "10.1021/acs.nanolett.6c03022",
+        "title": "SecAntiGami: A Secondary-Antibody-Inspired RNA Origami for Qualitative Aptamer Validation",
+        "abstract": "RNA aptamers are short, single-stranded RNA molecules that fold into specific three-dimensional structures and selectively bind molecular targets. Despite applications in therapeutics, diagnostics, and biosensing, tools for aptamer validation remain scarce compared to well-established pipelines for other biomolecular binders such as antibodies. Here, we introduce SecAntiGami─a secondary-antibody-inspired RNA origami─as a modular tool for signal enhancement and aptamer characterization. SecAntiGami binds aptamers of interest through programmable kissing-loop interactions and carries a fluorescent aptamer for visualization. It amplifies aptamer-dependent size increases in dynamic light scattering assays and enables fluorescence-based aptamer localization. We rationally design three different variants of a biotin-binding aptamer and use SecAntiGami to demonstrate that all of them retain their functionality, enabling efficient integration of aptamers into RNA origami structures. SecAntiGami serves as a versatile tool for qualitative aptamer validation for synthetic biology, structural RNA nanotechnology, RNA therapeutics, and diagnostics.",
+        "authors": [
+          "Frey LS",
+          "Verstraeten W",
+          "Tran MP",
+          "Venkert D",
+          "Monari L",
+          "Geary C",
+          "Göpfrich K"
+        ],
+        "journal": "Nano letters",
+        "pub_date": "2026-11-11",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.nanolett.6c03022",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 3.0,
+          "probe": 44.75,
+          "cas": 7.0
+        },
+        "total_score": 49.75,
+        "matched_keywords": [
+          "rna origami",
+          "rna nanotechnology",
+          "rna aptamer"
+        ],
+        "zh_subtopics": [
+          "荧光RNA结构改造",
+          "RNA成像/活细胞示踪",
+          "荧光RNA发现与应用"
+        ],
+        "zh_reason": "【RNA成像/探针专项】【ACS / 高分子 / 权威】契合探针组「荧光RNA结构改造 / RNA成像/活细胞示踪」方向，命中关键技术/靶点：rna origami、rna nanotechnology、rna aptamer。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": true,
+        "zh_summary": {
+          "what": "针对RNA适配体验证手段匮乏问题，本文开发受二抗启发的模块化RNA折纸SecAntiGami。它经可编程kissing-loop结合目标适配体并搭载荧光适配体显色，不仅能放大动态光散射粒径信号并实现荧光定位，还成功验证了三种生物素结合适配体变体均保留活性。",
+          "innovation": "创新性地将免疫检测中“二抗信号放大与标记”策略迁移至RNA纳米技术，无需反复直接改造待测适配体本身，仅凭正交可控的kissing-loop接口即可通用适配多种适配体，集荧光成像示踪与物理尺度放大双重质检功能于单一RNA折纸平台。",
+          "help": "为旷实老师探针组开展荧光RNA筛选、结构改造及适配体功能验证提供即插即用工具：可将kissing-loop模块作为通用荧光报告/放大标签，快速评估改造后适配体在折纸纳米载体中的折叠与结合活性，降低活细胞成像与传感探针开发前的筛选成本。",
+          "source": "ai"
+        }
+      },
+      {
         "id": "doi:10.1016/j.bios.2026.119038",
         "pmid": "42475861",
         "doi": "10.1016/j.bios.2026.119038",
@@ -1856,112 +1980,6 @@ window.__YAOLAB_PAPERS__ = {
           "what": "为克服球形核酸（SNA）稳定性差、摄取低及漏光问题，作者经两亲单体自组装与自由基聚合制得结构域交联DNA高分子球形核酸纳米机器（PSNA）。两类PSNA分别负载锁步行链与轨道链，肿瘤内源miRNA-21触发多足空间受限行走与链置换放大，实现多细胞系低背景成像。",
           "innovation": "不同于非共价组装、载量有限的常规SNA，结构域共价交联核赋予PSNA优异抗降解稳定性与高DNA负载；颗粒间多足、空间受限的循环行走与燃料链置换协同提速反应动力学，显著提升活细胞放大成像清晰度。",
           "help": "对探针组（旷实）设计高稳定活细胞RNA探针颇具启示：可参考结构域交联高分子核提升探针胞内耐受性，并将空间受限多足DNA行走放大机制用于内源miRNA或荧光RNA开关的胞内原位信号放大。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1016/j.bios.2026.119491",
-        "pmid": "43153736",
-        "doi": "10.1016/j.bios.2026.119491",
-        "title": "Structure-licensed dual-signal biosensor for high-fidelity and broad-range detection of junction-defined circRNA in diabetic foot ulcers",
-        "abstract": "Diabetic foot ulcers (DFUs) are chronic non-healing wounds in which circRNA dysregulation, exemplified by circMT-RNR2, impairs fibroblast function, yet sensitive and specific circRNA detection remains challenging because the back-splicing junction (BSJ) provides only a short recognition window. Herein, we report a dual-signal biosensor that integrates FEN1 (flap endonuclease 1) structure-specific cleavage, rolling circle amplification (RCA), and Cas12a/crRNA-mediated trans-cleavage (FRCD). A sensing probe spanning the BSJ forms a double-flap structure only upon faithful junction engagement, enabling FEN1 to cleave the 5' flap and T4 DNA ligase to seal the nick into a circular template. RCA then generates repeated BSJ-derived sequences that activate Cas12a/crRNA, providing a second sequence-level verification of the ligation product. Activated Cas12a cleaves the linker of an AuNP/FAM reporter, simultaneously restoring FAM fluorescence and producing a colorimetric change. This hierarchical recognition cascade suppressed signals from linear RNA, closely related miRNAs, and mismatched targets, while the dual-mode readouts extended the effective detection range. The fluorescence mode achieved a detection limit of 0.85 fM, and the fluorescence and colorimetric readouts were linear over their respective subranges, jointly covering an effective detection range of approximately 1 fM-5 nM (approximately seven orders of magnitude). The assay quantified circMT-RNR2 in dermal fibroblasts and in clinical serum samples, discriminating DFU patients from healthy controls based on lower serum circMT-RNR2 levels. The FRCD platform thus provides a sensitive, high-fidelity, and broad-range strategy for circRNA profiling in DFU healing assessment and for junction-defined nucleic acid targets.",
-        "authors": [
-          "Tian Y",
-          "Li X",
-          "Yeerbao Z",
-          "Ru X",
-          "Zhang L",
-          "Muertizha H",
-          "Yang Z",
-          "Wang H"
-        ],
-        "journal": "Biosensors & bioelectronics",
-        "pub_date": "2026-12-06",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1016/j.bios.2026.119491",
-        "pdf_url": "",
-        "primary_group": "probe",
-        "cross_groups": [
-          "cas"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 40.25,
-          "cas": 37.25
-        },
-        "total_score": 45.25,
-        "matched_keywords": [],
-        "zh_subtopics": [
-          "荧光RNA发现与应用"
-        ],
-        "zh_reason": "【RNA成像/探针专项】【ACS / 高分子 / 权威】契合探针组「荧光RNA发现与应用」方向，命中关键技术/靶点：核心主题词；同时交叉关联Cas 组。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": true,
-        "zh_summary": {
-          "what": "针对糖尿病足溃疡（DFU）circMT-RNR2反向剪接接头（BSJ）窗口短导致的检测难题，作者耦合FEN1切割、RCA与Cas12a反式切割构建FRCD传感器，以AuNP/FAM实现荧光（检出限0.85 fM）与比色双输出，覆盖约1 fM–5 nM并在血清中区分DFU患者。",
-          "innovation": "不同于易受线性RNA干扰的单一扩增法，FRCD利用BSJ精确配对双瓣结构依次许可FEN1切割、T4连接成环与RCA后Cas12a二次校验，形成结构—序列双重保真机制，并借助双信号读出拓展约7个数量级定量范围。",
-          "help": "为探针组（旷实）环状RNA及临床核酸检测提供高保真范式：可将FEN1结构许可成环与Cas12a序列校验策略迁移至短接头RNA探针设计，结合双信号纳米报告体系实现临床样本宽动态范围定量分析。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1021/acssensors.6c00869",
-        "pmid": "42981542",
-        "doi": "10.1021/acssensors.6c00869",
-        "title": "Förster Resonance Energy Transfer Imaging of Cell-Surface GlycoRNAs: Elucidating GlycoRNA-Cell Migration Correlation and Profiling of Associated RNA-Binding Proteins",
-        "abstract": "Cell‑surface glycosylated RNAs (glycoRNAs) are N‑glycosylated noncoding RNAs and associate with cell‑surface RNA‑binding proteins (csRBPs). Conventional detection methods suffer from destructive processing and diffraction-limited resolution, failing to resolve native distributions. To address this, we developed GlycoFRET‑PLIA (Proximity Labelling & Imaging Analysis), which integrates metabolic azido‑sialic acid labeling, strain‑promoted azide‑alkyne cycloaddition, N3‑kethoxal RNA tagging, and Förster resonance energy transfer (FRET) imaging. GlycoFRET‑PLIA revealed heterogeneous glycoRNA distributions across six cell lines and an inverse correlation between FRET intensity and migratory capacity, with highly metastatic cells showing reduced FRET compared to cells with low migratory capacity. We further engineered sequence-specific proximity labeling using azide-modified in situ hybridization probes to recruit horseradish peroxidase, enabling covalent tagging of csRBPss. Quantitative proteomics identified 196 nanodomain-associated csRBPs enriched in focal adhesion and chemokine signaling. Collectively, GlycoFRET‑PLIA enables in situ visualization and interactome mapping of glycoRNAs, supporting their role as spatial organizers of prometastatic signalosomes.",
-        "authors": [
-          "Tan M",
-          "Ren T",
-          "Wang Y",
-          "Yang C",
-          "Xu Z"
-        ],
-        "journal": "ACS sensors",
-        "pub_date": "2026-11-04",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acssensors.6c00869",
-        "pdf_url": "",
-        "primary_group": "probe",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 36.25,
-          "cas": 0.0
-        },
-        "total_score": 41.25,
-        "matched_keywords": [
-          "rna tag",
-          "glycorna"
-        ],
-        "zh_subtopics": [
-          "荧光RNA结构改造",
-          "RNA成像/活细胞示踪",
-          "荧光RNA发现与应用"
-        ],
-        "zh_reason": "【RNA成像/探针专项】【ACS / 高分子 / 权威】契合探针组「荧光RNA结构改造 / RNA成像/活细胞示踪」方向，命中关键技术/靶点：rna tag、glycorna。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": true,
-        "zh_summary": {
-          "what": "针对膜表面糖基化RNA（glycoRNAs）检测破坏分布及分辨率受限问题，作者开发GlycoFRET-PLIA平台，整合叠氮唾液酸与N3-kethoxal标记及FRET成像。揭示6株细胞中FRET与迁移能力负相关，并藉叠氮ISH探针招募HRP邻近标记鉴定出196个表面RNA结合蛋白。",
-          "innovation": "相比裂解提取或衍射极限方法，该研究利用糖链与RNA正交双标记产生原位FRET突破纳米空间互作分辨限制，并首次将序列特异性邻近标记与定量蛋白组学耦合，同步解析glycoRNA分布与黏着斑/趋化通路互作蛋白网络。",
-          "help": "对探针组（旷实）拓展膜表面RNA成像与互作机制研究极具启发：可借鉴N3-kethoxal与糖代谢双标记FRET探针及序列引导HRP邻近标记策略，研发用于膜定位RNA分布及局部蛋白微域解析的新型探针。",
           "source": "ai"
         }
       }
@@ -2301,22 +2319,20 @@ window.__YAOLAB_PAPERS__ = {
         "title": "Zero-shot design of potent and selective MC4R agonists with biased signaling and in vivo activity",
         "abstract": "De novo protein design has enabled the generation of miniproteins targeting G protein-coupled receptors (GPCRs), but designing agonists with desired pharmacological properties remains challenging and often requires screening large miniprotein libraries or optimizing initially identified binders. Here, we introduce novocortins (NVCs), a class of de novo miniprotein agonists targeting the melanocortin 4 receptor (MC4R). Using free RFdiffusion and experimentally testing only 32 designs, we identify three agonists, of which NVC4-20 and NVC4-3 are full agonists with nanomolar potencies and no detectable activity at the other melanocortin receptors tested. Both agonists robustly activate cAMP signaling and recruit β-arrestin-2, while eliciting limited ERK and RhoA activation compared with an endogenous MC4R agonist. Cryo-EM structures of both agonists bound to MC4R closely match their design models. NVC4-3 also produces a physiological response in an obese mouse model. Our results indicate that de novo protein design can yield GPCR miniprotein agonists with favorable pharmacological profiles from a limited number of experimentally tested designs.",
         "authors": [
-          "Muratspahic E",
-          "Muratspahic E",
-          "Sinha S",
-          "Roy N",
-          "Su C",
-          "Ganguly M",
-          "Su A",
-          "Singh N"
+          "Edin Muratspahić",
+          "Emina Muratspahić",
+          "Shachie Sinha",
+          "Nabarun Roy",
+          "Cunjin Su",
+          "Manisankar Ganguly",
+          "Aru Su",
+          "Navneet Singh"
         ],
-        "journal": "bioRxiv",
+        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
         "pub_date": "2026-12-14",
-        "pub_types": [
-          "preprint"
-        ],
+        "pub_types": [],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
+        "source": "OpenAlex(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.10.771778",
         "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/14/2026.12.10.771778.full.pdf",
@@ -2359,66 +2375,6 @@ window.__YAOLAB_PAPERS__ = {
           "what": "华盛顿大学David Baker团队（通讯/末作）用RFdiffusion零样本从头设计MC4R迷你蛋白激动剂NVCs。仅测32个设计即获3个激动剂，NVC4-20和NVC4-3具纳摩尔全激动活性与高受体选择性，偏向激活cAMP与β-arrestin-2；电镜结构吻合模型且NVC4-3具肥胖小鼠体内活性。",
           "innovation": "依托A线领军学者David Baker团队的RFdiffusion方法，该研究无需大库筛选或亲和力成熟即实现高选择性、偏向信号传导GPCR迷你蛋白激动剂的零样本精准设计，小规模验证即获电镜结构原子级吻合且体内有效的分子。",
           "help": "作为David Baker团队A线蛋白设计新进展，该工作对Cas组（雷春阳）具前瞻启示：可借鉴RFdiffusion零样本设计范式与极简筛选通量，尝试从头构建靶向Cas蛋白界面的高选择性迷你调节蛋白或人工亲和元件。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.21203/rs.3.rs-10964182/v1",
-        "pmid": "",
-        "doi": "10.21203/rs.3.rs-10964182/v1",
-        "title": "Functional de novo genes frequently arise from random sequences via proteome rewiring",
-        "abstract": "Abstract Cellular innovation is usually attributed to modification of existing genes, yet comparative genomics indicates that functional proteins can also arise de novo from previously non-coding DNA. However, the extent to which random polypeptides can enhance organismal fitness remains debated. Here, we transiently expressed ~100000 semi-random DNA sequences in E. coli and quantified their effects on growth recovery after heat treatment. We found that 11.8% of sequences significantly increased post-heat viability, whereas nearly none improved viability in the absence of heat treatment, and a matched mRNA-only library showed that this rescue was driven primarily by the translated polypeptides. Quantitative proteomics and His-tag pull-down assays revealed that these random polypeptides extensively reprogram the host proteome and engage in promiscuous interactions with native proteins. Overexpression of selected host targets confirmed their positive effects on post-heat viability, supporting a causal role for proteome remodeling. Beneficial sequences tended to be longer, and directed evolution further enhanced their effects by enriching beneficial mutations. These findings show that random polypeptides can generate phenotypic variation and rapidly integrate into cellular networks, suggesting that de novo gene birth may be a more prevalent source of evolutionary innovation than previously recognized. Random-polypeptide libraries also provide a platform for discovering molecular binders and engineering microbial fitness through targeted proteome rewiring.",
-        "authors": [
-          "Zheng J",
-          "Huang Y",
-          "Wang S"
-        ],
-        "journal": "Research Square",
-        "pub_date": "2026-12-14",
-        "pub_types": [
-          "preprint"
-        ],
-        "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)+OpenAlex",
-        "is_preprint": true,
-        "url": "https://doi.org/10.21203/rs.3.rs-10964182/v1",
-        "pdf_url": "https://www.researchsquare.com/article/rs-10964182/v1.pdf?c=1797280640000",
-        "force_group": "cas",
-        "tracked_scholar": {
-          "name_zh": "王顺智",
-          "name_en": "Shunzhi Wang",
-          "institution": "华盛顿大学蛋白质设计研究所",
-          "line": "B线",
-          "role": "通讯/末作"
-        },
-        "primary_group": "cas",
-        "cross_groups": [
-          "protein"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 3.0,
-          "probe": 0.0,
-          "cas": 5.5
-        },
-        "total_score": 20.5,
-        "matched_keywords": [
-          "directed evolution",
-          "binder"
-        ],
-        "zh_subtopics": [
-          "蛋白设计·B线",
-          "蛋白质设计/定向进化"
-        ],
-        "zh_reason": "【预印本】命中 Cas 组追踪学者 王顺智（华盛顿大学蛋白质设计研究所·B线·通讯/末作），方向契合「蛋白设计·B线 / 蛋白质设计/定向进化」。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "作者在大肠杆菌中瞬时表达约10万条半随机DNA序列，发现11.8%显著提升热处理后存活率（非热应激下几乎无增益），仅表达mRNA对照库证实效果源自翻译多肽；定量蛋白组与Pull-down显示随机多肽广泛重塑宿主蛋白组，且定向进化可进一步强化该效应。",
-          "innovation": "打破了功能蛋白只能源自既有基因修饰的传统认识，证明随机多肽即可通过与内源蛋白的混杂相互作用驱动全局蛋白组重编程并赋予抗逆适应性，同时为高通量发现分子结合剂及定向重塑微生物表型提供了随机多肽库平台。",
-          "help": "对Cas组（雷春阳方向）在蛋白质设计与定向进化上具有启发：研究提示除常规结构导向设计外，也可利用高通量半随机多肽库筛选与定向进化挖掘新型蛋白互作调节肽，或用以提升工程菌株表达工具酶与Cas蛋白时的热应激耐受能力。",
           "source": "ai"
         }
       },
@@ -3056,11 +3012,11 @@ window.__YAOLAB_PAPERS__ = {
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acsnano.6c14783",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/02/2026.07.31.741961.full.pdf",
+        "pdf_url": "",
         "primary_group": "cas",
         "cross_groups": [
           "protein"
@@ -3091,26 +3047,79 @@ window.__YAOLAB_PAPERS__ = {
           "help": "对Cas组（雷春阳）蛋白支架改造与稳定性设计富有启发：在构建工程化重复蛋白识别支架或高耐受性生物传感蛋白元件时，可应用分子内交联封闭末端弱界面路径的策略，从折叠动力学层面提升人工蛋白结构稳定性。",
           "source": "ai"
         }
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c03596",
+        "pmid": "43183142",
+        "doi": "10.1021/acs.analchem.6c03596",
+        "title": "Transfer Learning for SERS-Based Virus Classification with Extremely Limited Target-Domain Training Spectra",
+        "abstract": "Transfer learning (TL) is increasingly valuable in spectral analysis, particularly when biosafety concerns and cost constraints limit the acquisition of large labeled spectral datasets. However, existing spectral TL methods often struggle with limited target-domain training spectra and class imbalance. This study proposes a biologically informed TL framework using surface-enhanced Raman spectra (SERS) of the coronavirus spike protein as the source domain and whole-virus SERS spectra as the target domain. By progressively reducing the number of target-domain training spectra, we evaluated model performance under severely data-limited and class-imbalanced training conditions relevant to practical biosensing applications. Experimental results demonstrate that, after 1% target-domain training-data reduction and class balancing, the final training subset contained only 30 spectra, yet the TL model achieved an average F1 score of 80.6%. This represents a 3.4 percentage-point improvement over an identically structured baseline model trained from scratch, while also significantly accelerating convergence. These performance gains were validated through 10 independent computational repetitions with different random seeds and statistical testing, demonstrating consistent performance across repeated computational runs. This study presents an effective TL strategy for SERS-based spectral classification with extremely limited target-domain training spectra, making it potentially useful for early-stage model development and resource-constrained screening applications.",
+        "authors": [
+          "Sun H",
+          "Ma F",
+          "Cui J",
+          "Li X",
+          "Wang L",
+          "Kumar A",
+          "Yang Y",
+          "Tripp RA"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-14",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c03596",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 9.5,
+        "matched_keywords": [
+          "biosensing"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensing。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对病毒SERS光谱稀缺与类不平衡难题，提出以冠状病毒刺突蛋白SERS光谱为源域、全病毒光谱为目标域的迁移学习框架。经1%数据缩减与类平衡后仅用30条目标域光谱训练，仍获80.6%平均F1分数，并经10次独立随机种子验证。",
+          "innovation": "区别于常规纯数据驱动微调，提出生物学信息引导的跨层级迁移学习（TL）策略，充分利用重组蛋白与完整病毒颗粒间的表面特征关联，在极少标注样本下较从头训练同构基线提升3.4个百分点且显著加速收敛，突破了生物安全与成本受限下的谱学建模瓶颈。",
+          "help": "对Cas组（雷春阳）智能化生物传感数据分析具有直接借鉴意义：当面临临床病毒或罕见突变体SERS/电化学光谱样本量不足时，利用易获取的标准靶标蛋白（或纯化核酸）作为源域迁移至复杂实样目标域，可大幅降低建模采样成本并提升传感器泛化能力。",
+          "source": "ai"
+        }
       }
     ]
   }
 };
 window.__YAOLAB_ARCHIVE_INDEX__ = {
-  "updated_at": "2026-12-17 19:14:09",
-  "total_archived": 211,
+  "updated_at": "2026-12-17 21:16:03",
+  "total_archived": 213,
   "months": [
     {
       "month": "2026-12",
       "label": "2026年12月 归档",
       "file": "data/archive/2026-12.json",
-      "total": 211,
+      "total": 213,
       "counts": {
         "cell": 22,
         "protein": 30,
-        "probe": 64,
+        "probe": 66,
         "cas": 95
       },
-      "updated_at": "2026-12-17 19:14:09"
+      "updated_at": "2026-12-17 21:16:03"
     }
   ]
 };

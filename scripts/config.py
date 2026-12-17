@@ -7,10 +7,12 @@ noise-filtering penalties, and journal tier rules.
 
 from __future__ import annotations
 
-# Shared 36 flagship peer-reviewed journals + 4 preprint servers for ALL 4 Yao Lab subgroups
+# Shared 40 flagship peer-reviewed journals + 4 preprint servers for ALL 4 Yao Lab subgroups
 PUBMED_CORE_JOURNAL_FILTER = (
     '("Nature"[Journal] OR "Nat Biotechnol"[Journal] OR "Nat Methods"[Journal] OR '
     '"Nat Chem Biol"[Journal] OR "Nat Chem"[Journal] OR "Nat Mater"[Journal] OR '
+    '"Nat Nanotechnol"[Journal] OR "Nat Struct Mol Biol"[Journal] OR '
+    '"Nat Photonics"[Journal] OR "Nat Synth"[Journal] OR '
     '"Nat Biomed Eng"[Journal] OR "Nat Commun"[Journal] OR "Nat Catal"[Journal] OR '
     '"Nat Food"[Journal] OR "Nat Cell Biol"[Journal] OR "Nat Metab"[Journal] OR '
     '"Nat Microbiol"[Journal] OR "Nat Water"[Journal] OR "Nat Sensors"[Journal] OR '
@@ -32,11 +34,12 @@ PUBMED_RESEARCH_ONLY_FILTER = (
 )
 
 YAOLAB_ALLOWED_JOURNALS = {
-    # Nature series (16)
+    # Nature series (20)
     "nature", "nature biotechnology", "nature methods", "nature chemical biology",
-    "nature chemistry", "nature materials", "nature biomedical engineering",
-    "nature communications", "nature catalysis", "nature food",
-    "nature cell biology", "nature metabolism", "nature microbiology",
+    "nature chemistry", "nature materials", "nature nanotechnology",
+    "nature structural & molecular biology", "nature photonics", "nature synthesis",
+    "nature biomedical engineering", "nature communications", "nature catalysis",
+    "nature food", "nature cell biology", "nature metabolism", "nature microbiology",
     "nature water", "nature sensors", "nature sustainability",
     # Science series (4)
     "science", "science advances", "science translational medicine", "science signaling",
@@ -244,25 +247,25 @@ SUBGROUPS = {
         "pi": "旷实",
         "accent": "#059669",
         "accent_soft": "#ECFDF5",
-        "tagline": "荧光RNA · RNA成像 · 荧光RNA结构改造 · 活细胞/超分辨及发光探针",
+        "tagline": "荧光RNA · RNA成像 · RNA折纸与结构改造 · 活细胞/超分辨及发光探针",
         "positioning": (
-            "以「荧光 RNA 发现与结构改造」「使用 RNA 进行活细胞/原位成像」「RNA 探针创新应用」为第一核心，"
-            "联动化学生物学分子探针，打通从 SELEX 筛选、荧光 RNA-生色团复合物晶体/电镜结构解析、氢键与修饰核苷 m1Ψ 改造，"
-            "到 dCas13 / 荧光 RNA / GlycoRNA / 分子信标成像、RhoBAST-ID 邻近标记、RNA 相分离与近红外/超分辨/发光成像的完整链条。"
+            "以「荧光 RNA 发现与结构改造」「RNA 折纸（RNA Origami）与化学修饰纳米器件」「使用 RNA 进行活细胞/原位成像」为第一核心，"
+            "联动化学生物学分子探针，打通从 SELEX 筛选、荧光 RNA-生色团复合物晶体/电镜结构解析、氢键与修饰核苷（m1Ψ / 2'-F）改造，"
+            "到 iSpinach / Pepper / RhoBAST / GlycoRNA / dCas13 / 分子信标成像、邻近标记、RNA 相分离与近红外/超分辨/发光成像的完整链条。"
         ),
         "sub_directions": [
             "荧光 RNA 的发现与结构改造（Light-up RNA / FLAPs / 晶体与冷冻电镜结构 / 配体氢键与修饰核苷 m1Ψ 工程）",
+            "RNA 折纸与化学修饰荧光 RNA 纳米器件（RNA Origami / 2'-F / iSpinach / Pepper / Broccoli / 血清稳定纳米开关）",
             "使用 RNA 进行活细胞与原位成像（荧光 RNA 成像 / mRNA & miRNA 成像 / GlycoRNA 成像 / dCas13 / 分子信标）",
-            "荧光 RNA 传感与多模态应用（RhoBAST-ID 邻近标记 / 镜像 L-RNA 传感器 / 核糖开关探针）",
-            "RNA 相分离、无膜细胞器与近红外/超分辨/生物化学发光探针",
+            "荧光 RNA 传感应用、RNA 相分离与近红外/超分辨/生物化学发光探针",
         ],
         "core_tools": [
-            "Fluorogenic RNA (FLAPs)", "RNA Structure Engineering", "Pepper / RhoBAST / Clivia / Squash",
-            "Live-cell RNA / GlycoRNA Imaging", "dCas13 / Molecular Beacon", "SMLM / STED 超分辨",
-            "Bioluminescence / NIR",
+            "Fluorogenic RNA (FLAPs)", "RNA Origami / Nanodevice", "RNA Structure Engineering",
+            "Pepper / RhoBAST / iSpinach / Clivia", "Live-cell RNA / GlycoRNA Imaging",
+            "dCas13 / Molecular Beacon", "SMLM / STED 超分辨",
         ],
         "benchmark_labs": [
-            "Samie Jaffrey", "Andres Jäschke", "杨弋", "Ming Hammond",
+            "Samie Jaffrey", "Andres Jäschke", "Ebbe Sloth Andersen", "杨弋", "Ming Hammond",
             "Peter Unrau", "Robert Singer", "Michael Z. Lin", "Doron Shabat", "张凡", "李乐乐",
         ],
         "pubmed_queries": [
@@ -270,15 +273,16 @@ SUBGROUPS = {
             f'(("bioluminescence"[Title/Abstract] OR "chemiluminescence"[Title/Abstract] OR "afterglow"[Title/Abstract] OR "fluorescent probe"[Title/Abstract] OR "near-infrared"[Title/Abstract] OR "super-resolution"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "probe"[Title/Abstract] OR "sensor"[Title/Abstract] OR "amyloid"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
         "rna_probe_pubmed_queries": [
-            f'(("fluorescent RNA"[Title/Abstract] OR "fluorogenic RNA"[Title/Abstract] OR "light-up RNA"[Title/Abstract] OR "light-up aptamer"[Title/Abstract] OR "fluorogen-activating"[Title/Abstract] OR "fluorogenic aptamer"[Title/Abstract] OR "fluorophore-binding RNA"[Title/Abstract] OR "RNA-fluorophore"[Title/Abstract] OR "fluorescent RNA probe"[Title/Abstract] OR "L-RNA sensor"[Title/Abstract] OR "RNA mimic"[Title/Abstract] OR "RhoBAST"[Title/Abstract] OR "biRhoBAST"[Title/Abstract] OR "DFHBI"[Title/Abstract] OR "DFHO"[Title/Abstract] OR "TO1-biotin"[Title/Abstract] OR "o-Coral"[Title/Abstract] OR "tDeg"[Title/Abstract] OR "Clivia"[Title/Abstract] OR "SiRA"[Title/Abstract] OR "Pepper"[Title/Abstract] OR "Broccoli"[Title/Abstract] OR "Spinach"[Title/Abstract] OR "Mango"[Title/Abstract] OR "Squash"[Title/Abstract] OR "Beetroot"[Title/Abstract] OR "Okra"[Title/Abstract] OR "FLAP"[Title/Abstract] OR "RNA aptamer"[Title/Abstract] OR "riboswitch"[Title/Abstract]) AND ("RNA"[Title/Abstract] AND ("fluorescen*"[Title/Abstract] OR "fluorogen*"[Title/Abstract] OR "fluorophore*"[Title/Abstract] OR "crystal structure"[Title/Abstract] OR "cryo-EM"[Title/Abstract] OR "structure-guided"[Title/Abstract] OR "structural basis"[Title/Abstract] OR "G-quadruplex"[Title/Abstract] OR "hydrogen-bonding"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "rational design"[Title/Abstract] OR "SELEX"[Title/Abstract] OR "nucleoside"[Title/Abstract] OR "aptamer"[Title/Abstract] OR "biosensor"[Title/Abstract] OR "imaging"[Title/Abstract] OR "proximity labeling"[Title/Abstract] OR "light-up"[Title/Abstract]))) AND {PUBMED_PROBE_RNA_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("fluorescent RNA"[Title/Abstract] OR "fluorogenic RNA"[Title/Abstract] OR "light-up RNA"[Title/Abstract] OR "light-up aptamer"[Title/Abstract] OR "fluorogen-activating"[Title/Abstract] OR "fluorogenic aptamer"[Title/Abstract] OR "fluorophore-binding RNA"[Title/Abstract] OR "RNA-fluorophore"[Title/Abstract] OR "fluorescent RNA probe"[Title/Abstract] OR "RNA origami"[Title/Abstract] OR "RNA nanostructure*"[Title/Abstract] OR "RNA nanodevice*"[Title/Abstract] OR "fluorinated RNA"[Title/Abstract] OR "2\'-fluoropyrimidine"[Title/Abstract] OR "L-RNA sensor"[Title/Abstract] OR "RNA mimic"[Title/Abstract] OR "RhoBAST"[Title/Abstract] OR "biRhoBAST"[Title/Abstract] OR "DFHBI"[Title/Abstract] OR "DFHO"[Title/Abstract] OR "TO1-biotin"[Title/Abstract] OR "o-Coral"[Title/Abstract] OR "tDeg"[Title/Abstract] OR "Clivia"[Title/Abstract] OR "SiRA"[Title/Abstract] OR "iSpinach"[Title/Abstract] OR "Pepper"[Title/Abstract] OR "Broccoli"[Title/Abstract] OR "Spinach"[Title/Abstract] OR "Mango"[Title/Abstract] OR "Squash"[Title/Abstract] OR "Beetroot"[Title/Abstract] OR "Okra"[Title/Abstract] OR "FLAP"[Title/Abstract] OR "RNA aptamer"[Title/Abstract] OR "riboswitch"[Title/Abstract]) AND ("RNA"[Title/Abstract] AND ("fluorescen*"[Title/Abstract] OR "fluorogen*"[Title/Abstract] OR "fluorophore*"[Title/Abstract] OR "crystal structure"[Title/Abstract] OR "cryo-EM"[Title/Abstract] OR "cryogenic electron microscopy"[Title/Abstract] OR "structure-guided"[Title/Abstract] OR "structural basis"[Title/Abstract] OR "G-quadruplex"[Title/Abstract] OR "hydrogen-bonding"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "rational design"[Title/Abstract] OR "SELEX"[Title/Abstract] OR "nucleoside"[Title/Abstract] OR "aptamer"[Title/Abstract] OR "biosensor"[Title/Abstract] OR "imaging"[Title/Abstract] OR "proximity labeling"[Title/Abstract] OR "light-up"[Title/Abstract] OR "nanodevice*"[Title/Abstract]))) AND {PUBMED_PROBE_RNA_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
             f'(("RNA imaging"[Title/Abstract] OR "mRNA imaging"[Title/Abstract] OR "miRNA imaging"[Title/Abstract] OR "live-cell RNA"[Title/Abstract] OR "live cell RNA"[Title/Abstract] OR "single-molecule RNA"[Title/Abstract] OR "RNA visualization"[Title/Abstract] OR "RNA tracking"[Title/Abstract] OR "mRNA tracking"[Title/Abstract] OR "glycoRNA"[Title/Abstract] OR "RNA labeling"[Title/Abstract] OR "RNA tag"[Title/Abstract] OR "dCas13"[Title/Abstract] OR "MS2"[Title/Abstract] OR "PP7"[Title/Abstract] OR "RNA-based imaging"[Title/Abstract] OR "molecular beacon"[Title/Abstract]) AND ("RNA"[Title/Abstract] OR "mRNA"[Title/Abstract] OR "miRNA"[Title/Abstract] OR "glycoRNA"[Title/Abstract] OR "transcript"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "fluorescence"[Title/Abstract] OR "fluorescent"[Title/Abstract] OR "FRET"[Title/Abstract] OR "microscopy"[Title/Abstract] OR "visualiz*"[Title/Abstract] OR "super-resolution"[Title/Abstract] OR "live-cell"[Title/Abstract] OR "live cell"[Title/Abstract])) AND {PUBMED_PROBE_RNA_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
-            f'(("functional RNA design"[Title/Abstract] OR "fluorogenic RNA"[Title/Abstract] OR "fluorescent RNA"[Title/Abstract] OR "light-up aptamer"[Title/Abstract] OR "RNA aptamer"[Title/Abstract]) AND ("structure-guided"[Title/Abstract] OR "crystal structure"[Title/Abstract] OR "cryo-EM"[Title/Abstract] OR "structural basis"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "rational design"[Title/Abstract] OR "de novo"[Title/Abstract] OR "programmable"[Title/Abstract]) AND ("fluorescen*"[Title/Abstract] OR "fluorogen*"[Title/Abstract] OR "aptamer"[Title/Abstract] OR "riboswitch"[Title/Abstract] OR "biosensor"[Title/Abstract])) AND {PUBMED_PROBE_RNA_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("functional RNA design"[Title/Abstract] OR "RNA origami"[Title/Abstract] OR "RNA nanotechnology"[Title/Abstract] OR "fluorogenic RNA"[Title/Abstract] OR "fluorescent RNA"[Title/Abstract] OR "light-up aptamer"[Title/Abstract] OR "RNA aptamer"[Title/Abstract]) AND ("structure-guided"[Title/Abstract] OR "crystal structure"[Title/Abstract] OR "cryo-EM"[Title/Abstract] OR "cryogenic electron microscopy"[Title/Abstract] OR "structural basis"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "rational design"[Title/Abstract] OR "de novo"[Title/Abstract] OR "programmable"[Title/Abstract] OR "fluorinated"[Title/Abstract] OR "serum-stable"[Title/Abstract]) AND ("fluorescen*"[Title/Abstract] OR "fluorogen*"[Title/Abstract] OR "aptamer"[Title/Abstract] OR "riboswitch"[Title/Abstract] OR "biosensor"[Title/Abstract] OR "nanodevice*"[Title/Abstract])) AND {PUBMED_PROBE_RNA_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
         "rna_probe_epmc_query": (
             'SRC:PPR AND ("fluorescent RNA" OR "fluorogenic RNA" OR "light-up RNA" OR "light-up aptamer" OR '
             '"fluorogenic aptamer" OR "fluorogen-activating" OR "fluorophore-binding RNA" OR "RNA-based biosensor" OR '
-            '"RNA biosensor" OR "RNA-based probe" OR "fluorescent RNA probe" OR "L-RNA sensor" OR "glycoRNA" OR '
-            '"RhoBAST" OR "biRhoBAST" OR "DFHBI" OR "DFHO" OR "TO1-biotin" OR "o-Coral" OR '
+            '"RNA biosensor" OR "RNA-based probe" OR "fluorescent RNA probe" OR "RNA origami" OR "RNA nanodevice" OR '
+            '"fluorinated RNA" OR "L-RNA sensor" OR "glycoRNA" OR '
+            '"RhoBAST" OR "biRhoBAST" OR "iSpinach" OR "DFHBI" OR "DFHO" OR "TO1-biotin" OR "o-Coral" OR '
             '"split Broccoli" OR "split Spinach" OR "split Pepper" OR "functional RNA design" OR '
             '"RNA imaging" OR "mRNA imaging" OR "miRNA imaging" OR "live-cell RNA" OR '
             '"single-molecule RNA" OR "RNA visualization" OR "RNA tracking" OR ("dCas13" AND "imaging") OR '
@@ -291,6 +295,7 @@ SUBGROUPS = {
         "openalex_queries": [
             "live-cell RNA imaging",
             "fluorogenic RNA aptamer",
+            "RNA origami fluorogenic aptamer",
             "bioluminescence afterglow probe",
         ],
         "epmc_preprint_query": 'SRC:PPR AND ("fluorescent RNA" OR "RNA imaging" OR "mRNA imaging" OR "fluorogenic" OR "RNA aptamer" OR "RNA condensate" OR "bioluminescence" OR "chemiluminescence" OR "afterglow" OR "near-infrared" OR "fluorescent probe")',
@@ -309,6 +314,15 @@ SUBGROUPS = {
             "rna labeling": 5.5,
             "fluorescent rna": 6.0,
             "fluorogenic rna": 6.5,
+            "rna origami": 7.5,
+            "ispinach": 6.5,
+            "rna nanostructure": 6.0,
+            "rna nanodevice": 6.0,
+            "rna nanotechnology": 5.5,
+            "fluorinated rna": 5.5,
+            "2'-fluoropyrimidine": 5.0,
+            "co-transcriptional": 3.5,
+            "fluorescence switching": 4.5,
             "light-up rna": 6.5,
             "light-up aptamer": 6.5,
             "fluorogenic aptamer": 6.5,
@@ -640,6 +654,12 @@ RNA_PROBE_STRONG_PHRASES = (
     "programmable functional rna",
     "cascade-activatable fluorescent rna",
     "aptamer-fluorogen",
+    "rna origami",
+    "ispinach",
+    "rna nanodevice",
+    "rna nanostructure",
+    "fluorinated rna",
+    "2'-fluoropyrimidine",
 )
 
 RNA_PROBE_FAMILY_TERMS = (
@@ -675,6 +695,9 @@ RNA_PROBE_DISCOVERY_ENG_TRIGGERS = (
     "virtual scientist", "de novo", "g-quadruplex", "scaffold", "split",
     "dimeric", "tandem", "allosteric", "l-rna", "functional rna",
     "programmable", "interface engineering",
+    "rna origami", "fluorinated", "2'-fluoropyrimidine",
+    "co-transcriptional", "cotranscriptional", "serum-stable",
+    "nuclease resistance", "nanostructure", "nanodevice",
 )
 
 RNA_PROBE_APPLICATION_TRIGGERS = (

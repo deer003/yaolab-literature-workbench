@@ -5,12 +5,12 @@
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
     "window_end": "2026-12-17",
-    "updated_at": "2026-12-17 19:14:09",
-    "total_selected": 211,
+    "updated_at": "2026-12-17 21:16:03",
+    "total_selected": 213,
     "counts": {
       "cell": 22,
       "protein": 30,
-      "probe": 64,
+      "probe": 66,
       "cas": 95
     }
   },
@@ -88,26 +88,27 @@
       "pi": "旷实",
       "accent": "#059669",
       "accent_soft": "#ECFDF5",
-      "tagline": "荧光RNA · RNA成像 · 荧光RNA结构改造 · 活细胞/超分辨及发光探针",
-      "positioning": "以「荧光 RNA 发现与结构改造」「使用 RNA 进行活细胞/原位成像」「RNA 探针创新应用」为第一核心，联动化学生物学分子探针，打通从 SELEX 筛选、荧光 RNA-生色团复合物晶体/电镜结构解析、氢键与修饰核苷 m1Ψ 改造，到 dCas13 / 荧光 RNA / GlycoRNA / 分子信标成像、RhoBAST-ID 邻近标记、RNA 相分离与近红外/超分辨/发光成像的完整链条。",
+      "tagline": "荧光RNA · RNA成像 · RNA折纸与结构改造 · 活细胞/超分辨及发光探针",
+      "positioning": "以「荧光 RNA 发现与结构改造」「RNA 折纸（RNA Origami）与化学修饰纳米器件」「使用 RNA 进行活细胞/原位成像」为第一核心，联动化学生物学分子探针，打通从 SELEX 筛选、荧光 RNA-生色团复合物晶体/电镜结构解析、氢键与修饰核苷（m1Ψ / 2'-F）改造，到 iSpinach / Pepper / RhoBAST / GlycoRNA / dCas13 / 分子信标成像、邻近标记、RNA 相分离与近红外/超分辨/发光成像的完整链条。",
       "sub_directions": [
         "荧光 RNA 的发现与结构改造（Light-up RNA / FLAPs / 晶体与冷冻电镜结构 / 配体氢键与修饰核苷 m1Ψ 工程）",
+        "RNA 折纸与化学修饰荧光 RNA 纳米器件（RNA Origami / 2'-F / iSpinach / Pepper / Broccoli / 血清稳定纳米开关）",
         "使用 RNA 进行活细胞与原位成像（荧光 RNA 成像 / mRNA & miRNA 成像 / GlycoRNA 成像 / dCas13 / 分子信标）",
-        "荧光 RNA 传感与多模态应用（RhoBAST-ID 邻近标记 / 镜像 L-RNA 传感器 / 核糖开关探针）",
-        "RNA 相分离、无膜细胞器与近红外/超分辨/生物化学发光探针"
+        "荧光 RNA 传感应用、RNA 相分离与近红外/超分辨/生物化学发光探针"
       ],
       "core_tools": [
         "Fluorogenic RNA (FLAPs)",
+        "RNA Origami / Nanodevice",
         "RNA Structure Engineering",
-        "Pepper / RhoBAST / Clivia / Squash",
+        "Pepper / RhoBAST / iSpinach / Clivia",
         "Live-cell RNA / GlycoRNA Imaging",
         "dCas13 / Molecular Beacon",
-        "SMLM / STED 超分辨",
-        "Bioluminescence / NIR"
+        "SMLM / STED 超分辨"
       ],
       "benchmark_labs": [
         "Samie Jaffrey",
         "Andres Jäschke",
+        "Ebbe Sloth Andersen",
         "杨弋",
         "Ming Hammond",
         "Peter Unrau",
@@ -2990,6 +2991,68 @@
     ],
     "probe": [
       {
+        "id": "doi:10.1038/s41565-026-02359-y",
+        "pmid": "43199630",
+        "doi": "10.1038/s41565-026-02359-y",
+        "title": "Principles of fluorinated RNA origami for serum-stable nanodevices",
+        "abstract": "Chemical modification can improve RNA stability, but the molecular principles governing the folding and function of modified RNA nanostructures remain poorly understood. Here we investigate co-transcriptionally folded 2'-fluoropyrimidine RNA (FY-RNA) origami using cryogenic electron microscopy, molecular dynamics simulations and functional assays. FY-RNA generally preserves RNA origami architecture, but altered tertiary interactions can redirect folding and promote intermolecular assembly. Simulations reveal a network of 2'-OH-mediated hydrogen bonds between neighbouring RNA helices that stabilizes their parallel alignment and is diminished by fluorination. FY-RNA origami shows improved nuclease resistance, with one nanodevice remaining intact for up to 52 h in 25% human serum. Although fluorination reduces the activity of the fluorogenic aptamers, Pepper, Broccoli and iSpinach, FY-RNA origami supports AND-gated fluorescence switching and retains key-triggered activation in 2.5% human serum. Furthermore, an origami scaffold enables structural characterization of an FY-RNA anti-Spike aptamer bound to the SARS-CoV-2 receptor-binding domain at a 3.4 Å resolution, revealing fluorine-associated interactions at the protein interface. Together, these findings establish molecular design principles for fluorinated RNA origami and demonstrate their potential for engineering serum-stable nanodevices.",
+        "authors": [
+          "Kristoffersen EL",
+          "Zwergius NH",
+          "Vallina NS",
+          "Stange AD",
+          "Desdorf LM",
+          "Thomsen S",
+          "Birkedal V",
+          "Glück N"
+        ],
+        "journal": "Nature nanotechnology",
+        "pub_date": "2026-12-16",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41565-026-02359-y",
+        "pdf_url": "https://www.nature.com/articles/s41565-026-02359-y.pdf",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 6.5,
+          "protein": 2.0,
+          "probe": 94.0,
+          "cas": 0.0
+        },
+        "total_score": 104.0,
+        "matched_keywords": [
+          "rna origami",
+          "ispinach",
+          "rna nanostructure",
+          "fluorinated rna",
+          "2'-fluoropyrimidine",
+          "co-transcriptional",
+          "fluorescence switching",
+          "fluorogenic aptamer"
+        ],
+        "zh_subtopics": [
+          "荧光RNA结构改造",
+          "RNA成像/活细胞示踪"
+        ],
+        "zh_reason": "【RNA成像/探针专项】【CNS / JACS / Angew】契合探针组「荧光RNA结构改造 / RNA成像/活细胞示踪」方向，命中关键技术/靶点：rna origami、ispinach、rna nanostructure、fluorinated rna。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": true,
+        "zh_summary": {
+          "what": "结合冷冻电镜、分子动力学模拟和功能实验，研究共转录折叠2'-氟嘧啶RNA（FY-RNA）折纸的折叠规律与稳定性。该器件在25%人血清中稳定长达52小时，支持2.5%血清中AND门控与钥匙触发荧光开关，并借折纸支架以3.4 Å解析抗Spike适配体复合物。",
+          "innovation": "阐明螺旋间2'-OH氢键网络维系平行排列，而氟化会削弱该网络并重塑三级作用以改变折叠与分子间组装；同时证明尽管氟化会降低Pepper、Broccoli和iSpinach活性，仍可保留血清门控开关能力，构建出血清稳定氟化RNA折纸设计原则。",
+          "help": "为旷实老师探针组开发复杂生物介质耐受的荧光RNA纳米开关提供直接准则：在构建2'-氟修饰RNA探针时可兼顾血清稳定性与门控信号输出，同时规避Pepper/Broccoli活性衰减，并可用折纸支架辅助解析荧光RNA三维结构。",
+          "source": "ai"
+        },
+        "archived_at": "2026-12-17 21:16:03"
+      },
+      {
         "id": "doi:10.1002/anie.8507021",
         "pmid": "42946975",
         "doi": "10.1002/anie.8507021",
@@ -3329,6 +3392,59 @@
         "archived_at": "2026-12-17 09:55:31"
       },
       {
+        "id": "doi:10.1038/s41589-026-02404-w",
+        "pmid": "43149845",
+        "doi": "10.1038/s41589-026-02404-w",
+        "title": "Transcriptional pausing creates kinetic checkpoints for riboswitch regulation",
+        "abstract": "Transcriptional riboswitches typically regulate gene expression by sensing small metabolites or ions that cannot be fluorophore-labeled without perturbing recognition, limiting direct observation of ligand binding during transcription. The glyQS T-box riboswitch instead senses the uncharged 3' end of a macromolecular ligand, tRNAGly, enabling visualization of co-transcriptional ligand binding. Here we show that, using single-molecule fluorescence microscopy, tRNAGly dynamically samples discrete structural domains of the nascent riboswitch as transcription proceeds. Productive recognition depends on a hierarchical 5'-to-3' folding pathway shaped by transcription rate and pausing. Pausing enhances tRNA anchoring, stabilizes the riboswitch-tRNA complex and selectively promotes RNA polymerase readthrough when an uncharged 3' end is presented. These results support a kinetic checkpoint model in which early recruitment increases local ligand concentration, while pause-mediated stabilization converts transient encounters into committed regulatory decisions. More broadly, our findings identify directional co-transcriptional folding and transcriptional pausing as principles synergistically enabling selective and robust riboswitch function. A schematic contrasts early tRNA capture with efficient tRNA capture as a RNA polymerase moves along a DNA matrice toward a decision point. RNA structures are shown in multiple conformations, with tRNA interacting with them. Arrows indicate RNA polymerase movement and readthrough beyond the decision point.",
+        "authors": [
+          "Chauvier A",
+          "Cabello-Villegas J",
+          "Nikonowicz EP",
+          "Walter NG"
+        ],
+        "journal": "Nature chemical biology",
+        "pub_date": "2026-12-07",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41589-026-02404-w",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 23.25,
+          "cas": 11.75
+        },
+        "total_score": 33.25,
+        "matched_keywords": [
+          "co-transcriptional",
+          "riboswitch"
+        ],
+        "zh_subtopics": [
+          "荧光RNA结构改造",
+          "RNA成像/活细胞示踪",
+          "荧光RNA发现与应用"
+        ],
+        "zh_reason": "【RNA成像/探针专项】【CNS / JACS / Angew】契合探针组「荧光RNA结构改造 / RNA成像/活细胞示踪」方向，命中关键技术/靶点：co-transcriptional、riboswitch。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": true,
+        "zh_summary": {
+          "what": "针对传统小分子核糖开关难以在转录过程中荧光标记并实时观测配体结合的问题，作者以识别大分子配体tRNAGly非荷电3'端的glyQS T-box核糖开关为对象，结合单分子荧光显微镜追踪共转录配体结合，揭示转录速率与暂停协同塑造5'→3'分级折叠与RNA聚合酶通读决策。",
+          "innovation": "提出核糖开关调控的“动力学检查点”模型：早期瞬时招募提高局部tRNA浓度，而转录暂停通过锚定并稳定核糖开关—tRNA复合物将短暂碰撞转化为不可逆的调控承诺，从而在动态共转录折叠中实现高选择性与稳健性。",
+          "help": "对探针组（旷实）开发共转录实时成像RNA探针与荧光RNA适体具有重要机制启发：一方面可借鉴非共价大分子/荧光配体实时监测共转录折叠动力学，另一方面在设计细胞内诱导型荧光RNA传感器时可利用转录暂停位点提升折叠效率与信号响应稳健性。",
+          "source": "ai"
+        },
+        "archived_at": "2026-12-11 09:40:20"
+      },
+      {
         "id": "doi:10.1021/jacs.6c18490",
         "pmid": "43123053",
         "doi": "10.1021/jacs.6c18490",
@@ -3439,60 +3555,6 @@
           "source": "ai"
         },
         "archived_at": "2026-12-08 09:33:04"
-      },
-      {
-        "id": "doi:10.1038/s41589-026-02404-w",
-        "pmid": "43149845",
-        "doi": "10.1038/s41589-026-02404-w",
-        "title": "Transcriptional pausing creates kinetic checkpoints for riboswitch regulation",
-        "abstract": "Transcriptional riboswitches typically regulate gene expression by sensing small metabolites or ions that cannot be fluorophore-labeled without perturbing recognition, limiting direct observation of ligand binding during transcription. The glyQS T-box riboswitch instead senses the uncharged 3' end of a macromolecular ligand, tRNAGly, enabling visualization of co-transcriptional ligand binding. Here we show that, using single-molecule fluorescence microscopy, tRNAGly dynamically samples discrete structural domains of the nascent riboswitch as transcription proceeds. Productive recognition depends on a hierarchical 5'-to-3' folding pathway shaped by transcription rate and pausing. Pausing enhances tRNA anchoring, stabilizes the riboswitch-tRNA complex and selectively promotes RNA polymerase readthrough when an uncharged 3' end is presented. These results support a kinetic checkpoint model in which early recruitment increases local ligand concentration, while pause-mediated stabilization converts transient encounters into committed regulatory decisions. More broadly, our findings identify directional co-transcriptional folding and transcriptional pausing as principles synergistically enabling selective and robust riboswitch function. A schematic contrasts early tRNA capture with efficient tRNA capture as a RNA polymerase moves along a DNA matrice toward a decision point. RNA structures are shown in multiple conformations, with tRNA interacting with them. Arrows indicate RNA polymerase movement and readthrough beyond the decision point.",
-        "authors": [
-          "Chauvier A",
-          "Cabello-Villegas J",
-          "Nikonowicz EP",
-          "Walter NG"
-        ],
-        "journal": "Nature chemical biology",
-        "pub_date": "2026-12-07",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1038/s41589-026-02404-w",
-        "pdf_url": "",
-        "primary_group": "probe",
-        "cross_groups": [
-          "cas"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 19.75,
-          "cas": 11.75
-        },
-        "total_score": 29.75,
-        "matched_keywords": [
-          "riboswitch"
-        ],
-        "zh_subtopics": [
-          "荧光RNA结构改造",
-          "RNA成像/活细胞示踪",
-          "荧光RNA发现与应用"
-        ],
-        "zh_reason": "【RNA成像/探针专项】【CNS / JACS / Angew】契合探针组「荧光RNA结构改造 / RNA成像/活细胞示踪」方向，命中关键技术/靶点：riboswitch；同时交叉关联Cas 组。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": true,
-        "zh_summary": {
-          "what": "针对传统小分子核糖开关难以在转录过程中荧光标记并实时观测配体结合的问题，作者以识别大分子配体tRNAGly非荷电3'端的glyQS T-box核糖开关为对象，结合单分子荧光显微镜追踪共转录配体结合，揭示转录速率与暂停协同塑造5'→3'分级折叠与RNA聚合酶通读决策。",
-          "innovation": "提出核糖开关调控的“动力学检查点”模型：早期瞬时招募提高局部tRNA浓度，而转录暂停通过锚定并稳定核糖开关—tRNA复合物将短暂碰撞转化为不可逆的调控承诺，从而在动态共转录折叠中实现高选择性与稳健性。",
-          "help": "对探针组（旷实）开发共转录实时成像RNA探针与荧光RNA适体具有重要机制启发：一方面可借鉴非共价大分子/荧光配体实时监测共转录折叠动力学，另一方面在设计细胞内诱导型荧光RNA传感器时可利用转录暂停位点提升折叠效率与信号响应稳健性。",
-          "source": "ai"
-        },
-        "archived_at": "2026-12-11 09:40:20"
       },
       {
         "id": "doi:10.1021/jacs.6c11797",
@@ -4525,6 +4587,63 @@
           "source": "ai"
         },
         "archived_at": "2026-12-17 09:55:31"
+      },
+      {
+        "id": "doi:10.1021/acs.nanolett.6c03022",
+        "pmid": "43012600",
+        "doi": "10.1021/acs.nanolett.6c03022",
+        "title": "SecAntiGami: A Secondary-Antibody-Inspired RNA Origami for Qualitative Aptamer Validation",
+        "abstract": "RNA aptamers are short, single-stranded RNA molecules that fold into specific three-dimensional structures and selectively bind molecular targets. Despite applications in therapeutics, diagnostics, and biosensing, tools for aptamer validation remain scarce compared to well-established pipelines for other biomolecular binders such as antibodies. Here, we introduce SecAntiGami─a secondary-antibody-inspired RNA origami─as a modular tool for signal enhancement and aptamer characterization. SecAntiGami binds aptamers of interest through programmable kissing-loop interactions and carries a fluorescent aptamer for visualization. It amplifies aptamer-dependent size increases in dynamic light scattering assays and enables fluorescence-based aptamer localization. We rationally design three different variants of a biotin-binding aptamer and use SecAntiGami to demonstrate that all of them retain their functionality, enabling efficient integration of aptamers into RNA origami structures. SecAntiGami serves as a versatile tool for qualitative aptamer validation for synthetic biology, structural RNA nanotechnology, RNA therapeutics, and diagnostics.",
+        "authors": [
+          "Frey LS",
+          "Verstraeten W",
+          "Tran MP",
+          "Venkert D",
+          "Monari L",
+          "Geary C",
+          "Göpfrich K"
+        ],
+        "journal": "Nano letters",
+        "pub_date": "2026-11-11",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.nanolett.6c03022",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 3.0,
+          "probe": 44.75,
+          "cas": 7.0
+        },
+        "total_score": 49.75,
+        "matched_keywords": [
+          "rna origami",
+          "rna nanotechnology",
+          "rna aptamer"
+        ],
+        "zh_subtopics": [
+          "荧光RNA结构改造",
+          "RNA成像/活细胞示踪",
+          "荧光RNA发现与应用"
+        ],
+        "zh_reason": "【RNA成像/探针专项】【ACS / 高分子 / 权威】契合探针组「荧光RNA结构改造 / RNA成像/活细胞示踪」方向，命中关键技术/靶点：rna origami、rna nanotechnology、rna aptamer。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": true,
+        "zh_summary": {
+          "what": "针对RNA适配体验证手段匮乏问题，本文开发受二抗启发的模块化RNA折纸SecAntiGami。它经可编程kissing-loop结合目标适配体并搭载荧光适配体显色，不仅能放大动态光散射粒径信号并实现荧光定位，还成功验证了三种生物素结合适配体变体均保留活性。",
+          "innovation": "创新性地将免疫检测中“二抗信号放大与标记”策略迁移至RNA纳米技术，无需反复直接改造待测适配体本身，仅凭正交可控的kissing-loop接口即可通用适配多种适配体，集荧光成像示踪与物理尺度放大双重质检功能于单一RNA折纸平台。",
+          "help": "为旷实老师探针组开展荧光RNA筛选、结构改造及适配体功能验证提供即插即用工具：可将kissing-loop模块作为通用荧光报告/放大标签，快速评估改造后适配体在折纸纳米载体中的折叠与结合活性，降低活细胞成像与传感探针开发前的筛选成本。",
+          "source": "ai"
+        },
+        "archived_at": "2026-12-17 21:16:03"
       },
       {
         "id": "doi:10.1016/j.bios.2026.119038",
@@ -8003,22 +8122,20 @@
         "title": "Zero-shot design of potent and selective MC4R agonists with biased signaling and in vivo activity",
         "abstract": "De novo protein design has enabled the generation of miniproteins targeting G protein-coupled receptors (GPCRs), but designing agonists with desired pharmacological properties remains challenging and often requires screening large miniprotein libraries or optimizing initially identified binders. Here, we introduce novocortins (NVCs), a class of de novo miniprotein agonists targeting the melanocortin 4 receptor (MC4R). Using free RFdiffusion and experimentally testing only 32 designs, we identify three agonists, of which NVC4-20 and NVC4-3 are full agonists with nanomolar potencies and no detectable activity at the other melanocortin receptors tested. Both agonists robustly activate cAMP signaling and recruit β-arrestin-2, while eliciting limited ERK and RhoA activation compared with an endogenous MC4R agonist. Cryo-EM structures of both agonists bound to MC4R closely match their design models. NVC4-3 also produces a physiological response in an obese mouse model. Our results indicate that de novo protein design can yield GPCR miniprotein agonists with favorable pharmacological profiles from a limited number of experimentally tested designs.",
         "authors": [
-          "Muratspahic E",
-          "Muratspahic E",
-          "Sinha S",
-          "Roy N",
-          "Su C",
-          "Ganguly M",
-          "Su A",
-          "Singh N"
+          "Edin Muratspahić",
+          "Emina Muratspahić",
+          "Shachie Sinha",
+          "Nabarun Roy",
+          "Cunjin Su",
+          "Manisankar Ganguly",
+          "Aru Su",
+          "Navneet Singh"
         ],
-        "journal": "bioRxiv",
+        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
         "pub_date": "2026-12-14",
-        "pub_types": [
-          "preprint"
-        ],
+        "pub_types": [],
         "oa_type": "preprint",
-        "source": "EuropePMC(学者追踪)+OpenAlex+OpenAlex(学者追踪)",
+        "source": "OpenAlex(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.10.771778",
         "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/14/2026.12.10.771778.full.pdf",
@@ -10389,11 +10506,11 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acsnano.6c14783",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/02/2026.07.31.741961.full.pdf",
+        "pdf_url": "",
         "primary_group": "cas",
         "cross_groups": [
           "protein"
