@@ -48,6 +48,7 @@ from config import (
     CELL_REQUIRED_CONTEXT,
     NEGATIVE_KEYWORDS,
     PREPRINT_HINTS,
+    PROBE_RNA_EXTRA_JOURNALS,
     PROTEIN_REQUIRED_ANCHORS,
     RNA_IMAGING_TRIGGERS,
     RNA_PROBE_APPLICATION_TRIGGERS,
@@ -117,6 +118,61 @@ def http_get(url: str, timeout: int = 25, retries: int = 2) -> bytes:
     raise RuntimeError(f"HTTP GET failed for {url[:120]}: {last_err}")
 
 
+def http_post_form(
+    url: str,
+    params: dict[str, str],
+    timeout: int = 25,
+    retries: int = 2,
+) -> bytes:
+    last_err: Exception | None = None
+    encoded_str = urllib.parse.urlencode(params)
+    encoded_bytes = encoded_str.encode("utf-8")
+    curl_bin = shutil.which("curl.exe") or shutil.which("curl")
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(
+                url,
+                data=encoded_bytes,
+                headers={
+                    "User-Agent": USER_AGENT,
+                    "Content-Type": "application/x-www-form-urlencoded",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429:
+                raise RuntimeError(f"HTTP 429 rate-limited for {url[:100]}") from exc
+            last_err = exc
+            if attempt < retries:
+                time.sleep(1.2 * (attempt + 1))
+        except (urllib.error.URLError, ssl.SSLError, TimeoutError, OSError) as exc:
+            last_err = exc
+            if curl_bin:
+                try:
+                    proc = subprocess.run(
+                        [
+                            curl_bin, "-fsSL", "--max-time", str(timeout),
+                            "-A", USER_AGENT, "-X", "POST", "--data-raw", encoded_str, url,
+                        ],
+                        capture_output=True,
+                        timeout=timeout + 5,
+                    )
+                    if proc.returncode == 0 and proc.stdout:
+                        return proc.stdout
+                    err_txt = proc.stderr.decode("utf-8", errors="replace")
+                    if "429" in err_txt:
+                        raise RuntimeError(f"HTTP 429 rate-limited for {url[:100]}")
+                    last_err = RuntimeError(f"curl rc={proc.returncode}: {err_txt.strip()[:120]}")
+                except RuntimeError:
+                    raise
+                except Exception as cexc:
+                    last_err = cexc
+            if attempt < retries:
+                time.sleep(1.2 * (attempt + 1))
+    raise RuntimeError(f"HTTP POST failed for {url[:120]}: {last_err}")
+
+
 def normalize_doi(doi: str | None) -> str:
     if not doi:
         return ""
@@ -181,12 +237,18 @@ def tier_label_zh(tier: str) -> str:
     }.get(tier, "专业期刊")
 
 
-def passes_core_journal_allowlist(journal: str, is_preprint: bool = False) -> bool:
+def passes_core_journal_allowlist(
+    journal: str,
+    is_preprint: bool = False,
+    allow_probe_rna_extra: bool = False,
+) -> bool:
     raw_j = (journal or "").strip().lower()
     j = _normalize_journal_name(journal)
     if any(p in raw_j for p in YAOLAB_ALLOWED_PREPRINTS):
         return True
     if j in YAOLAB_ALLOWED_JOURNALS or any(sub in j for sub in TIER_S_SUBSTRINGS):
+        return True
+    if allow_probe_rna_extra and j in PROBE_RNA_EXTRA_JOURNALS:
         return True
     return False
 
@@ -331,16 +393,16 @@ def fetch_pubmed_query(
         full_term = f"({query}) AND (({s_pm}:{e_pm}[CRDT]) OR ({s_pm}:{e_pm}[DP]))"
     else:
         full_term = f"({query}) AND ({s_pm}:{e_pm}[CRDT])"
-    esearch_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + urllib.parse.urlencode(
+    raw = http_post_form(
+        "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
         {
             "db": "pubmed",
             "term": full_term,
             "retmax": str(retmax),
             "sort": "date",
             "retmode": "json",
-        }
+        },
     )
-    raw = http_get(esearch_url)
     data = json.loads(raw.decode("utf-8", errors="replace"))
     pmids = data.get("esearchresult", {}).get("idlist", [])
     if not pmids:
@@ -851,6 +913,7 @@ def fetch_all(
     min_score: float = 4.0,
     exclude_ids: set[str] | None = None,
     exclude_titles: set[str] | None = None,
+    rna_lookback_days: int = 45,
 ) -> dict[str, Any]:
     load_dotenv(REPO_ROOT / ".env")
     raw_pool: list[dict[str, Any]] = []
@@ -863,6 +926,12 @@ def fetch_all(
         "errors": [],
     }
     openalex_rate_limited = False
+
+    rna_start_date = start_date
+    if rna_lookback_days > 0:
+        end_dt = dt.date.fromisoformat(end_date)
+        lb_start = (end_dt - dt.timedelta(days=rna_lookback_days)).strftime("%Y-%m-%d")
+        rna_start_date = min(start_date, lb_start)
 
     for gid, gcfg in SUBGROUPS.items():
         safe_print(f"[{gid}] Querying PubMed, EuropePMC Preprints & OpenAlex for {start_date} .. {end_date} ...")
@@ -891,7 +960,7 @@ def fetch_all(
 
         for q in gcfg.get("rna_probe_pubmed_queries", []):
             try:
-                recs = fetch_pubmed_query(q, start_date, end_date, retmax=30, include_pdat=True)
+                recs = fetch_pubmed_query(q, rna_start_date, end_date, retmax=30, include_pdat=True)
                 raw_pool.extend(recs)
                 source_stats["pubmed_queries"] += 1
                 time.sleep(0.38)
@@ -903,7 +972,7 @@ def fetch_all(
         rna_epmc_q = gcfg.get("rna_probe_epmc_query")
         if rna_epmc_q:
             try:
-                recs = fetch_epmc_preprints(rna_epmc_q, start_date, end_date, page_size=20)
+                recs = fetch_epmc_preprints(rna_epmc_q, rna_start_date, end_date, page_size=20)
                 raw_pool.extend(recs)
                 source_stats["epmc_preprint_queries"] += 1
                 time.sleep(0.3)
@@ -976,9 +1045,14 @@ def fetch_all(
             continue
         if rec.get("journal") in ("OpenAlex", "Preprint", "") and not rec.get("doi") and not abstract:
             continue
+        rna_probe_hit = is_rna_probe_paper(title, abstract)
         if is_non_research_article(rec):
             continue
-        if not passes_core_journal_allowlist(rec.get("journal", ""), bool(rec.get("is_preprint"))):
+        if not passes_core_journal_allowlist(
+            rec.get("journal", ""),
+            bool(rec.get("is_preprint")),
+            allow_probe_rna_extra=rna_probe_hit,
+        ):
             continue
 
         scores: dict[str, float] = {}
@@ -1002,7 +1076,6 @@ def fetch_all(
             if not any(m in f"{title} {abstract}".lower() for m in ("lanmodulin", "uranyl", "rare earth", "protein crystal")):
                 scores["cas"] = max(scores["cas"], scores["protein"] + 2.0)
 
-        rna_probe_hit = is_rna_probe_paper(title, abstract)
         if rna_probe_hit:
             scores["probe"] = round(
                 max(scores["probe"] + 8.0, scores["cas"] + 3.0, scores["cell"] + 3.0, 11.0),
@@ -1056,14 +1129,14 @@ def fetch_all(
                 is_probe_rna_focus = True
                 combined_low = f"{title} {abstract}".lower()
                 rna_subs: list[str] = []
+                if any(trg in combined_low for trg in RNA_PROBE_DISCOVERY_ENG_TRIGGERS):
+                    rna_subs.append("荧光RNA结构改造")
                 if any(trg in combined_low for trg in RNA_IMAGING_TRIGGERS):
                     rna_subs.append("RNA成像/活细胞示踪")
-                if any(trg in combined_low for trg in RNA_PROBE_DISCOVERY_ENG_TRIGGERS):
-                    rna_subs.append("荧光RNA发现与改造")
                 if any(trg in combined_low for trg in RNA_PROBE_APPLICATION_TRIGGERS):
-                    rna_subs.append("荧光RNA/RNA探针应用")
+                    rna_subs.append("荧光RNA发现与应用")
                 if not rna_subs:
-                    rna_subs = ["RNA成像/活细胞示踪"]
+                    rna_subs = ["荧光RNA结构改造"]
                 merged_subs = list(dict.fromkeys(rna_subs + [s for s in subtopics if s != "探针组核心相关"]))
                 subtopics = merged_subs[:3]
 
@@ -1376,6 +1449,7 @@ def main() -> int:
     parser.add_argument("--output-root", type=str, default=str(REPO_ROOT), help="Output repository root")
     parser.add_argument("--refresh-summaries-only", action="store_true", help="Re-apply summaries to existing data/papers.json without fetching")
     parser.add_argument("--exclude-archived", action="store_true", help="Exclude papers already present in data/archive/*.json from current selection")
+    parser.add_argument("--rna-lookback-days", type=int, default=45, help="Extended rolling lookback days for probe fluorescent-RNA/RNA-imaging channels (default: 45)")
     args = parser.parse_args()
 
     out_root = Path(args.output_root)
@@ -1412,6 +1486,7 @@ def main() -> int:
         min_score=args.min_score,
         exclude_ids=exclude_ids,
         exclude_titles=exclude_titles,
+        rna_lookback_days=args.rna_lookback_days,
     )
     enrich_payload_with_summaries(payload, out_root)
     written = write_outputs(payload, out_root)

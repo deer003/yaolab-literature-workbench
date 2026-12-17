@@ -58,6 +58,29 @@ YAOLAB_ALLOWED_PREPRINTS = (
     "biorxiv", "chemrxiv", "research square", "arxiv",
 )
 
+# Extended specialized RNA / Chemical Biology / Structural Biology journals for 探针组 RNA-focus papers
+PROBE_RNA_EXTRA_JOURNALS = {
+    "nature structural & molecular biology",
+    "chemical science",
+    "acs chemical biology",
+    "jacs au",
+    "acs sensors",
+    "acs synthetic biology",
+    "rna",
+    "biosensors and bioelectronics",
+    "biosensors & bioelectronics",
+    "chemical communications",
+    "structure",
+}
+
+PUBMED_PROBE_RNA_EXTRA_FILTER = (
+    '("Nat Struct Mol Biol"[Journal] OR "Chem Sci"[Journal] OR "ACS Chem Biol"[Journal] OR '
+    '"JACS Au"[Journal] OR "ACS Sens"[Journal] OR "ACS Synth Biol"[Journal] OR '
+    '"RNA"[TA] OR "Biosens Bioelectron"[Journal] OR "Chem Commun (Camb)"[Journal] OR '
+    '"Structure"[Journal])'
+)
+PUBMED_PROBE_RNA_JOURNAL_FILTER = f"({PUBMED_CORE_JOURNAL_FILTER} OR {PUBMED_PROBE_RNA_EXTRA_FILTER})"
+
 # Backwards-compatible aliases
 CAS_ALLOWED_JOURNALS = YAOLAB_ALLOWED_JOURNALS
 CAS_ALLOWED_PREPRINTS = YAOLAB_ALLOWED_PREPRINTS
@@ -221,22 +244,22 @@ SUBGROUPS = {
         "pi": "旷实",
         "accent": "#059669",
         "accent_soft": "#ECFDF5",
-        "tagline": "RNA成像与荧光RNA发现/改造/应用 · RNA探针 · 活细胞/超分辨及发光探针",
+        "tagline": "荧光RNA · RNA成像 · 荧光RNA结构改造 · 活细胞/超分辨及发光探针",
         "positioning": (
-            "以「使用 RNA 进行成像与 RNA 作为探针」（活细胞/单分子 RNA 成像、新型荧光 RNA 发现、荧光 RNA 及其配体理性改造、RNA 探针创新应用）"
-            "与化学生物学分子探针为双核心，打通从 SELEX 筛选、荧光 RNA-生色团复合物结构解析、配体氢键与修饰核苷适配，"
-            "到荧光 RNA / dCas13 / MS2 / PP7 / 分子信标活细胞 RNA 成像、RhoBAST-ID 邻近标记、基因编码 RNA 生物传感、RNA 相分离与生物/化学发光成像的完整链条。"
+            "以「荧光 RNA 发现与结构改造」「使用 RNA 进行活细胞/原位成像」「RNA 探针创新应用」为第一核心，"
+            "联动化学生物学分子探针，打通从 SELEX 筛选、荧光 RNA-生色团复合物晶体/电镜结构解析、氢键与修饰核苷 m1Ψ 改造，"
+            "到 dCas13 / 荧光 RNA / GlycoRNA / 分子信标成像、RhoBAST-ID 邻近标记、RNA 相分离与近红外/超分辨/发光成像的完整链条。"
         ),
         "sub_directions": [
-            "使用 RNA 进行成像（活细胞/单分子 mRNA 追踪、荧光 RNA 成像、dCas13 / MS2 / PP7 / 分子信标）",
-            "新型荧光 RNA 的发现与结构解析（Light-up RNA / FLAPs / SELEX / 荧光RNA-生色团复合物）",
-            "荧光 RNA 的理性改造与化学适配（配体氢键工程 / 修饰核苷 m1Ψ 适配 / 亮度与光稳定性优化 / 镜像 L-RNA）",
-            "荧光 RNA 传感应用、RNA 相分离与近红外/超分辨/生物化学发光多模态探针",
+            "荧光 RNA 的发现与结构改造（Light-up RNA / FLAPs / 晶体与冷冻电镜结构 / 配体氢键与修饰核苷 m1Ψ 工程）",
+            "使用 RNA 进行活细胞与原位成像（荧光 RNA 成像 / mRNA & miRNA 成像 / GlycoRNA 成像 / dCas13 / 分子信标）",
+            "荧光 RNA 传感与多模态应用（RhoBAST-ID 邻近标记 / 镜像 L-RNA 传感器 / 核糖开关探针）",
+            "RNA 相分离、无膜细胞器与近红外/超分辨/生物化学发光探针",
         ],
         "core_tools": [
-            "Live-cell RNA Imaging", "Light-up RNA (FLAPs)", "Pepper / RhoBAST / Clivia / Squash",
-            "dCas13 / MS2 / Molecular Beacon", "RNA-based Biosensor", "SMLM / STED 超分辨",
-            "AIE / Bioluminescence",
+            "Fluorogenic RNA (FLAPs)", "RNA Structure Engineering", "Pepper / RhoBAST / Clivia / Squash",
+            "Live-cell RNA / GlycoRNA Imaging", "dCas13 / Molecular Beacon", "SMLM / STED 超分辨",
+            "Bioluminescence / NIR",
         ],
         "benchmark_labs": [
             "Samie Jaffrey", "Andres Jäschke", "杨弋", "Ming Hammond",
@@ -247,20 +270,23 @@ SUBGROUPS = {
             f'(("bioluminescence"[Title/Abstract] OR "chemiluminescence"[Title/Abstract] OR "afterglow"[Title/Abstract] OR "fluorescent probe"[Title/Abstract] OR "near-infrared"[Title/Abstract] OR "super-resolution"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "probe"[Title/Abstract] OR "sensor"[Title/Abstract] OR "amyloid"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
         "rna_probe_pubmed_queries": [
-            f'(("fluorescent RNA"[Title/Abstract] OR "fluorogenic RNA"[Title/Abstract] OR "light-up RNA"[Title/Abstract] OR "light-up aptamer"[Title/Abstract] OR "fluorogen-activating"[Title/Abstract] OR "fluorogenic aptamer"[Title/Abstract] OR "RNA-based biosensor"[Title/Abstract] OR "RNA-based sensor"[Title/Abstract] OR "RNA biosensor"[Title/Abstract] OR "RNA-based probe"[Title/Abstract] OR "fluorescent RNA probe"[Title/Abstract] OR "RNA probe"[Title/Abstract] OR "L-RNA sensor"[Title/Abstract] OR "RNA mimic"[Title/Abstract] OR "RhoBAST"[Title/Abstract] OR "DFHBI"[Title/Abstract] OR "DFHO"[Title/Abstract] OR "TO1-biotin"[Title/Abstract] OR "o-Coral"[Title/Abstract] OR "tDeg"[Title/Abstract] OR "Clivia"[Title/Abstract] OR "SiRA"[Title/Abstract] OR "Pepper"[Title/Abstract] OR "Broccoli"[Title/Abstract] OR "Spinach"[Title/Abstract] OR "Mango"[Title/Abstract] OR "Squash"[Title/Abstract] OR "Beetroot"[Title/Abstract] OR "Okra"[Title/Abstract] OR "RNA aptamer"[Title/Abstract] OR "riboswitch"[Title/Abstract] OR "FLAP"[Title/Abstract]) AND ("RNA"[Title/Abstract] AND ("fluorescen*"[Title/Abstract] OR "fluorogen*"[Title/Abstract] OR "fluorophore*"[Title/Abstract] OR "aptamer"[Title/Abstract] OR "biosensor"[Title/Abstract] OR "imaging"[Title/Abstract] OR "probe"[Title/Abstract] OR "SELEX"[Title/Abstract] OR "live-cell"[Title/Abstract] OR "live cell"[Title/Abstract] OR "proximity labeling"[Title/Abstract] OR "light-up"[Title/Abstract]))) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
-            f'(("RNA imaging"[Title/Abstract] OR "mRNA imaging"[Title/Abstract] OR "live-cell RNA"[Title/Abstract] OR "live cell RNA"[Title/Abstract] OR "single-molecule RNA"[Title/Abstract] OR "RNA visualization"[Title/Abstract] OR "RNA tracking"[Title/Abstract] OR "mRNA tracking"[Title/Abstract] OR "RNA labeling"[Title/Abstract] OR "RNA tag"[Title/Abstract] OR "dCas13"[Title/Abstract] OR "MS2"[Title/Abstract] OR "PP7"[Title/Abstract] OR "RNA-based imaging"[Title/Abstract] OR "RNA hairpin"[Title/Abstract] OR "molecular beacon"[Title/Abstract]) AND ("RNA"[Title/Abstract] OR "mRNA"[Title/Abstract] OR "transcript"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "fluorescence"[Title/Abstract] OR "fluorescent"[Title/Abstract] OR "microscopy"[Title/Abstract] OR "visualiz*"[Title/Abstract] OR "super-resolution"[Title/Abstract] OR "live-cell"[Title/Abstract] OR "live cell"[Title/Abstract])) AND {PUBMED_CORE_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("fluorescent RNA"[Title/Abstract] OR "fluorogenic RNA"[Title/Abstract] OR "light-up RNA"[Title/Abstract] OR "light-up aptamer"[Title/Abstract] OR "fluorogen-activating"[Title/Abstract] OR "fluorogenic aptamer"[Title/Abstract] OR "fluorophore-binding RNA"[Title/Abstract] OR "RNA-fluorophore"[Title/Abstract] OR "fluorescent RNA probe"[Title/Abstract] OR "L-RNA sensor"[Title/Abstract] OR "RNA mimic"[Title/Abstract] OR "RhoBAST"[Title/Abstract] OR "biRhoBAST"[Title/Abstract] OR "DFHBI"[Title/Abstract] OR "DFHO"[Title/Abstract] OR "TO1-biotin"[Title/Abstract] OR "o-Coral"[Title/Abstract] OR "tDeg"[Title/Abstract] OR "Clivia"[Title/Abstract] OR "SiRA"[Title/Abstract] OR "Pepper"[Title/Abstract] OR "Broccoli"[Title/Abstract] OR "Spinach"[Title/Abstract] OR "Mango"[Title/Abstract] OR "Squash"[Title/Abstract] OR "Beetroot"[Title/Abstract] OR "Okra"[Title/Abstract] OR "FLAP"[Title/Abstract] OR "RNA aptamer"[Title/Abstract] OR "riboswitch"[Title/Abstract]) AND ("RNA"[Title/Abstract] AND ("fluorescen*"[Title/Abstract] OR "fluorogen*"[Title/Abstract] OR "fluorophore*"[Title/Abstract] OR "crystal structure"[Title/Abstract] OR "cryo-EM"[Title/Abstract] OR "structure-guided"[Title/Abstract] OR "structural basis"[Title/Abstract] OR "G-quadruplex"[Title/Abstract] OR "hydrogen-bonding"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "rational design"[Title/Abstract] OR "SELEX"[Title/Abstract] OR "nucleoside"[Title/Abstract] OR "aptamer"[Title/Abstract] OR "biosensor"[Title/Abstract] OR "imaging"[Title/Abstract] OR "proximity labeling"[Title/Abstract] OR "light-up"[Title/Abstract]))) AND {PUBMED_PROBE_RNA_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("RNA imaging"[Title/Abstract] OR "mRNA imaging"[Title/Abstract] OR "miRNA imaging"[Title/Abstract] OR "live-cell RNA"[Title/Abstract] OR "live cell RNA"[Title/Abstract] OR "single-molecule RNA"[Title/Abstract] OR "RNA visualization"[Title/Abstract] OR "RNA tracking"[Title/Abstract] OR "mRNA tracking"[Title/Abstract] OR "glycoRNA"[Title/Abstract] OR "RNA labeling"[Title/Abstract] OR "RNA tag"[Title/Abstract] OR "dCas13"[Title/Abstract] OR "MS2"[Title/Abstract] OR "PP7"[Title/Abstract] OR "RNA-based imaging"[Title/Abstract] OR "molecular beacon"[Title/Abstract]) AND ("RNA"[Title/Abstract] OR "mRNA"[Title/Abstract] OR "miRNA"[Title/Abstract] OR "glycoRNA"[Title/Abstract] OR "transcript"[Title/Abstract]) AND ("imaging"[Title/Abstract] OR "fluorescence"[Title/Abstract] OR "fluorescent"[Title/Abstract] OR "FRET"[Title/Abstract] OR "microscopy"[Title/Abstract] OR "visualiz*"[Title/Abstract] OR "super-resolution"[Title/Abstract] OR "live-cell"[Title/Abstract] OR "live cell"[Title/Abstract])) AND {PUBMED_PROBE_RNA_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
+            f'(("functional RNA design"[Title/Abstract] OR "fluorogenic RNA"[Title/Abstract] OR "fluorescent RNA"[Title/Abstract] OR "light-up aptamer"[Title/Abstract] OR "RNA aptamer"[Title/Abstract]) AND ("structure-guided"[Title/Abstract] OR "crystal structure"[Title/Abstract] OR "cryo-EM"[Title/Abstract] OR "structural basis"[Title/Abstract] OR "directed evolution"[Title/Abstract] OR "rational design"[Title/Abstract] OR "de novo"[Title/Abstract] OR "programmable"[Title/Abstract]) AND ("fluorescen*"[Title/Abstract] OR "fluorogen*"[Title/Abstract] OR "aptamer"[Title/Abstract] OR "riboswitch"[Title/Abstract] OR "biosensor"[Title/Abstract])) AND {PUBMED_PROBE_RNA_JOURNAL_FILTER} {PUBMED_RESEARCH_ONLY_FILTER}',
         ],
         "rna_probe_epmc_query": (
             'SRC:PPR AND ("fluorescent RNA" OR "fluorogenic RNA" OR "light-up RNA" OR "light-up aptamer" OR '
-            '"fluorogenic aptamer" OR "fluorogen-activating" OR "RNA-based biosensor" OR "RNA biosensor" OR '
-            '"RNA-based probe" OR "fluorescent RNA probe" OR "L-RNA sensor" OR "RhoBAST" OR "DFHBI" OR '
-            '"DFHO" OR "TO1-biotin" OR "o-Coral" OR "RNA imaging" OR "mRNA imaging" OR "live-cell RNA" OR '
+            '"fluorogenic aptamer" OR "fluorogen-activating" OR "fluorophore-binding RNA" OR "RNA-based biosensor" OR '
+            '"RNA biosensor" OR "RNA-based probe" OR "fluorescent RNA probe" OR "L-RNA sensor" OR "glycoRNA" OR '
+            '"RhoBAST" OR "biRhoBAST" OR "DFHBI" OR "DFHO" OR "TO1-biotin" OR "o-Coral" OR '
+            '"split Broccoli" OR "split Spinach" OR "split Pepper" OR "functional RNA design" OR '
+            '"RNA imaging" OR "mRNA imaging" OR "miRNA imaging" OR "live-cell RNA" OR '
             '"single-molecule RNA" OR "RNA visualization" OR "RNA tracking" OR ("dCas13" AND "imaging") OR '
             '("molecular beacon" AND "imaging") OR '
             '("RNA" AND ("RNA aptamer" OR "riboswitch" OR "Broccoli" OR "Spinach" OR "Mango" OR '
             '"Pepper" OR "Clivia" OR "Squash" OR "Beetroot" OR "Okra" OR "SiRA") AND '
             '("fluorogenic" OR "fluorophore" OR "fluorogen" OR "light-up" OR "biosensor" OR '
-            '"proximity labeling" OR "live-cell RNA" OR "RNA imaging")))'
+            '"proximity labeling" OR "live-cell RNA" OR "RNA imaging" OR "crystal structure" OR "cryo-EM")))'
         ),
         "openalex_queries": [
             "live-cell RNA imaging",
@@ -326,7 +352,13 @@ SUBGROUPS = {
             "super-resolution": 3.0,
             "smlm": 4.0,
             "sted": 3.5,
-            "glycorna": 5.0,
+            "glycorna": 6.5,
+            "mirna imaging": 6.5,
+            "functional rna": 5.5,
+            "cascade-activatable": 5.5,
+            "split aptamer": 6.0,
+            "structural basis": 4.0,
+            "crystal structure": 3.5,
             "selex": 3.0,
             "rhodamine": 3.5,
         },
@@ -595,6 +627,19 @@ RNA_PROBE_STRONG_PHRASES = (
     "rna-based imaging",
     "rna labeling",
     "rna tag",
+    "glycorna",
+    "mirna imaging",
+    "fluorophore-binding rna",
+    "rna-fluorophore",
+    "birhobast",
+    "split broccoli",
+    "split spinach",
+    "split pepper",
+    "split mango",
+    "functional rna design",
+    "programmable functional rna",
+    "cascade-activatable fluorescent rna",
+    "aptamer-fluorogen",
 )
 
 RNA_PROBE_FAMILY_TERMS = (
@@ -616,16 +661,20 @@ RNA_PROBE_EXCLUDE_TERMS = (
     "nonphotochemical quenching", "rig-i", "mda5", "tlr3",
     "pyroptosis", "coronavirus replication", "innate immune",
     "interferon", "soil", "crop", "fruit", "vegetable", "radiotherapy",
+    "multi-omic atlas", "cell atlas", "transcriptomic atlas",
+    "ribosomal rna", "ribosome function", "basal ganglia",
 )
 
 RNA_PROBE_DISCOVERY_ENG_TRIGGERS = (
     "discover", "novel", "new ", "selex", "in vitro selection",
-    "structure-guided", "crystal structure", "cryo-em", "engineer",
-    "adaptation", "modif", "mutagenesis", "directed evolution",
+    "structure-guided", "crystal structure", "cryo-em", "structural basis",
+    "engineer", "adaptation", "modif", "mutagenesis", "directed evolution",
     "design", "fluorophore", "fluorogen", "hydrogen-bonding",
     "n1-methylpseudouridine", "nucleoside", "brightness",
     "photostability", "quantum yield", "rational", "optimize",
-    "virtual scientist", "de novo",
+    "virtual scientist", "de novo", "g-quadruplex", "scaffold", "split",
+    "dimeric", "tandem", "allosteric", "l-rna", "functional rna",
+    "programmable", "interface engineering",
 )
 
 RNA_PROBE_APPLICATION_TRIGGERS = (
@@ -706,14 +755,14 @@ TIER_S_SUBSTRINGS = (
 TIER_A_JOURNALS = {
     # ACS flagship, polymer & chemical biology journals
     "acs nano", "acs central science", "analytical chemistry", "nano letters",
-    "acs sensors", "acs synthetic biology", "acs catalysis", "jacs au",
+    "acs sensors", "acs synthetic biology", "acs chemical biology", "acs catalysis", "jacs au",
     "macromolecules", "biomacromolecules", "acs macro letters",
     "acs applied materials & interfaces", "journal of medicinal chemistry",
     "bioconjugate chemistry", "accounts of chemical research",
     "chemical reviews", "journal of chemical theory and computation",
     # Polymer / materials / bioanalysis flagship journals
     "advanced materials", "advanced functional materials", "advanced science",
-    "chemical science", "nucleic acids research",
+    "chemical science", "nucleic acids research", "rna", "structure",
     "biosensors and bioelectronics", "biosensors & bioelectronics",
     "small", "biomaterials", "progress in polymer science",
     "polymer chemistry", "macromolecular rapid communications",
