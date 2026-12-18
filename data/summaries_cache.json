@@ -1816,5 +1816,47 @@
     "innovation": "创新性地将免疫检测中“二抗信号放大与标记”策略迁移至RNA纳米技术，无需反复直接改造待测适配体本身，仅凭正交可控的kissing-loop接口即可通用适配多种适配体，集荧光成像示踪与物理尺度放大双重质检功能于单一RNA折纸平台。",
     "help": "为旷实老师探针组开展荧光RNA筛选、结构改造及适配体功能验证提供即插即用工具：可将kissing-loop模块作为通用荧光报告/放大标签，快速评估改造后适配体在折纸纳米载体中的折叠与结合活性，降低活细胞成像与传感探针开发前的筛选成本。",
     "source": "ai"
+  },
+  "doi:10.21203/rs.3.rs-11898069/v1": {
+    "what": "发表于《Research Square》的论文《Programmable tetrahedral DNA nanoplatform integrates molecular logic and redox- responsive therapy to suppress ovarian tumor regrowth》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Abstract Background: Postoperative regrowth and DNA-repair-associated therapeutic resistance remain major challenges in ovarian cancer。",
+    "innovation": "该研究属于预印本成果，重点围绕 aptamer、dna nanotechnology 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1073/pnas.2625112123": {
+    "what": "发表于《Proceedings of the National Academy of Sciences of the United States of America》的论文《Overcoming systematic data biases enables accurate prediction of enzyme kcat fold changes for computational protein design》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Machine learning is increasingly used to guide protein engineering by predicting how mutations affect desired properties。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 protein design 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.16.774716": {
+    "what": "发表于《bioRxiv》的论文《The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Generative AI methods for protein design have the potential to revolutionize drug discovery。",
+    "innovation": "该研究属于预印本成果，重点围绕 protein design、proteinmpnn、molecular dynamics、generative 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06310": {
+    "what": "发表于《Analytical chemistry》的论文《A Positional Mismatch Checkpoint Governs Cas9 Trans-Nuclease Activation for Generalizable SNV Detection》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：The recent discovery of Cas9 trans-nuclease activity offers new opportunities for CRISPR-based diagnostics, yet its specificity determinants and application to 。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 trans-cleavage、cas12a、cas13a、detectr、sherlock 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06736": {
+    "what": "发表于《Analytical chemistry》的论文《Target-Triggered Schottky-to-Z-Scheme Heterojunction Reconstruction Enables \"Polarity-Switchable Signal Amplification\" for Portable Photoelectrochemical Sensing and Reliable On-Site Detection》围绕生物传感/生物传感器方向开展研究，核心聚焦：Accurate and sensitive detection of aflatoxin B1 (AFB1) is critical for ensuring food safety and public health。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 aptasensor、photoelectrochemical、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c04019": {
+    "what": "发表于《Analytical chemistry》的论文《PtPd Cubic Superstructures with Triple-Enzyme Mimetic Activities: Electronic Coupling and Active Site Engineering for Advanced Biosensing》围绕生物传感/生物传感器方向开展研究，核心聚焦：The development of most nanozymes has relied heavily on trial-and-error methods, making it difficult to regulate their enzyme-like activity effectively。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing、diagnostics 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acsnano.6c18388": {
+    "what": "发表于《ACS nano》的论文《Microdroplet-Confined Protein Imprinting with Label-Free Surface-Enhanced Raman Scattering for Suppressed Nonspecific Recognition in Clinical Samples》围绕生物传感/生物传感器方向开展研究，核心聚焦：The reproducible, scalable, and affordable fabrication of biomolecular recognition interfaces with high specificity remains a key challenge for translating mole。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }
