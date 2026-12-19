@@ -1858,5 +1858,59 @@
     "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
     "source": "rule"
+  },
+  "doi:10.1002/anie.6104899": {
+    "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Orthogonal Enzyme-Light Control of Synthetic Nucleic Acid Functions Enables Programmable OFF-ON-OFF Gene Silencing in Living Cells》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Precise, orthogonally controlled regulation of RNA activity is essential for dissecting gene networks and advancing RNA-targeted therapeutics。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 dnazyme 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06830": {
+    "what": "发表于《Analytical chemistry》的论文《Machine Learning-Assisted Membrane-Confined DNA Hierarchical Profiling of Heterogeneous Cellular Mechanics and Associated Fluidity》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Profiling both cellular mechanical forces and membrane fluidity within the same living cell can provide insights into their coupled regulation。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 dnazyme、t cell 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.17.775052": {
+    "what": "发表于《bioRxiv》的论文《Mapping the circular RNA interactome reveals host factors that set IRES dependent protein output》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Circular RNAs (circRNAs) translated from internal ribosome entry sites (IRESes) are an emerging therapeutic modality, yet how host proteins regulate their trans。",
+    "innovation": "该研究属于预印本成果，重点围绕 aptamer 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.18.775075": {
+    "what": "发表于《bioRxiv》的论文《A split-luciferase platform for rapid in vivo screening of blood-brain barrier penetrating proteins》围绕从头酶与功能蛋白方向开展研究，核心聚焦：The development of brain-targeted proteins is constrained by the lack of rapid in vivo methods for evaluating blood-brain barrier (BBB) crossing efficiency, as 。",
+    "innovation": "该研究属于预印本成果，重点围绕 luciferase 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可启发蛋白组在人工催化酶、时间分辨荧光蛋白及从头设计萤光素酶等高难度功能蛋白上的骨架与活性位点构建。",
+    "source": "rule"
+  },
+  "doi:10.1021/acsnano.6c13908": {
+    "what": "发表于《ACS nano》的论文《A Robust Liquid-Liquid Phase Separation-Based RNA Biosensor for Rapid Metabolic Toxicity Assessment of Micro/Nanoplastics》围绕荧光RNA结构改造方向开展研究，核心聚焦：Micro/nanoplastics (MNPs) and their contaminant complexes pose emerging health threats, yet rapid, high-throughput tools for their toxicity evaluation remain li。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 rna biosensor、rna probe、phase separation 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接为探针组提供荧光 RNA（FLAPs）与 RNA 折纸（RNA origami）晶体/电镜结构解析、生色团氢键工程、修饰核苷（m1Ψ / 2'-F）适配、分体/二聚化与血清稳定纳米器件的设计范式。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06024": {
+    "what": "发表于《Analytical chemistry》的论文《Engineered Helper DNA Reprograms Cas12a for PAM-Independent DNA Recognition and Single-Nucleotide Variant Discrimination》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：CRISPR/Cas12a has revolutionized molecular diagnostics, yet its application to double-stranded DNA (dsDNA) analysis remains constrained by stringent protospacer。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 pam-independent、cas12a、cas12、molecular diagnostics、crrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c05370": {
+    "what": "发表于《Analytical chemistry》的论文《Single-step Polydisperse Emulsion Digital CRISPR Assay for Ultrasensitive and Rapid Quantification of Extracellular Vesicle MicroRNAs》围绕生物分析/生物检测方向开展研究，核心聚焦：Extracellular vesicle (EV)-associated microRNAs (miRNAs) are promising liquid biopsy biomarkers for cancer diagnosis and monitoring, but their accurate quantifi。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 one-pot、liquid biopsy、diagnostics、microfluidic、microrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c05676": {
+    "what": "发表于《Analytical chemistry》的论文《An Acoustic Mass Transport-Enhanced IGZO-TFT Biosensor Array for Improved Detection of Low-Concentration Proteins》围绕生物传感/生物传感器方向开展研究，核心聚焦：Transistor-based biosensors have been widely applied in the detection of multiple biomarkers, owing to their advantages of high sensitivity, low sample volume r。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor、biomarker detection、microfluidic 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1002/adma.76187": {
+    "what": "发表于《Advanced materials (Deerfield Beach, Fla.)》的论文《A Smart Suture Platform for Therapy and In Situ Monitoring of Wound Healing》围绕生物传感/生物传感器方向开展研究，核心聚焦：Effective tissue injury management is essential for clinical recovery, yet conventional sutures offer limited anti-inflammatory action, unpredictable wound rege。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }

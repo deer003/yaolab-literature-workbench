@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-18",
-    "updated_at": "2026-12-18 05:44:23",
-    "total_selected": 220,
+    "window_end": "2026-12-19",
+    "updated_at": "2026-12-19 05:36:31",
+    "total_selected": 229,
     "counts": {
-      "cell": 23,
-      "protein": 32,
-      "probe": 66,
-      "cas": 99
+      "cell": 26,
+      "protein": 33,
+      "probe": 67,
+      "cas": 103
     }
   },
   "subgroups": {
@@ -545,6 +545,57 @@
           "source": "ai"
         },
         "archived_at": "2026-12-06 17:33:31"
+      },
+      {
+        "id": "doi:10.1002/anie.6104899",
+        "pmid": "43207107",
+        "doi": "10.1002/anie.6104899",
+        "title": "Orthogonal Enzyme-Light Control of Synthetic Nucleic Acid Functions Enables Programmable OFF-ON-OFF Gene Silencing in Living Cells",
+        "abstract": "Precise, orthogonally controlled regulation of RNA activity is essential for dissecting gene networks and advancing RNA-targeted therapeutics. We present a dual-responsive nucleic acid framework that integrates orthogonal biochemical and photochemical triggers to achieve bidirectional (OFF-ON-OFF) control of RNA cleavage in living mammalian cells. The design couples enzyme-mediated activation with light-triggered deactivation, linking endogenous biochemical recognition with user-defined optical termination to enable spatiotemporally resolved RNA regulation. This concept was first validated using an RNA-cleaving DNAzyme (APE1-DZ-PC) targeting survivin mRNA, where cleavage by the DNA repair enzyme apurinic/apyrimidinic endonuclease 1 (APE1)-overexpressed in many cancer cells-unlocks catalytic activity and subsequent UV irradiation of an embedded photocleavable linker terminates mRNA cleavage. The same logic was extended to an antisense oligonucleotide (APE1-A/PC-ASO) system targeting Bcl-2 mRNA, in which APE1-mediated activation enables RNase H-dependent RNA degradation, while light-induced photolysis disrupts the ASO/mRNA duplex and halts RNA cleavage. We further integrated APE1-DZ-PC with upconversion nanoparticles, enabling near-infrared-triggered photodeactivation for improved physiological applicability. Together, these results establish a chemically modular, genetically minimal strategy for programmable RNA regulation, providing a blueprint for next-generation nucleic acid therapeutics and synthetic biology tools that achieve cancer-selective, bidirectional modulation of RNA function in living cells.",
+        "authors": [
+          "Zhang N",
+          "Sheng C",
+          "Qi L",
+          "Li Y",
+          "Li M"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-17",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.6104899",
+        "pdf_url": "",
+        "primary_group": "cell",
+        "cross_groups": [],
+        "scores": {
+          "cell": 4.5,
+          "protein": 0.0,
+          "probe": 3.0,
+          "cas": 0.0
+        },
+        "total_score": 14.5,
+        "matched_keywords": [
+          "dnazyme"
+        ],
+        "zh_subtopics": [
+          "适配体门控/DNA逻辑电路"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合细胞组「适配体门控/DNA逻辑电路」方向，命中关键技术/靶点：dnazyme。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Orthogonal Enzyme-Light Control of Synthetic Nucleic Acid Functions Enables Programmable OFF-ON-OFF Gene Silencing in Living Cells》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Precise, orthogonally controlled regulation of RNA activity is essential for dissecting gene networks and advancing RNA-targeted therapeutics。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 dnazyme 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-19 05:36:31"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c05725",
@@ -1144,6 +1195,61 @@
         "archived_at": "2026-12-06 17:33:31"
       },
       {
+        "id": "doi:10.1021/acs.analchem.6c06830",
+        "pmid": "43210705",
+        "doi": "10.1021/acs.analchem.6c06830",
+        "title": "Machine Learning-Assisted Membrane-Confined DNA Hierarchical Profiling of Heterogeneous Cellular Mechanics and Associated Fluidity",
+        "abstract": "Profiling both cellular mechanical forces and membrane fluidity within the same living cell can provide insights into their coupled regulation. However, existing methods measure these properties independently. Designing a single probe system with two distinct structural transitionsone for force and one for fluidityremains a key challenge. Here, we report a membrane-confined DNA hierarchical recording (MCDH) method that couples both measurements in a single cell. MCDH uses two sequential DNA reactions: force exposure unlocks a caged DNAzyme, generating the first fluorescence signal; the liberated DNAzyme then catalytically cleaves membrane-anchored substrates upon diffusive encounters, producing the second fluorescence signal. This design provides two biophysical readouts per cellintegrin-mediated mechanical force and an integrin-associated membrane-encounter readoutalong with their derived ratio. Using MCDH, we detected three breast cell lines with distinct invasive potentials. Flow cytometry further revealed a cell subpopulation with high force but low membrane encounters. Combined with a lightly supervised UMAP algorithm, these three-dimensional signatures enabled clear visual separation of the three cell lines. This method provides a powerful tool for studying how mechanical forces and membrane fluidity are coupled at the single-cell level.",
+        "authors": [
+          "Sun Y",
+          "Li X",
+          "Ye M",
+          "Li J",
+          "Li H",
+          "Chen F",
+          "Zhao Y"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-18",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06830",
+        "pdf_url": "",
+        "primary_group": "cell",
+        "cross_groups": [],
+        "scores": {
+          "cell": 6.5,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 11.5,
+        "matched_keywords": [
+          "dnazyme",
+          "t cell"
+        ],
+        "zh_subtopics": [
+          "适配体门控/DNA逻辑电路",
+          "适配体免疫/靶向蛋白降解"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合细胞组「适配体门控/DNA逻辑电路 / 适配体免疫/靶向蛋白降解」方向，命中关键技术/靶点：dnazyme、t cell。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Machine Learning-Assisted Membrane-Confined DNA Hierarchical Profiling of Heterogeneous Cellular Mechanics and Associated Fluidity》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Profiling both cellular mechanical forces and membrane fluidity within the same living cell can provide insights into their coupled regulation。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 dnazyme、t cell 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-19 05:36:31"
+      },
+      {
         "id": "doi:10.1021/acs.analchem.6c06806",
         "pmid": "43123944",
         "doi": "10.1021/acs.analchem.6c06806",
@@ -1363,6 +1469,60 @@
           "source": "rule"
         },
         "archived_at": "2026-12-18 05:44:23"
+      },
+      {
+        "id": "doi:10.64898/2026.12.17.775052",
+        "pmid": "",
+        "doi": "10.64898/2026.12.17.775052",
+        "title": "Mapping the circular RNA interactome reveals host factors that set IRES dependent protein output",
+        "abstract": "Circular RNAs (circRNAs) translated from internal ribosome entry sites (IRESes) are an emerging therapeutic modality, yet how host proteins regulate their translation is unclear. We clustered >6,000 picornaviruses 5′ UTRs and measured ribosome load for 74 natural and consensus Type I IRESes in circRNAs by polysome profiling in HEK293T and RD cells, identifying natural and synthetic IRESes that outperform the widely used CVB3 IRES by up to 2.4-fold. Aptamer-based capture of circRNAs followed by mass spectrometry revealed hundreds of shared, cell-type-specific and IRES-specific binding proteins enriched for translation factors, and identified trans factors whose binding are positively and inversely correlated with IRES strength. Knockdown experiments identified the RNA helicase DHX30 as a positive regulator and the kinase NEK7 as a negative regulator of circRNA protein output. DHX30 binds multiple IRES domains, increases protein output on most Type I, II and V IRES-circRNAs, and acts through its RNA-binding domain alone. Combining an optimized IRES with DHX30-RBD delivery and NEK7 depletion increased circRNA protein output up to 4.4-fold across different payloads, expanding the tool box of RNA binding proteins that can tune circRNA protein production.",
+        "authors": [
+          "Liao K",
+          "Saw TY",
+          "Aw AJG",
+          "Susanto TT",
+          "Zhang T",
+          "Tan WT",
+          "Ang DGG",
+          "Low KN"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-18",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.17.775052",
+        "pdf_url": "",
+        "primary_group": "cell",
+        "cross_groups": [],
+        "scores": {
+          "cell": 5.5,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 6.0,
+        "matched_keywords": [
+          "aptamer"
+        ],
+        "zh_subtopics": [
+          "适配体门控/DNA逻辑电路"
+        ],
+        "zh_reason": "【预印本】契合细胞组「适配体门控/DNA逻辑电路」方向，命中关键技术/靶点：aptamer。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《bioRxiv》的论文《Mapping the circular RNA interactome reveals host factors that set IRES dependent protein output》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Circular RNAs (circRNAs) translated from internal ribosome entry sites (IRESes) are an emerging therapeutic modality, yet how host proteins regulate their trans。",
+          "innovation": "该研究属于预印本成果，重点围绕 aptamer 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-19 05:36:31"
       },
       {
         "id": "doi:10.21203/rs.3.rs-11874736/v1",
@@ -2306,10 +2466,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.16.774716",
-        "pdf_url": "",
+        "pdf_url": "https://doi.org/10.64898/2026.12.16.774716",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -2781,6 +2941,60 @@
           "source": "ai"
         },
         "archived_at": "2026-12-17 19:14:09"
+      },
+      {
+        "id": "doi:10.64898/2026.12.18.775075",
+        "pmid": "",
+        "doi": "10.64898/2026.12.18.775075",
+        "title": "A split-luciferase platform for rapid in vivo screening of blood-brain barrier penetrating proteins",
+        "abstract": "The development of brain-targeted proteins is constrained by the lack of rapid in vivo methods for evaluating blood-brain barrier (BBB) crossing efficiency, as conventional measurements rely on terminal tissue extraction, a labor- and resource-intensive process. To address this, we engineered ACCESS (Assessing Cerebral Crossing Efficiency via Split-luciferase Signal), a bioluminescence imaging platform that employs a neuron-displayed split-luciferase reporter to non-invasively assess the brain delivery efficiency of peripherally administered, HiBiT-tagged therapeutics. Using ACCESS, we rapidly screened nanobodies targeting the human transferrin receptor (hTfR), while orthogonal biochemical quantification confirmed that the bioluminescence readout reflects genuine brain penetration. Within two weeks using a small cohort, we characterized nanobody dose-dependence, phamacokinetics and the impact of administration route, and validated anti-hTfR nanobodies as \"Trojan horse\" vehicles for delivering payloads into the brain. ACCESS thus represents an advance over conventional biochemical methods, offering a scalable strategy to streamline in vivo screening and accelerate the discovery of next-generation neurotherapeutics.",
+        "authors": [
+          "He Y",
+          "Wan Q",
+          "Zeng J",
+          "Hu D",
+          "Qin Q",
+          "Gao C",
+          "Wang H",
+          "Zhou W"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-18",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.18.775075",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 10.5,
+          "probe": 4.0,
+          "cas": 0.0
+        },
+        "total_score": 11.0,
+        "matched_keywords": [
+          "luciferase"
+        ],
+        "zh_subtopics": [
+          "从头酶与功能蛋白"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「从头酶与功能蛋白」方向，命中关键技术/靶点：luciferase。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《bioRxiv》的论文《A split-luciferase platform for rapid in vivo screening of blood-brain barrier penetrating proteins》围绕从头酶与功能蛋白方向开展研究，核心聚焦：The development of brain-targeted proteins is constrained by the lack of rapid in vivo methods for evaluating blood-brain barrier (BBB) crossing efficiency, as 。",
+          "innovation": "该研究属于预印本成果，重点围绕 luciferase 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可启发蛋白组在人工催化酶、时间分辨荧光蛋白及从头设计萤光素酶等高难度功能蛋白上的骨架与活性位点构建。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-19 05:36:31"
       },
       {
         "id": "doi:10.64898/2026.11.29.770019",
@@ -4753,6 +4967,64 @@
           "source": "ai"
         },
         "archived_at": "2026-12-17 09:55:31"
+      },
+      {
+        "id": "doi:10.1021/acsnano.6c13908",
+        "pmid": "43210314",
+        "doi": "10.1021/acsnano.6c13908",
+        "title": "A Robust Liquid-Liquid Phase Separation-Based RNA Biosensor for Rapid Metabolic Toxicity Assessment of Micro/Nanoplastics",
+        "abstract": "Micro/nanoplastics (MNPs) and their contaminant complexes pose emerging health threats, yet rapid, high-throughput tools for their toxicity evaluation remain limited. Here, we report LPSensor, a liquid-liquid phase separation (LLPS)-based RNA biosensor that enables rapid metabolite-based toxicological assessment of MNPs-associated contaminants. By engineering RNA probes into phase-separated condensates, LPSensor creates a confined and protective microenvironment that enriches analytes, accelerates aptamer recognition, and shields RNA from nuclease degradation. This design achieves 38-fold higher sensitivity and reduces assay time by 40 min compared to nonphase-separated counterparts, enabling robust detection of the metabolic toxicity biomarker S-adenosylmethionine (SAM) directly in crude cell lysates and completing MNPs toxicity evaluation in ∼3 h, far faster than conventional metabolite-based analyses requiring >17 h. Using LPSensor, we reveal that MNPs disrupt SAM metabolism and that nanoscale MNPs may amplify arsenic-induced metabolic stress through a Trojan horse effect, with the combined toxicity governed by particle size, surface polarity, and electronegativity. This platform can facilitate scalable risk assessment of complex environmental contaminants.",
+        "authors": [
+          "Zhang X",
+          "Yin X",
+          "Shi S",
+          "Zhang Y",
+          "Li Y",
+          "He Q",
+          "Zhang K",
+          "Deng R"
+        ],
+        "journal": "ACS nano",
+        "pub_date": "2026-12-18",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acsnano.6c13908",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 5.5,
+          "protein": 0.0,
+          "probe": 46.25,
+          "cas": 15.75
+        },
+        "total_score": 51.25,
+        "matched_keywords": [
+          "rna biosensor",
+          "rna probe",
+          "phase separation"
+        ],
+        "zh_subtopics": [
+          "荧光RNA结构改造",
+          "荧光RNA发现与应用",
+          "RNA相分离/无膜细胞器"
+        ],
+        "zh_reason": "【RNA成像/探针专项】【ACS / 高分子 / 权威】契合探针组「荧光RNA结构改造 / 荧光RNA发现与应用」方向，命中关键技术/靶点：rna biosensor、rna probe、phase separation。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": true,
+        "zh_summary": {
+          "what": "发表于《ACS nano》的论文《A Robust Liquid-Liquid Phase Separation-Based RNA Biosensor for Rapid Metabolic Toxicity Assessment of Micro/Nanoplastics》围绕荧光RNA结构改造方向开展研究，核心聚焦：Micro/nanoplastics (MNPs) and their contaminant complexes pose emerging health threats, yet rapid, high-throughput tools for their toxicity evaluation remain li。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 rna biosensor、rna probe、phase separation 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接为探针组提供荧光 RNA（FLAPs）与 RNA 折纸（RNA origami）晶体/电镜结构解析、生色团氢键工程、修饰核苷（m1Ψ / 2'-F）适配、分体/二聚化与血清稳定纳米器件的设计范式。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-19 05:36:31"
       },
       {
         "id": "doi:10.1021/acs.nanolett.6c03022",
@@ -8288,8 +8560,8 @@
         "title": "Zero-shot design of potent and selective MC4R agonists with biased signaling and in vivo activity",
         "abstract": "De novo protein design has enabled the generation of miniproteins targeting G protein-coupled receptors (GPCRs), but designing agonists with desired pharmacological properties remains challenging and often requires screening large miniprotein libraries or optimizing initially identified binders. Here, we introduce novocortins (NVCs), a class of de novo miniprotein agonists targeting the melanocortin 4 receptor (MC4R). Using free RFdiffusion and experimentally testing only 32 designs, we identify three agonists, of which NVC4-20 and NVC4-3 are full agonists with nanomolar potencies and no detectable activity at the other melanocortin receptors tested. Both agonists robustly activate cAMP signaling and recruit β-arrestin-2, while eliciting limited ERK and RhoA activation compared with an endogenous MC4R agonist. Cryo-EM structures of both agonists bound to MC4R closely match their design models. NVC4-3 also produces a physiological response in an obese mouse model. Our results indicate that de novo protein design can yield GPCR miniprotein agonists with favorable pharmacological profiles from a limited number of experimentally tested designs.",
         "authors": [
-          "Muratspahic E",
-          "Muratspahic E",
+          "Muratspahić E",
+          "Muratspahić E",
           "Sinha S",
           "Roy N",
           "Su C",
@@ -8846,6 +9118,66 @@
         "archived_at": "2026-12-06 17:33:31"
       },
       {
+        "id": "doi:10.1021/acs.analchem.6c06024",
+        "pmid": "43209371",
+        "doi": "10.1021/acs.analchem.6c06024",
+        "title": "Engineered Helper DNA Reprograms Cas12a for PAM-Independent DNA Recognition and Single-Nucleotide Variant Discrimination",
+        "abstract": "CRISPR/Cas12a has revolutionized molecular diagnostics, yet its application to double-stranded DNA (dsDNA) analysis remains constrained by stringent protospacer adjacent motif (PAM) requirements and inadequate single-nucleotide variant (SNV) discrimination. Herein, we present a bubble-inserted helper DNA (bhDNA)- and heat-enhanced Cas12a platform (bhHCas12a) that enables PAM-independent dsDNA recognition with single-base resolution. Upon brief heat pretreatment, engineered bhDNA promotes transient duplex destabilization and facilitates crRNA invasion, thereby enabling Cas12a activation without PAM sequences. Critically, the inserted bubble structure partitions the continuous target-recognition interface into two shorter hybridization domains, creating a localized mismatch-sensitive region that markedly enhances SNV discrimination. This activation strategy is broadly compatible with multiple Cas12a orthologs and diverse dsDNA targets. Using bhHCas12a, HPV16 and HPV18 were detected with attomolar sensitivity, and HPV18-positive cervical cancer cells were readily distinguished from HPV18-negative cell lines. Furthermore, the platform identified EGFR T790M mutant alleles at frequencies as low as 0.07% and accurately differentiated T790M-positive lung cancer serum samples from mutation-negative controls, achieving performance comparable to Sanger sequencing while requiring a simpler and faster workflow. This work establishes a general strategy for reprogramming Cas12a target recognition, simultaneously expanding target accessibility and enhancing sequence selectivity for precision molecular diagnostics.",
+        "authors": [
+          "Tang Z",
+          "Wang C",
+          "Pei J",
+          "Song ZL",
+          "Luo X"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-18",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06024",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 85.0
+        },
+        "total_score": 90.0,
+        "matched_keywords": [
+          "pam-independent",
+          "cas12a",
+          "cas12",
+          "molecular diagnostics",
+          "crrna",
+          "pam",
+          "diagnostics",
+          "crispr"
+        ],
+        "zh_subtopics": [
+          "Cas功能改造/检测工程",
+          "生物分析/生物检测",
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程 / 生物分析/生物检测」方向，命中关键技术/靶点：pam-independent、cas12a、cas12、molecular diagnostics。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Engineered Helper DNA Reprograms Cas12a for PAM-Independent DNA Recognition and Single-Nucleotide Variant Discrimination》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：CRISPR/Cas12a has revolutionized molecular diagnostics, yet its application to double-stranded DNA (dsDNA) analysis remains constrained by stringent protospacer。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 pam-independent、cas12a、cas12、molecular diagnostics、crrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-19 05:36:31"
+      },
+      {
         "id": "doi:10.1021/acs.analchem.6c07896",
         "pmid": "43180954",
         "doi": "10.1021/acs.analchem.6c07896",
@@ -9340,7 +9672,8 @@
         "journal": "Nucleic acids research",
         "pub_date": "2026-12-15",
         "pub_types": [
-          "journal article"
+          "journal article",
+          "research support, non-u.s. gov't"
         ],
         "oa_type": "",
         "source": "PubMed",
@@ -9402,7 +9735,9 @@
         "journal": "Nucleic acids research",
         "pub_date": "2026-12-15",
         "pub_types": [
-          "journal article"
+          "journal article",
+          "research support, non-u.s. gov't",
+          "research support, n.i.h., extramural"
         ],
         "oa_type": "",
         "source": "PubMed",
@@ -9893,6 +10228,117 @@
           "source": "ai"
         },
         "archived_at": "2026-12-15 09:51:07"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c05370",
+        "pmid": "43210717",
+        "doi": "10.1021/acs.analchem.6c05370",
+        "title": "Single-step Polydisperse Emulsion Digital CRISPR Assay for Ultrasensitive and Rapid Quantification of Extracellular Vesicle MicroRNAs",
+        "abstract": "Extracellular vesicle (EV)-associated microRNAs (miRNAs) are promising liquid biopsy biomarkers for cancer diagnosis and monitoring, but their accurate quantification remains challenging because of low abundance, complex sample preparation requirements, and reliance on reverse transcription and specialized instrumentation. Here, we report Single-step Polydisperse Emulsification-Expedited Digital EXTRA-CRISPR (SPEEDX-CRISPR), a microfluidics-free digital CRISPR platform for ultrasensitive quantification of EV miRNAs in a rapid, simple and low-cost workflow. SPEEDX-CRISPR combines one-pot exponential CRISPR amplification with simple vortex-driven emulsification to enable digital detection of single miRNA molecules in picoliter droplets without reverse transcription or preamplification. Assisted by deep learning-based image analysis, the platform achieves ∼4 attomolar theoretical limit of detection, representing more than 800-fold improvement over bulk assays and an analytical performance comparable to commercial reverse transcription droplet digital PCR. We further integrate SPEEDX-CRISPR with streamlined EV isolation and thermolysis-based sample processing to establish a broadly accessible workflow for direct EV miRNA analysis from biological and clinical samples. Using breast cancer-associated miR-17 and miR-21 as model targets, the workflow accurately quantified EV miRNAs from seven human cell lines and exhibited excellent agreement with quantitative reverse transcription PCR. Application to clinical plasma samples revealed significantly elevated EV miR-17 and miR-21 levels in breast cancer patients compared with healthy controls, yielding an area under the receiver operating characteristic curve of 0.91 when combined. This integrated SPEEDX-CRISPR workflow enables ultrasensitive, accurate, and rapid EV miRNA analysis with minimal sample preparation and instrument requirements, providing a promising platform for EV research, liquid biopsy of cancer, and broader nucleic acid diagnostics.",
+        "authors": [
+          "Tian Z",
+          "Deng Y",
+          "Zeng Y"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-18",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c05370",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 25.75
+        },
+        "total_score": 30.75,
+        "matched_keywords": [
+          "one-pot",
+          "liquid biopsy",
+          "diagnostics",
+          "microfluidic",
+          "microrna",
+          "crispr"
+        ],
+        "zh_subtopics": [
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物分析/生物检测」方向，命中关键技术/靶点：one-pot、liquid biopsy、diagnostics、microfluidic。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Single-step Polydisperse Emulsion Digital CRISPR Assay for Ultrasensitive and Rapid Quantification of Extracellular Vesicle MicroRNAs》围绕生物分析/生物检测方向开展研究，核心聚焦：Extracellular vesicle (EV)-associated microRNAs (miRNAs) are promising liquid biopsy biomarkers for cancer diagnosis and monitoring, but their accurate quantifi。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 one-pot、liquid biopsy、diagnostics、microfluidic、microrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-19 05:36:31"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c05676",
+        "pmid": "43209290",
+        "doi": "10.1021/acs.analchem.6c05676",
+        "title": "An Acoustic Mass Transport-Enhanced IGZO-TFT Biosensor Array for Improved Detection of Low-Concentration Proteins",
+        "abstract": "Transistor-based biosensors have been widely applied in the detection of multiple biomarkers, owing to their advantages of high sensitivity, low sample volume requirements, and fully electrical readout. To address the limitation in target-receptor binding efficiency induced by the Brownian motion of free molecules during low-concentration sample detection, this work proposes an amorphous indium-gallium-zinc oxide (IGZO) thin-film transistor (TFT)-based biosensor array integrated with acoustically enhanced mass transport. Utilizing bulk acoustic wave (BAW)-based microfluidic technology, controllable vortex disturbances are generated to enrich target protein molecules at the sensing region. Meanwhile, the induced acoustic streaming disrupts the random Brownian motion of the protein molecule, significantly enhancing mass transport toward the sensing layer and thereby improving the receptor-target binding efficiency. Furthermore, redundant testing with multiple sensing units was employed to reduce random deviation. Experimental results demonstrate that the integrated biosensor achieves ultrahigh detection sensitivity. For the detection of CA125-protein samples with concentrations of 10-14 g/mL and 10-16 g/mL, the responses increased from 34.73% and 9.57% to 90.35% and 79.10%, respectively, representing 2.60-fold and 8.27-fold improvements. Additionally, the integrated sensor could detect CA125-protein samples at concentrations as low as 10-18 g/mL, highlighting the potential of the proposed method for ultrasensitive biomarker detection. Finally, the practical applicability of the integrated sensor for low-concentration CA125-protein detection was validated using clinical serum samples.",
+        "authors": [
+          "Zhou Y",
+          "Ao X",
+          "Feng T",
+          "Liu R",
+          "Li Y",
+          "Yang X",
+          "Xu X",
+          "Liang S"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-18",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c05676",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 22.25
+        },
+        "total_score": 27.25,
+        "matched_keywords": [
+          "biosensor",
+          "biomarker detection",
+          "microfluidic"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：biosensor、biomarker detection、microfluidic。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《An Acoustic Mass Transport-Enhanced IGZO-TFT Biosensor Array for Improved Detection of Low-Concentration Proteins》围绕生物传感/生物传感器方向开展研究，核心聚焦：Transistor-based biosensors have been widely applied in the detection of multiple biomarkers, owing to their advantages of high sensitivity, low sample volume r。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor、biomarker detection、microfluidic 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-19 05:36:31"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c06371",
@@ -11207,6 +11653,59 @@
           "source": "rule"
         },
         "archived_at": "2026-12-18 05:44:23"
+      },
+      {
+        "id": "doi:10.1002/adma.76187",
+        "pmid": "43207135",
+        "doi": "10.1002/adma.76187",
+        "title": "A Smart Suture Platform for Therapy and In Situ Monitoring of Wound Healing",
+        "abstract": "Effective tissue injury management is essential for clinical recovery, yet conventional sutures offer limited anti-inflammatory action, unpredictable wound regeneration, and no real-time healing feedback. Here, we present an integrated electroceutical system, termed the synergistic monitoring, activation, regeneration, and therapy (SMART) Suture system. It comprises a body-motion-powered fabric, a multifunctional electroceutical suture (EC-suture) for wound closure and electrically triggered drug delivery, and a wireless biosensing interface. Pulsed direct current generated by the fabric drives electrical stimulation and anti-inflammatory drug release through the EC-suture, thereby promoting tissue regeneration. The EC-suture also serves as an implanted myoelectric sensing interface, which, when connected to the wireless biosensing interface, enables real-time, in situ electromyographic (EMG) monitoring of local muscle activity. In vivo experiments demonstrate markedly improved healing of full-thickness skin and deep muscle wounds. This integrated theranostic platform shifts wound management from passive closure to active, monitored regeneration, offering a new strategy for intelligent tissue recovery.",
+        "authors": [
+          "Peng X",
+          "Hu Q",
+          "Lyu T",
+          "Wei C",
+          "Li L",
+          "Dong K",
+          "Zhang Y"
+        ],
+        "journal": "Advanced materials (Deerfield Beach, Fla.)",
+        "pub_date": "2026-12-17",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/adma.76187",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 9.5,
+        "matched_keywords": [
+          "biosensing"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensing。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Advanced materials (Deerfield Beach, Fla.)》的论文《A Smart Suture Platform for Therapy and In Situ Monitoring of Wound Healing》围绕生物传感/生物传感器方向开展研究，核心聚焦：Effective tissue injury management is essential for clinical recovery, yet conventional sutures offer limited anti-inflammatory action, unpredictable wound rege。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-19 05:36:31"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c03596",
