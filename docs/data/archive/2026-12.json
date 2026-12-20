@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-19",
-    "updated_at": "2026-12-19 05:36:31",
-    "total_selected": 229,
+    "window_end": "2026-12-20",
+    "updated_at": "2026-12-20 05:29:01",
+    "total_selected": 234,
     "counts": {
       "cell": 26,
-      "protein": 33,
-      "probe": 67,
-      "cas": 103
+      "protein": 35,
+      "probe": 68,
+      "cas": 105
     }
   },
   "subgroups": {
@@ -2469,7 +2469,7 @@
         "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.16.774716",
-        "pdf_url": "https://doi.org/10.64898/2026.12.16.774716",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/17/2026.12.16.774716.full.pdf",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -2500,6 +2500,57 @@
           "source": "rule"
         },
         "archived_at": "2026-12-18 05:44:23"
+      },
+      {
+        "id": "doi:10.64898/2026.12.12.769985",
+        "pmid": "",
+        "doi": "10.64898/2026.12.12.769985",
+        "title": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
+        "abstract": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ ≥ 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ ≥ 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic's Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling.",
+        "authors": [
+          "Xu S",
+          "Chen X"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-18",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.12.769985",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 17.75,
+          "probe": 0.0,
+          "cas": 15.75
+        },
+        "total_score": 18.25,
+        "matched_keywords": [
+          "protein design",
+          "molecular dynamics"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：protein design、molecular dynamics；同时交叉关联Cas 组。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《bioRxiv》的论文《IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence re。",
+          "innovation": "该研究属于预印本成果，重点围绕 protein design、molecular dynamics 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-20 05:29:01"
       },
       {
         "id": "doi:10.64898/2026.11.26.769080",
@@ -3043,6 +3094,61 @@
           "source": "ai"
         },
         "archived_at": "2026-12-11 09:40:20"
+      },
+      {
+        "id": "doi:10.64898/2026.12.18.774847",
+        "pmid": "",
+        "doi": "10.64898/2026.12.18.774847",
+        "title": "Zero-parameter protein binding energetics from dynamics with SOLARIS",
+        "abstract": "Deep-learning models resolve complex structures and generate de novo binder backbones, yet leave binding free-energy changes (ΔΔG) and solvent pose persistence unresolved. [1-3] Data-driven scores shrink strong hot spots or conflate monomer stability and conservation with binding, whereas physical methods split between costly alchemical sampling and uncalibrated endpoints. Here we introduce SOLARIS, a zero-parameter physical framework extracting calibrated single- and multi-site ΔΔG landscapes from one short wild-type explicit-solvent ensemble. Dipolar-ionic screening and pre-exponential scaling of electrostatic and Lennard-Jones energies by water's inverse optical dielectric constant calibrate all residue types, while joint truncation captures non-additive coupling. Across 544 substitutions in 41 soluble and membrane complexes, SOLARIS lowers error across all eight residue classes, outperforms parameter-trained models without shrinkage bias and preserves energetic signs. It outperforms AMBER thermodynamic integration at 55.6-fold lower logged GPU cost, matches 10- and 100-ns FEP+ with 137- to 1,368-fold less molecular dynamics sampling, and resolves 209 multi-site combinations. Across eight whole-domain scans and six de novo miniproteins, SOLARIS separates binding from monomer stability, pinpoints germinal-centre-enriched antibody affinity gains and protects exposed hydrophobic anchors. Paired with trajectory pose stability across 92 AlphaFold 3-filtered designs, it nearly doubles binder hit rates across five held-out targets. Pre-exponential continuum calibration of short reference ensembles thus bridges generative design and quantitative thermodynamics for rapid mutational triage.",
+        "authors": [
+          "Wei Xia",
+          "Yuzhi Xu",
+          "Fanyu Zhao",
+          "Zhenjia Gan",
+          "Xue Wu",
+          "Xintai Zhang",
+          "Yingfeng Zhang",
+          "John Z. H. Zhang"
+        ],
+        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "pub_date": "2026-12-18",
+        "pub_types": [],
+        "oa_type": "preprint",
+        "source": "OpenAlex",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.18.774847",
+        "pdf_url": "https://doi.org/10.64898/2026.12.18.774847",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 10.2,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 10.7,
+        "matched_keywords": [
+          "alphafold",
+          "binder",
+          "molecular dynamics",
+          "generative"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：alphafold、binder、molecular dynamics、generative。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《bioRxiv (Cold Spring Harbor Laboratory)》的论文《Zero-parameter protein binding energetics from dynamics with SOLARIS》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Deep-learning models resolve complex structures and generate de novo binder backbones, yet leave binding free-energy changes (ΔΔG) and solvent pose persistence 。",
+          "innovation": "该研究属于预印本成果，重点围绕 alphafold、binder、molecular dynamics、generative 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-20 05:29:01"
       },
       {
         "id": "doi:10.64898/2026.11.28.769932",
@@ -3602,29 +3708,27 @@
         "archived_at": "2026-12-17 09:55:31"
       },
       {
-        "id": "doi:10.1002/anie-26-25279",
-        "pmid": "43182715",
-        "doi": "10.1002/anie-26-25279",
+        "id": "doi:10.1002/ange-26-25279",
+        "pmid": "",
+        "doi": "10.1002/ange-26-25279",
         "title": "Locate the Glycan Attachment Site of Native GlycoRNA on Live Cells by Cascade FRET Imaging",
         "abstract": "Recent studies have revealed the glycan-RNA linkage structure of glycoRNAs, while the location of the glycan attachment site of native glycoRNA is an urgent issue to be revealed. This study designs a cascade FRET (cFRET) imaging system, which utilizes cascade fluorescence energy transfer from donor to relayor and then to acceptor. The cFRET system respectively labels the fucose within N-glycan with cyanine 5 as the fluorescence acceptor, the glycan-RNA linkage structure 3-(3-amino-3-carboxypropyl) uridine with Rhodamine X as the fluorescence acceptor relayor, and a series of DNA probes complementary to the target RNA with 5-carboxyfluorescein at different sites as the donor. After sequential labeling on live cells, the DNA probe with the donor labeled closest to the glycan attachment site of the target glycoRNA exhibits the shortest spatial distance to the relayor, which can initiate the strongest cFRET signal from donor to relayor and then to acceptor, thus accurately locating the glycan attachment site of the target glycoRNA. The cFRET system is successfully applied to locate the native glycan attachment sites of glycoRNA on different live cells and tissues and reveal their difference between normal and malignant tissues, which promotes the research on the function and mechanism of glycoRNAs.",
         "authors": [
-          "Ren Y",
-          "Liang M",
-          "Xiao B",
-          "Geng C",
-          "Zhou J",
-          "Chen Y",
-          "Ju H"
+          "Yi Ren",
+          "Mengke Liang",
+          "肖冰",
+          "Chengyao Geng",
+          "Jun Zhou",
+          "Yunlong Chen",
+          "Huangxian Ju"
         ],
-        "journal": "Angewandte Chemie (International ed. in English)",
+        "journal": "Angewandte Chemie",
         "pub_date": "2026-12-14",
-        "pub_types": [
-          "journal article"
-        ],
+        "pub_types": [],
         "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "source": "OpenAlex",
         "is_preprint": false,
-        "url": "https://doi.org/10.1002/anie-26-25279",
+        "url": "https://doi.org/10.1002/ange-26-25279",
         "pdf_url": "",
         "primary_group": "probe",
         "cross_groups": [],
@@ -4257,6 +4361,60 @@
           "source": "ai"
         },
         "archived_at": "2026-12-17 09:55:31"
+      },
+      {
+        "id": "doi:10.1038/s41467-026-79525-2",
+        "pmid": "43212300",
+        "doi": "10.1038/s41467-026-79525-2",
+        "title": "Dynamic chlorine vacancies enable X-ray-specific afterglow",
+        "abstract": "Afterglow luminescence in inorganic materials is conventionally attributed to pre-existing static defects that trap and gradually release charge carriers. However, the observation of afterglow activated only by specific types of excitation sources, such as X-ray-specific afterglow in certain phosphors, highlights an opportunity to move beyond this static trap model. Here we show that Bi3+ doped Cs2ZrCl6 crystals exhibit afterglow exclusively under X-ray excitation, with no such effect under ultraviolet illumination. We demonstrate that this behavior arises from the in-situ generation and self-healing of metastable chlorine vacancies (VCl) specifically driven by X-ray irradiation, directly correlating with afterglow kinetics. Advancing beyond previous vague attributions to Frenkel defects, our multimodal evidence unambiguously pinpoints VCl as the operative defect species. This discovery challenges the paradigm that afterglow requires static pre-existing traps, establishing a dynamic mechanism where metastable defects are created by the probing radiation and gradually disappear when radiation is removed. We further manipulate the afterglow kinetic through Sn4+ induced modulation of vacancy formation energy, extending the afterglow duration to multiple hours while maintaining a high light yield of 55670 photons MeV-1 and a low detection limit of 30.81 nGyair s-1. Finally, we integrate these crystals into a flexible PDMS composite film for X-ray imaging, achieving a high spatial resolution of 23.6 lp mm-1 that enables high-fidelity imaging of curved objects via time-resolved readout. Our findings open an avenue for designing smart scintillators with programmable, radiation-specific responses, with implications for flexible radiography and beyond.",
+        "authors": [
+          "Liu H",
+          "Shang Y",
+          "Zhao Q",
+          "Li D",
+          "Gao P",
+          "Hao S",
+          "Zhou J",
+          "Yang C"
+        ],
+        "journal": "Nature communications",
+        "pub_date": "2026-11-13",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41467-026-79525-2",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 15.75,
+          "cas": 0.0
+        },
+        "total_score": 25.75,
+        "matched_keywords": [
+          "afterglow"
+        ],
+        "zh_subtopics": [
+          "生物/化学发光与余辉成像"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「生物/化学发光与余辉成像」方向，命中关键技术/靶点：afterglow。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature communications》的论文《Dynamic chlorine vacancies enable X-ray-specific afterglow》围绕生物/化学发光与余辉成像方向开展研究，核心聚焦：Afterglow luminescence in inorganic materials is conventionally attributed to pre-existing static defects that trap and gradually release charge carriers。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 afterglow 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可启发探针组开发高信噪比化学发光、余辉纳米探针及新型萤光素底物，推动活体深层组织与多模态成像应用。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-20 05:29:01"
       },
       {
         "id": "doi:10.1038/s41592-026-03358-6",
@@ -7276,6 +7434,64 @@
         "archived_at": "2026-12-11 09:40:20"
       },
       {
+        "id": "doi:10.1038/s41563-026-02833-x",
+        "pmid": "43212297",
+        "doi": "10.1038/s41563-026-02833-x",
+        "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor",
+        "abstract": "Refractive-index sensing and fingerprint spectroscopy have enabled label-free, non-destructive and real-time biodetection. However, both approaches face inherent challenges: refractive-index sensing lacks the specificity and subtlety to discriminate similar analytes in trace-level detection, while fingerprint-based identification largely relies on prior knowledge of spectra and struggles with complex multi-component samples. Exosomes, nanoscale extracellular vesicles that serve as critical biomarkers for early cancer detection, exemplify a class of analytes that still remains challenging under the above optical methods. Here we introduce a biosensing strategy that integrates two-dimensional spray-coated MXene nanosheets with a non-Hermitian platform. We successfully distinguish exosomes derived from human gastric carcinoma and gastric epithelial cells-which exhibit nearly identical optical characteristics-achieving a limit of detection of 103 particles per millilitre, while also highlighting the translational potential of this strategy for clinical application. Our sensitive non-Hermitian biosensor and flexible spray-coated testing strategy demonstrate broad applicability in on-chip diagnostics, quantum-material-based sensors and hybrid optoelectronic systems.",
+        "authors": [
+          "Meng Z",
+          "Lou J",
+          "Yang Y",
+          "Wei H",
+          "Zhao W",
+          "Zhan H",
+          "Min L",
+          "Huang Y"
+        ],
+        "journal": "Nature materials",
+        "pub_date": "2026-12-18",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41563-026-02833-x",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 27.25
+        },
+        "total_score": 37.25,
+        "matched_keywords": [
+          "biosensor",
+          "biosensing",
+          "biodetection",
+          "diagnostics"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：biosensor、biosensing、biodetection、diagnostics。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature materials》的论文《Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor》围绕生物传感/生物传感器方向开展研究，核心聚焦：Refractive-index sensing and fingerprint spectroscopy have enabled label-free, non-destructive and real-time biodetection。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 biosensor、biosensing、biodetection、diagnostics 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-20 05:29:01"
+      },
+      {
         "id": "doi:10.1038/s41592-026-03365-7",
         "pmid": "43149757",
         "doi": "10.1038/s41592-026-03365-7",
@@ -8754,6 +8970,66 @@
           "source": "ai"
         },
         "archived_at": "2026-12-11 09:40:20"
+      },
+      {
+        "id": "doi:10.64898/2026.12.16.774607",
+        "pmid": "",
+        "doi": "10.64898/2026.12.16.774607",
+        "title": "Unveiling molecular recognition mechanisms in de novo designed beta-barrels",
+        "abstract": "Natural and engineered peptide-binding proteins typically recognize their ligands through solvent-exposed interfaces. Here, we computationally designed soluble β-barrels that encapsulate α-helical, extended and β-hairpin peptide motifs within their structural core. Crystallographic characterization confirmed the designed architectures. Upon removal of the internal peptide motifs, the resulting apo barrels retained substantial secondary structure and specifically recognized their cognate peptides in trans. Detailed biophysical characterization revealed that peptide recognition by a conformationally heterogeneous apo barrel proceeds through the formation of a peptide-bound intermediate, followed by hour-scale conformational maturation into a highly stable complex. Encapsulation-mediated recognition was further exploited to drive transcriptional activation in mammalian cells and engineer a tripartite assembly system enabling concentration-dependent proximity induction through short peptide tags. Together, these findings establish peptide encapsulation as a designable mode of molecular recognition and demonstrate how coupling ligand binding to conformational ordering can enable programmable protein interactions.",
+        "authors": [
+          "Ekaterina Pyatova",
+          "Luciano Andres Abriata",
+          "Stephen M. Buckley",
+          "Kelvin Lau",
+          "Bruno E. Correia"
+        ],
+        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "pub_date": "2026-12-18",
+        "pub_types": [],
+        "oa_type": "preprint",
+        "source": "OpenAlex+OpenAlex(学者追踪)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.16.774607",
+        "pdf_url": "https://doi.org/10.64898/2026.12.16.774607",
+        "tracked_scholar": {
+          "name_zh": "Bruno Correia",
+          "name_en": "Bruno Correia",
+          "institution": "洛桑联邦理工",
+          "line": "A线",
+          "role": "通讯/末作"
+        },
+        "force_group": "cas",
+        "primary_group": "cas",
+        "cross_groups": [
+          "protein"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 3.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 20.5,
+        "matched_keywords": [
+          "ligand binding"
+        ],
+        "zh_subtopics": [
+          "蛋白设计·A线",
+          "Cas 组核心相关"
+        ],
+        "zh_reason": "【预印本】命中 Cas 组追踪学者 Bruno Correia（洛桑联邦理工·A线·通讯/末作），方向契合「蛋白设计·A线 / Cas 组核心相关」。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《bioRxiv (Cold Spring Harbor Laboratory)》的论文《Unveiling molecular recognition mechanisms in de novo designed beta-barrels》围绕蛋白设计·A线方向开展研究，核心聚焦：Natural and engineered peptide-binding proteins typically recognize their ligands through solvent-exposed interfaces。",
+          "innovation": "该研究属于预印本成果，重点围绕 ligand binding 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-20 05:29:01"
       },
       {
         "id": "doi:10.21203/rs.3.rs-10964182/v1",

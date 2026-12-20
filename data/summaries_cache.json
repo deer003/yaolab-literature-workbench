@@ -1912,5 +1912,41 @@
     "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
     "source": "rule"
+  },
+  "doi:10.64898/2026.12.12.769985": {
+    "what": "发表于《bioRxiv》的论文《IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence re。",
+    "innovation": "该研究属于预印本成果，重点围绕 protein design、molecular dynamics 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.18.774847": {
+    "what": "发表于《bioRxiv (Cold Spring Harbor Laboratory)》的论文《Zero-parameter protein binding energetics from dynamics with SOLARIS》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Deep-learning models resolve complex structures and generate de novo binder backbones, yet leave binding free-energy changes (ΔΔG) and solvent pose persistence 。",
+    "innovation": "该研究属于预印本成果，重点围绕 alphafold、binder、molecular dynamics、generative 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.1002/ange-26-25279": {
+    "what": "发表于《Angewandte Chemie》的论文《Locate the Glycan Attachment Site of Native GlycoRNA on Live Cells by Cascade FRET Imaging》围绕荧光RNA结构改造方向开展研究，核心聚焦：Recent studies have revealed the glycan-RNA linkage structure of glycoRNAs, while the location of the glycan attachment site of native glycoRNA is an urgent iss。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 glycorna、rhodamine 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接为探针组提供荧光 RNA（FLAPs）与 RNA 折纸（RNA origami）晶体/电镜结构解析、生色团氢键工程、修饰核苷（m1Ψ / 2'-F）适配、分体/二聚化与血清稳定纳米器件的设计范式。",
+    "source": "rule"
+  },
+  "doi:10.1038/s41467-026-79525-2": {
+    "what": "发表于《Nature communications》的论文《Dynamic chlorine vacancies enable X-ray-specific afterglow》围绕生物/化学发光与余辉成像方向开展研究，核心聚焦：Afterglow luminescence in inorganic materials is conventionally attributed to pre-existing static defects that trap and gradually release charge carriers。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 afterglow 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可启发探针组开发高信噪比化学发光、余辉纳米探针及新型萤光素底物，推动活体深层组织与多模态成像应用。",
+    "source": "rule"
+  },
+  "doi:10.1038/s41563-026-02833-x": {
+    "what": "发表于《Nature materials》的论文《Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor》围绕生物传感/生物传感器方向开展研究，核心聚焦：Refractive-index sensing and fingerprint spectroscopy have enabled label-free, non-destructive and real-time biodetection。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 biosensor、biosensing、biodetection、diagnostics 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.16.774607": {
+    "what": "发表于《bioRxiv (Cold Spring Harbor Laboratory)》的论文《Unveiling molecular recognition mechanisms in de novo designed beta-barrels》围绕蛋白设计·A线方向开展研究，核心聚焦：Natural and engineered peptide-binding proteins typically recognize their ligands through solvent-exposed interfaces。",
+    "innovation": "该研究属于预印本成果，重点围绕 ligand binding 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }
