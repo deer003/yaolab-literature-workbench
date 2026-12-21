@@ -3,11 +3,11 @@ window.__YAOLAB_PAPERS__ = {
   "meta": {
     "lab": "YAO LAB",
     "title": "YAO LAB 文献情报工作台",
-    "updated_at": "2026-12-20 05:29:01",
-    "window_start": "2026-12-13",
-    "window_end": "2026-12-20",
-    "total_raw": 237,
-    "total_unique": 188,
+    "updated_at": "2026-12-21 06:01:35",
+    "window_start": "2026-12-14",
+    "window_end": "2026-12-21",
+    "total_raw": 242,
+    "total_unique": 193,
     "total_selected": 58,
     "counts": {
       "cell": 9,
@@ -172,58 +172,57 @@ window.__YAOLAB_PAPERS__ = {
   "papers": {
     "cell": [
       {
-        "id": "doi:10.1016/j.molcel.2026.09.037",
-        "pmid": "42901161",
-        "doi": "10.1016/j.molcel.2026.09.037",
-        "title": "Regulatable in vivo gene expression via adaptamers",
-        "abstract": "Precise, reversible control of transgene expression is essential for safe and durable gene therapy, yet current inducible systems remain difficult to translate in vivo due to large size, limited induction duration, and dependence on immunogenic regulators. Here, we present the adaptamer (adenosine deaminases acting on RNA [ADAR]-modulatable aptamer), a compact (<120 base pair) RNA switch that couples FDA-approved small-molecule-responsive aptamers with endogenous ADAR-mediated RNA editing to regulate expression. Ligand binding stabilizes a double-stranded RNA structure that recruits ADAR to convert a stop codon into a sense codon, restoring downstream protein translation. This cleavage-free, post-transcriptional mechanism enables precise, small-molecule-dependent modulation without exogenous protein machinery. We demonstrate that adaptamers are highly functional across multiple cell lines, including human T cells. In mice, adeno-associated virus (AAV)-delivered adaptamer-controlled FGF21 expression induced metabolic remodeling, reversing obesity and hepatic steatosis. This minimal, programmable system offers a clinically compatible approach for tunable genetic medicines and safe deployment of pleiotropic and dose-limited proteins.",
+        "id": "doi:10.1038/s41467-026-81217-w",
+        "pmid": "",
+        "doi": "10.1038/s41467-026-81217-w",
+        "title": "A DNA-based autoinhibitory switch enables conditional receptor agonism",
+        "abstract": "Natural signaling systems use autoinhibition–derepression mechanisms to couple molecular inputs to protein activity, yet extending this logic to extracellular receptor agonists remains challenging. Here we show a DNA-enabled Allosteric Receptor-targeting Switch (DARS) that gates receptor activity at the cell surface using the principle. A DNA aptamer agonist is held inactive by a regulator strand, and sequence-specific strand displacement by a nucleic-acid input restores receptor-binding activity. Tuning hybridization energetics at the Effector–Regulator and Sensor–Input interfaces enables predictable control over activation thresholds, kinetics, and dynamic range. Using cellular mesenchymal–epithelial transition factor (c-Met) and fibroblast growth factor receptor 1 (FGFR1) as model receptors, we demonstrate input-dependent phosphorylation, orthogonal pathway control, AND-gated logic, and temporal control of signaling in living cells. Reconfigured to sense liver injury-associated microRNA-122, DARS enables liver-predominant c-Met activation and promotes tissue repair in acetaminophen-induced acute liver injury. Our work establishes a modular strategy for biomarker-gated receptor activation.",
         "authors": [
-          "Bryant J",
-          "Herron L",
-          "Doctor Y",
-          "McRae F",
-          "Wang J",
-          "Hirsch T",
-          "Portell A",
-          "Kumar S"
+          "Meixia Wang",
+          "Fang He",
+          "Yangbing Li",
+          "Pengfei Liu",
+          "Jun Zhu",
+          "Yao Hong",
+          "Zhou Nie",
+          "Hong‐Hui Wang"
         ],
-        "journal": "Molecular cell",
-        "pub_date": "2026-10-20",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
+        "journal": "Nature Communications",
+        "pub_date": "2026-12-19",
+        "pub_types": [],
+        "oa_type": "article",
+        "source": "OpenAlex",
         "is_preprint": false,
-        "url": "https://doi.org/10.1016/j.molcel.2026.09.037",
-        "pdf_url": "",
+        "url": "https://doi.org/10.1038/s41467-026-81217-w",
+        "pdf_url": "https://www.nature.com/articles/s41467-026-81217-w_reference.pdf",
         "primary_group": "cell",
         "cross_groups": [],
         "scores": {
-          "cell": 21.25,
-          "protein": 3.0,
+          "cell": 17.0,
+          "protein": 2.5,
           "probe": 0.0,
-          "cas": 0.0
+          "cas": 5.0
         },
-        "total_score": 31.25,
+        "total_score": 27.0,
         "matched_keywords": [
           "aptamer",
-          "t cell"
+          "strand displacement",
+          "cell surface",
+          "receptor"
         ],
         "zh_subtopics": [
-          "适配体门控/DNA逻辑电路",
-          "适配体免疫/靶向蛋白降解"
+          "适配体门控/DNA逻辑电路"
         ],
-        "zh_reason": "【CNS / JACS / Angew】契合细胞组「适配体门控/DNA逻辑电路 / 适配体免疫/靶向蛋白降解」方向，命中关键技术/靶点：aptamer、t cell。",
+        "zh_reason": "【CNS / JACS / Angew】契合细胞组「适配体门控/DNA逻辑电路」方向，命中关键技术/靶点：aptamer、strand displacement、cell surface、receptor。",
         "journal_tier": "S",
         "journal_priority": 4,
         "journal_tier_label": "CNS / JACS / Angew",
         "rna_probe_focus": false,
         "zh_summary": {
-          "what": "针对体内基因治疗调控元件过大及具免疫原性的问题，作者开发了<120 bp的adaptamer RNA开关。在人T细胞等多种细胞中验证有效，且AAV递送调控FGF21表达可诱导小鼠代谢重塑，逆转肥胖与脂肪肝。",
-          "innovation": "该开关将FDA批准的小分子响应适配体与内源ADAR介导的RNA编辑偶联，利用配体稳定双链构象触发终止密码子向有义密码子的精准转换。该机制无需外源蛋白机器且不涉及RNA切割，在转录后水平实现紧凑、可编程、可逆的体内基因调控。",
-          "help": "对细胞组/王洪辉方向具有直接启发：adaptamer展示了适配体与内源RNA编辑酶偶联实现无外源蛋白调控的紧凑电路设计思路，可为课题组构建细胞内低免疫原性、可逆响应的适配体门控基因开关及靶向调控元件提供重要分子模板。",
-          "source": "ai"
+          "what": "发表于《Nature Communications》的论文《A DNA-based autoinhibitory switch enables conditional receptor agonism》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Natural signaling systems use autoinhibition–derepression mechanisms to couple molecular inputs to protein activity, yet extending this logic to extracellular r。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 aptamer、strand displacement、cell surface、receptor 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
         }
       },
       {
@@ -820,8 +819,9 @@ window.__YAOLAB_PAPERS__ = {
         "title": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
         "abstract": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ ≥ 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ ≥ 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic's Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling.",
         "authors": [
-          "Xu S",
-          "Chen X"
+          "IterMIX Labs Team",
+          "Shihao Xu",
+          "Xindong Chen"
         ],
         "journal": "bioRxiv",
         "pub_date": "2026-12-18",
@@ -829,10 +829,10 @@ window.__YAOLAB_PAPERS__ = {
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.12.769985",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.12.769985.full.pdf",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -1105,7 +1105,7 @@ window.__YAOLAB_PAPERS__ = {
         "source": "OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.18.774847",
-        "pdf_url": "https://doi.org/10.64898/2026.12.18.774847",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.18.774847.full.pdf",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -2298,6 +2298,54 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
+        "id": "doi:10.1002/anie.2818500",
+        "pmid": "43217780",
+        "doi": "10.1002/anie.2818500",
+        "title": "Magnetic Ultra-High-Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)",
+        "abstract": "Directed evolution has been constrained by complex screening hardware and labor-intensive workflows. Here, we report a magnetic ultrahigh-throughput screening (uHTS) platform that enables genuine test tube screening using His6-tagged peptide-functionalized iron oxide nanoparticles (SPIONs) and Fe3 +-deposited E. coli cells to establish a phenotype-genotype linkage, thereby decoupling uHTS from specialized instrumentation and democratizing directed evolution. The platform enables parallel screening with a throughput exceeding 107 events s-1 via simple magnetic separation. Using galactose oxidase as a model, we identified variants with up to a 26-fold increase in catalytic efficiency. Extensions to D-amino acid oxidase and alcohol oxidase yielded variants with 3.5- and 26-fold improvements over their respective parental enzymes after a single round of screening. By converting enzymatic activity into a magnetically capturable property, this strategy provides a simple and scalable alternative to conventional uHTS platforms, enabling rapid engineering of H2O2-generating enzymes.",
+        "authors": [
+          "Feng L",
+          "Mao M",
+          "Schwaneberg U"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-20",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.2818500",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 19.25
+        },
+        "total_score": 29.25,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Magnetic Ultra-High-Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Directed evolution has been constrained by complex screening hardware and labor-intensive workflows。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        }
+      },
+      {
         "id": "doi:10.1038/s41467-026-79127-y",
         "pmid": "43193489",
         "doi": "10.1038/s41467-026-79127-y",
@@ -2491,7 +2539,7 @@ window.__YAOLAB_PAPERS__ = {
         "source": "OpenAlex+OpenAlex(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.16.774607",
-        "pdf_url": "https://doi.org/10.64898/2026.12.16.774607",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.16.774607.full.pdf",
         "tracked_scholar": {
           "name_zh": "Bruno Correia",
           "name_en": "Bruno Correia",
@@ -2647,65 +2695,6 @@ window.__YAOLAB_PAPERS__ = {
           "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 pam-independent、cas12a、cas12、molecular diagnostics、crrna 等关键技术或靶点进行设计、机理探索或性能验证。",
           "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
           "source": "rule"
-        }
-      },
-      {
-        "id": "doi:10.1021/acs.analchem.6c07896",
-        "pmid": "43180954",
-        "doi": "10.1021/acs.analchem.6c07896",
-        "title": "CRISPR/Cas12a-Driven Homogeneous Electrochemical-Colorimetric Biosensor Employing a Single Bifunctional Probe for Simultaneous Detection of Mycotoxins",
-        "abstract": "Simultaneous detection faces a major challenge in the laborious preparation of multi-signal probes, particularly for dual-mode biosensors. Although homogeneous sensing platforms effectively mitigate cross-interference among probes, substantial efforts remain necessary to rationalize signal probe design and simplification of sensor fabrication. In this study, a homogeneous electrochemical-colorimetric dual-mode biosensor was designed for simultaneous detection of aflatoxin B1 (AFB1) and ochratoxin A (OTA) using a single bifunctional probe (Hemin@BSA@ZIF-90). The probe was prepared by encapsulating hemin and bovine serum albumin (BSA) within ZIF-90 via a one-pot method, providing both electrochemical response and peroxidase-like catalytic activity. By leveraging the confinement effect of ZIF-90 and the abundant functional groups of BSA, the stability and hemin dispersion of the bifunctional probe are improved, thereby facilitating dual-signal output. After recognizing AFB1 and OTA, CRISPR/Cas12a was activated in two independent homogeneous systems to cleave the single-stranded DNA linking magnetic beads and probes, releasing probes into the supernatant. The released probes were introduced into a dual-channel electrochemical platform for synchronous signal acquisition, while catalytic chromogenic reaction generated the colorimetric signal for quantitative analysis on a paper-based biochip with smartphone RGB analysis. Benefiting from the enhanced electrochemical response of Hemin@BSA@ZIF-90 and the cascade amplification formed by CRISPR/Cas12a-driven trans-cleavage together with the catalytic color reaction, this biosensor demonstrates excellent sensitivity and low detection limits (electrochemical mode: 0.36 pg/mL (AFB1) and 0.29 pg/mL (OTA) and colorimetric mode: 55 pg/mL (AFB1) and 50 pg/mL (OTA)). This work provides a simple and universal strategy for the simultaneous detection of mycotoxins.",
-        "authors": [
-          "Tang C",
-          "Yuan B",
-          "Meng S",
-          "Li L",
-          "Luo L",
-          "You T"
-        ],
-        "journal": "Analytical chemistry",
-        "pub_date": "2026-12-13",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.analchem.6c07896",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 78.0
-        },
-        "total_score": 83.0,
-        "matched_keywords": [
-          "trans-cleavage",
-          "cas12a",
-          "cas12",
-          "one-pot",
-          "biosensor",
-          "electrochemical",
-          "crispr"
-        ],
-        "zh_subtopics": [
-          "Cas功能改造/检测工程",
-          "生物传感/生物传感器",
-          "生物分析/生物检测"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程 / 生物传感/生物传感器」方向，命中关键技术/靶点：trans-cleavage、cas12a、cas12、one-pot。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对双模传感器多探针制备繁琐及交叉干扰难题，一锅法合成单双功能探针Hemin@BSA@ZIF-90，构建CRISPR/Cas12a均相电化学-比色传感器与纸基RGB芯片同步检测AFB1和OTA，电化学检出限0.36与0.29 pg/mL，比色55与50 pg/mL。",
-          "innovation": "突破传统需分别修饰电化学和光学探针的繁琐工艺，利用ZIF-90限域效应与BSA官能团稳定分散血红素，实现单一材料同步赋能电化学响应与类过氧化物酶催化；结合双独立均相Cas12a反式切割磁珠释放与催化显色，形成高灵敏级联放大。",
-          "help": "高度契合Cas组（雷春阳组）CRISPR/Cas12a传感研究：其“单双功能探针+均相Cas12a释放+双模读出”架构可简化多重传感制备，Hemin@BSA@ZIF-90信号单元亦可直接移植于核酸或小分子高灵敏POCT检测。",
-          "source": "ai"
         }
       },
       {
@@ -2943,6 +2932,67 @@ window.__YAOLAB_PAPERS__ = {
           "innovation": "克服部分修饰防护不足或过度修饰致Cas失活的瓶颈，首次证实Cas12a crRNA全位点引入2'-氟代糖环与硫代磷酸酯骨架修饰后仍保持完整靶向编辑活性，为非病毒肝外及中枢神经系统基因治疗奠定分子稳定性基础。",
           "help": "对Cas组（雷春阳）Cas12a工程化改造具直接参考价值：全位点2'-氟与硫代磷酸酯修饰方案可用于提升体外粗样本检测或胞内递送中crRNA的抗核酸酶降解能力，显著延长Cas12a RNP在复杂环境中的工作寿命。",
           "source": "ai"
+        }
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c06733",
+        "pmid": "43217744",
+        "doi": "10.1021/acs.analchem.6c06733",
+        "title": "Self-Enhanced Electrochemiluminescence from WO3-x/Ru Microspheres Enables Single-Copy CRISPR-RPA Detection of HBV",
+        "abstract": "Developing high-efficiency electrochemiluminescence (ECL) systems that avoid toxic co-reactants is essential for advancing next-generation bioanalytical technologies. However, achieving intimate interfacial contact between emitter centers and co-reactant remains challenging, often hindered by aggregation-caused quenching and inefficient long-range charge migration. Herein, we report a self-enhanced ECL system based on a three-dimensional Ru(bpy)32+/WO3-x architecture that addresses these limitations through a synergistic assembly strategy, in which the electrostatic attraction between cationic Ru(bpy)32+ and oxygen-vacancy-rich WO3-x dots, combined with hydrogen-bonding-directed assembly, enables the assembly of robust microspheres with molecular-level emitter confinement. This design effectively shortens the charge-transfer distance and ensures excellent film-forming homogeneity, elevating the ECL efficiency to nearly rival that of the commercial Ru(bpy)32+/tripropylamine (TPrA) system without co-reactant toxicity. The biosensor for the highly sensitive detection of hepatitis B virus (HBV) DNA was then fabricated by modifying the electrode with these Ru(bpy)32+/WO3-x microspheres. Target-initiated recombinase polymerase amplification (RPA) coupled with CRISPR-Cas12a cleavage switched the ECL signal from an \"off\" to an \"on\" state, enabling the quantification of HBV DNA down to 0.3 copies/mL. This study provides a versatile interface-engineering paradigm for constructing high-performance self-enhanced ECL emitters, holding great promise for biosafety and clinical diagnostics.",
+        "authors": [
+          "Yin F",
+          "Du Y",
+          "Huang X",
+          "Sun Q",
+          "Chi Q",
+          "Hong X",
+          "Ding W",
+          "Wu G"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-20",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06733",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 15.75,
+          "cas": 37.75
+        },
+        "total_score": 42.75,
+        "matched_keywords": [
+          "cas12a",
+          "cas12",
+          "biosensor",
+          "bioanalytical",
+          "rpa",
+          "diagnostics",
+          "crispr"
+        ],
+        "zh_subtopics": [
+          "Cas功能改造/检测工程",
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程 / 生物传感/生物传感器」方向，命中关键技术/靶点：cas12a、cas12、biosensor、bioanalytical。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Self-Enhanced Electrochemiluminescence from WO3-x/Ru Microspheres Enables Single-Copy CRISPR-RPA Detection of HBV》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：Developing high-efficiency electrochemiluminescence (ECL) systems that avoid toxic co-reactants is essential for advancing next-generation bioanalytical technol。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、biosensor、bioanalytical、rpa 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+          "source": "rule"
         }
       },
       {
@@ -3325,78 +3375,26 @@ window.__YAOLAB_PAPERS__ = {
           "help": "对Cas组（雷春阳）蛋白支架改造与稳定性设计富有启发：在构建工程化重复蛋白识别支架或高耐受性生物传感蛋白元件时，可应用分子内交联封闭末端弱界面路径的策略，从折叠动力学层面提升人工蛋白结构稳定性。",
           "source": "ai"
         }
-      },
-      {
-        "id": "doi:10.1002/adma.76187",
-        "pmid": "43207135",
-        "doi": "10.1002/adma.76187",
-        "title": "A Smart Suture Platform for Therapy and In Situ Monitoring of Wound Healing",
-        "abstract": "Effective tissue injury management is essential for clinical recovery, yet conventional sutures offer limited anti-inflammatory action, unpredictable wound regeneration, and no real-time healing feedback. Here, we present an integrated electroceutical system, termed the synergistic monitoring, activation, regeneration, and therapy (SMART) Suture system. It comprises a body-motion-powered fabric, a multifunctional electroceutical suture (EC-suture) for wound closure and electrically triggered drug delivery, and a wireless biosensing interface. Pulsed direct current generated by the fabric drives electrical stimulation and anti-inflammatory drug release through the EC-suture, thereby promoting tissue regeneration. The EC-suture also serves as an implanted myoelectric sensing interface, which, when connected to the wireless biosensing interface, enables real-time, in situ electromyographic (EMG) monitoring of local muscle activity. In vivo experiments demonstrate markedly improved healing of full-thickness skin and deep muscle wounds. This integrated theranostic platform shifts wound management from passive closure to active, monitored regeneration, offering a new strategy for intelligent tissue recovery.",
-        "authors": [
-          "Peng X",
-          "Hu Q",
-          "Lyu T",
-          "Wei C",
-          "Li L",
-          "Dong K",
-          "Zhang Y"
-        ],
-        "journal": "Advanced materials (Deerfield Beach, Fla.)",
-        "pub_date": "2026-12-17",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1002/adma.76187",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 9.5,
-        "matched_keywords": [
-          "biosensing"
-        ],
-        "zh_subtopics": [
-          "生物传感/生物传感器"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensing。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "发表于《Advanced materials (Deerfield Beach, Fla.)》的论文《A Smart Suture Platform for Therapy and In Situ Monitoring of Wound Healing》围绕生物传感/生物传感器方向开展研究，核心聚焦：Effective tissue injury management is essential for clinical recovery, yet conventional sutures offer limited anti-inflammatory action, unpredictable wound rege。",
-          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
-          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
-          "source": "rule"
-        }
       }
     ]
   }
 };
 window.__YAOLAB_ARCHIVE_INDEX__ = {
-  "updated_at": "2026-12-20 05:29:01",
-  "total_archived": 234,
+  "updated_at": "2026-12-21 06:01:35",
+  "total_archived": 237,
   "months": [
     {
       "month": "2026-12",
       "label": "2026年12月 归档",
       "file": "data/archive/2026-12.json",
-      "total": 234,
+      "total": 237,
       "counts": {
-        "cell": 26,
+        "cell": 27,
         "protein": 35,
         "probe": 68,
-        "cas": 105
+        "cas": 107
       },
-      "updated_at": "2026-12-20 05:29:01"
+      "updated_at": "2026-12-21 06:01:35"
     }
   ]
 };

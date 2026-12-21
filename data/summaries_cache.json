@@ -1948,5 +1948,23 @@
     "innovation": "该研究属于预印本成果，重点围绕 ligand binding 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
     "source": "rule"
+  },
+  "doi:10.1038/s41467-026-81217-w": {
+    "what": "发表于《Nature Communications》的论文《A DNA-based autoinhibitory switch enables conditional receptor agonism》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Natural signaling systems use autoinhibition–derepression mechanisms to couple molecular inputs to protein activity, yet extending this logic to extracellular r。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 aptamer、strand displacement、cell surface、receptor 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1002/anie.2818500": {
+    "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Magnetic Ultra-High-Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Directed evolution has been constrained by complex screening hardware and labor-intensive workflows。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06733": {
+    "what": "发表于《Analytical chemistry》的论文《Self-Enhanced Electrochemiluminescence from WO3-x/Ru Microspheres Enables Single-Copy CRISPR-RPA Detection of HBV》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：Developing high-efficiency electrochemiluminescence (ECL) systems that avoid toxic co-reactants is essential for advancing next-generation bioanalytical technol。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、biosensor、bioanalytical、rpa 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+    "source": "rule"
   }
 }

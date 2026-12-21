@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-20",
-    "updated_at": "2026-12-20 05:29:01",
-    "total_selected": 234,
+    "window_end": "2026-12-21",
+    "updated_at": "2026-12-21 06:01:35",
+    "total_selected": 237,
     "counts": {
-      "cell": 26,
+      "cell": 27,
       "protein": 35,
       "probe": 68,
-      "cas": 105
+      "cas": 107
     }
   },
   "subgroups": {
@@ -325,6 +325,61 @@
           "source": "ai"
         },
         "archived_at": "2026-12-11 09:40:20"
+      },
+      {
+        "id": "doi:10.1038/s41467-026-81217-w",
+        "pmid": "",
+        "doi": "10.1038/s41467-026-81217-w",
+        "title": "A DNA-based autoinhibitory switch enables conditional receptor agonism",
+        "abstract": "Natural signaling systems use autoinhibition–derepression mechanisms to couple molecular inputs to protein activity, yet extending this logic to extracellular receptor agonists remains challenging. Here we show a DNA-enabled Allosteric Receptor-targeting Switch (DARS) that gates receptor activity at the cell surface using the principle. A DNA aptamer agonist is held inactive by a regulator strand, and sequence-specific strand displacement by a nucleic-acid input restores receptor-binding activity. Tuning hybridization energetics at the Effector–Regulator and Sensor–Input interfaces enables predictable control over activation thresholds, kinetics, and dynamic range. Using cellular mesenchymal–epithelial transition factor (c-Met) and fibroblast growth factor receptor 1 (FGFR1) as model receptors, we demonstrate input-dependent phosphorylation, orthogonal pathway control, AND-gated logic, and temporal control of signaling in living cells. Reconfigured to sense liver injury-associated microRNA-122, DARS enables liver-predominant c-Met activation and promotes tissue repair in acetaminophen-induced acute liver injury. Our work establishes a modular strategy for biomarker-gated receptor activation.",
+        "authors": [
+          "Meixia Wang",
+          "Fang He",
+          "Yangbing Li",
+          "Pengfei Liu",
+          "Jun Zhu",
+          "Yao Hong",
+          "Zhou Nie",
+          "Hong‐Hui Wang"
+        ],
+        "journal": "Nature Communications",
+        "pub_date": "2026-12-19",
+        "pub_types": [],
+        "oa_type": "article",
+        "source": "OpenAlex",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41467-026-81217-w",
+        "pdf_url": "https://www.nature.com/articles/s41467-026-81217-w_reference.pdf",
+        "primary_group": "cell",
+        "cross_groups": [],
+        "scores": {
+          "cell": 17.0,
+          "protein": 2.5,
+          "probe": 0.0,
+          "cas": 5.0
+        },
+        "total_score": 27.0,
+        "matched_keywords": [
+          "aptamer",
+          "strand displacement",
+          "cell surface",
+          "receptor"
+        ],
+        "zh_subtopics": [
+          "适配体门控/DNA逻辑电路"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合细胞组「适配体门控/DNA逻辑电路」方向，命中关键技术/靶点：aptamer、strand displacement、cell surface、receptor。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature Communications》的论文《A DNA-based autoinhibitory switch enables conditional receptor agonism》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Natural signaling systems use autoinhibition–derepression mechanisms to couple molecular inputs to protein activity, yet extending this logic to extracellular r。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 aptamer、strand displacement、cell surface、receptor 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-21 06:01:35"
       },
       {
         "id": "doi:10.1038/s41467-026-80508-6",
@@ -2508,8 +2563,9 @@
         "title": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
         "abstract": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ ≥ 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ ≥ 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic's Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling.",
         "authors": [
-          "Xu S",
-          "Chen X"
+          "IterMIX Labs Team",
+          "Shihao Xu",
+          "Xindong Chen"
         ],
         "journal": "bioRxiv",
         "pub_date": "2026-12-18",
@@ -2517,10 +2573,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.12.769985",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.12.769985.full.pdf",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -3118,7 +3174,7 @@
         "source": "OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.18.774847",
-        "pdf_url": "https://doi.org/10.64898/2026.12.18.774847",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.18.774847.full.pdf",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -7543,6 +7599,55 @@
         "archived_at": "2026-12-11 09:40:20"
       },
       {
+        "id": "doi:10.1002/anie.2818500",
+        "pmid": "43217780",
+        "doi": "10.1002/anie.2818500",
+        "title": "Magnetic Ultra-High-Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)",
+        "abstract": "Directed evolution has been constrained by complex screening hardware and labor-intensive workflows. Here, we report a magnetic ultrahigh-throughput screening (uHTS) platform that enables genuine test tube screening using His6-tagged peptide-functionalized iron oxide nanoparticles (SPIONs) and Fe3 +-deposited E. coli cells to establish a phenotype-genotype linkage, thereby decoupling uHTS from specialized instrumentation and democratizing directed evolution. The platform enables parallel screening with a throughput exceeding 107 events s-1 via simple magnetic separation. Using galactose oxidase as a model, we identified variants with up to a 26-fold increase in catalytic efficiency. Extensions to D-amino acid oxidase and alcohol oxidase yielded variants with 3.5- and 26-fold improvements over their respective parental enzymes after a single round of screening. By converting enzymatic activity into a magnetically capturable property, this strategy provides a simple and scalable alternative to conventional uHTS platforms, enabling rapid engineering of H2O2-generating enzymes.",
+        "authors": [
+          "Feng L",
+          "Mao M",
+          "Schwaneberg U"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-20",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.2818500",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 19.25
+        },
+        "total_score": 29.25,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Magnetic Ultra-High-Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Directed evolution has been constrained by complex screening hardware and labor-intensive workflows。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-21 06:01:35"
+      },
+      {
         "id": "doi:10.1038/s41467-026-79127-y",
         "pmid": "43193489",
         "doi": "10.1038/s41467-026-79127-y",
@@ -8991,7 +9096,7 @@
         "source": "OpenAlex+OpenAlex(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.16.774607",
-        "pdf_url": "https://doi.org/10.64898/2026.12.16.774607",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.16.774607.full.pdf",
         "tracked_scholar": {
           "name_zh": "Bruno Correia",
           "name_en": "Bruno Correia",
@@ -10279,6 +10384,68 @@
           "source": "ai"
         },
         "archived_at": "2026-12-15 10:18:25"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c06733",
+        "pmid": "43217744",
+        "doi": "10.1021/acs.analchem.6c06733",
+        "title": "Self-Enhanced Electrochemiluminescence from WO3-x/Ru Microspheres Enables Single-Copy CRISPR-RPA Detection of HBV",
+        "abstract": "Developing high-efficiency electrochemiluminescence (ECL) systems that avoid toxic co-reactants is essential for advancing next-generation bioanalytical technologies. However, achieving intimate interfacial contact between emitter centers and co-reactant remains challenging, often hindered by aggregation-caused quenching and inefficient long-range charge migration. Herein, we report a self-enhanced ECL system based on a three-dimensional Ru(bpy)32+/WO3-x architecture that addresses these limitations through a synergistic assembly strategy, in which the electrostatic attraction between cationic Ru(bpy)32+ and oxygen-vacancy-rich WO3-x dots, combined with hydrogen-bonding-directed assembly, enables the assembly of robust microspheres with molecular-level emitter confinement. This design effectively shortens the charge-transfer distance and ensures excellent film-forming homogeneity, elevating the ECL efficiency to nearly rival that of the commercial Ru(bpy)32+/tripropylamine (TPrA) system without co-reactant toxicity. The biosensor for the highly sensitive detection of hepatitis B virus (HBV) DNA was then fabricated by modifying the electrode with these Ru(bpy)32+/WO3-x microspheres. Target-initiated recombinase polymerase amplification (RPA) coupled with CRISPR-Cas12a cleavage switched the ECL signal from an \"off\" to an \"on\" state, enabling the quantification of HBV DNA down to 0.3 copies/mL. This study provides a versatile interface-engineering paradigm for constructing high-performance self-enhanced ECL emitters, holding great promise for biosafety and clinical diagnostics.",
+        "authors": [
+          "Yin F",
+          "Du Y",
+          "Huang X",
+          "Sun Q",
+          "Chi Q",
+          "Hong X",
+          "Ding W",
+          "Wu G"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-20",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06733",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 15.75,
+          "cas": 37.75
+        },
+        "total_score": 42.75,
+        "matched_keywords": [
+          "cas12a",
+          "cas12",
+          "biosensor",
+          "bioanalytical",
+          "rpa",
+          "diagnostics",
+          "crispr"
+        ],
+        "zh_subtopics": [
+          "Cas功能改造/检测工程",
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程 / 生物传感/生物传感器」方向，命中关键技术/靶点：cas12a、cas12、biosensor、bioanalytical。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Self-Enhanced Electrochemiluminescence from WO3-x/Ru Microspheres Enables Single-Copy CRISPR-RPA Detection of HBV》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：Developing high-efficiency electrochemiluminescence (ECL) systems that avoid toxic co-reactants is essential for advancing next-generation bioanalytical technol。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、biosensor、bioanalytical、rpa 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-21 06:01:35"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c05838",
