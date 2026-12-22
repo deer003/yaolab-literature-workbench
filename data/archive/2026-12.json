@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-21",
-    "updated_at": "2026-12-21 06:01:35",
-    "total_selected": 237,
+    "window_end": "2026-12-22",
+    "updated_at": "2026-12-22 06:55:18",
+    "total_selected": 244,
     "counts": {
-      "cell": 27,
-      "protein": 35,
+      "cell": 28,
+      "protein": 38,
       "probe": 68,
-      "cas": 107
+      "cas": 110
     }
   },
   "subgroups": {
@@ -761,6 +761,60 @@
           "source": "ai"
         },
         "archived_at": "2026-12-11 09:40:20"
+      },
+      {
+        "id": "doi:10.1021/acs.nanolett.6c04783",
+        "pmid": "43222091",
+        "doi": "10.1021/acs.nanolett.6c04783",
+        "title": "Mechanical Control of Long-Range Separation and Molecular Function with a DNA Origami Jack",
+        "abstract": "The spatial separation between biomolecules strongly influences intermolecular interactions and function. Synthetic nanoscale systems that control both distance and force would provide a powerful means to manipulate these interactions. Here, we introduce a hierarchically assembled DNA origami Jack mechanism that reversibly controls attachment-site separation between a nominal 15 and 350 nm. Two independently functionalizable half-Jacks assemble into a four-arm mechanism that switches between three conformations using DNA hybridization and strand displacement. We probed the Jack's mechanical output using DNA tethers and achieved transmitted tension from 13 pN to at least 23 pN depending on the number of engineered overhangs. We used the Jack to reversibly regulate split luciferase activity and control separation between specifically coupled giant unilamellar vesicles. These results establish a programmable DNA origami actuator that combines long-range reversible spatial control, tunable pN-scale mechanical output, and functional control of interactions between independently functionalized molecules and membranes.",
+        "authors": [
+          "Houston JT",
+          "Sihorwala AZ",
+          "Mohammadi-Zerankeshi M",
+          "Wang SJ",
+          "Belardi B",
+          "Marras AE"
+        ],
+        "journal": "Nano letters",
+        "pub_date": "2026-12-21",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.nanolett.6c04783",
+        "pdf_url": "",
+        "primary_group": "cell",
+        "cross_groups": [],
+        "scores": {
+          "cell": 23.0,
+          "protein": 3.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 28.0,
+        "matched_keywords": [
+          "strand displacement",
+          "dna origami"
+        ],
+        "zh_subtopics": [
+          "适配体门控/DNA逻辑电路",
+          "DNA纳米支架/膜受体调控"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合细胞组「适配体门控/DNA逻辑电路 / DNA纳米支架/膜受体调控」方向，命中关键技术/靶点：strand displacement、dna origami。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nano letters》的论文《Mechanical Control of Long-Range Separation and Molecular Function with a DNA Origami Jack》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：The spatial separation between biomolecules strongly influences intermolecular interactions and function。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 strand displacement、dna origami 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-22 06:55:18"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c04771",
@@ -1963,6 +2017,61 @@
         "archived_at": "2026-12-06 17:33:31"
       },
       {
+        "id": "doi:10.1021/jacs.6c04842",
+        "pmid": "43222641",
+        "doi": "10.1021/jacs.6c04842",
+        "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA",
+        "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
+        "authors": [
+          "Mishra P",
+          "Chazin-Gray A",
+          "Lamon G",
+          "Tao K",
+          "Kim D",
+          "Baker D",
+          "Traaseth NJ"
+        ],
+        "journal": "Journal of the American Chemical Society",
+        "pub_date": "2026-12-21",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/jacs.6c04842",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 4.5,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 14.5,
+        "matched_keywords": [
+          "protein design"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：protein design；同时交叉关联Cas 组。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Journal of the American Chemical Society》的论文《Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 protein design 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-22 06:55:18"
+      },
+      {
         "id": "doi:10.1038/s41586-026-11398-3",
         "pmid": "43199587",
         "doi": "10.1038/s41586-026-11398-3",
@@ -2018,6 +2127,63 @@
           "source": "ai"
         },
         "archived_at": "2026-12-17 19:14:09"
+      },
+      {
+        "id": "doi:10.1021/acs.nanolett.6c04434",
+        "pmid": "43222422",
+        "doi": "10.1021/acs.nanolett.6c04434",
+        "title": "Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling",
+        "abstract": "Protein-protein interactions within the immunological synapse govern T-cell activation, providing targets for therapeutic modulation. De novo protein design offers smaller, stable, readily produced alternatives to traditional antibodies in terms of receptor binding. However, whether these rigid, compact proteins can also substitute for recognition typically mediated by flexible protein loops remains unclear. Here, we combine deep learning with rational interface design to generate protein binders with tunable affinities targeting CD28 and LFA-1, key immunological synapse components. The resulting binders engage their cognate receptors and for the CD28 binder, activate them. A CD28 binder exhibited affinity comparable to natural CD28 ligands and induced activation in a reporter-cell assay, while LFA-1 binders engaged the native ICAM-1-binding interface without the Mg2+ required in the natural LFA-1-ICAM-1 interaction. Together, these results show that de novo helical binders can recapitulate functional immune-receptor recognition and provide a rapid, cost-effective alternative to conventional antibody development.",
+        "authors": [
+          "Hutchings S",
+          "Stepien P",
+          "Bradford TS",
+          "Liston JD",
+          "Pal R",
+          "Bromley EHC",
+          "Heddle JG"
+        ],
+        "journal": "Nano letters",
+        "pub_date": "2026-12-21",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.nanolett.6c04434",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 32.5,
+          "probe": 0.0,
+          "cas": 20.25
+        },
+        "total_score": 37.5,
+        "matched_keywords": [
+          "de novo protein",
+          "protein design",
+          "binder"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：de novo protein、protein design、binder；同时交叉关联Cas 组。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nano letters》的论文《Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Protein-protein interactions within the immunological synapse govern T-cell activation, providing targets for therapeutic modulation。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 de novo protein、protein design、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-22 06:55:18"
       },
       {
         "id": "doi:10.1021/acsnano.6c14356",
@@ -2768,6 +2934,61 @@
           "source": "ai"
         },
         "archived_at": "2026-12-06 17:33:31"
+      },
+      {
+        "id": "doi:10.64898/2026.12.18.775121",
+        "pmid": "",
+        "doi": "10.64898/2026.12.18.775121",
+        "title": "De novo designed protein binders for programmable control of biomolecular condensates",
+        "abstract": "Controlling the molecular interactions that drive biomolecular condensation offers opportunities to manipulate cellular organization. Here, we demonstrate how de novo designed protein binders can regulate the assembly and composition of synthetic biomolecular condensates in mammalian cells. Using AI-guided protein design and in silico affinity maturation, we generated binders targeting the interaction module of the phase-separating scaffold and experimentally screened 60 candidates. Designed binders were recruited to condensates and suppressed their formation in a concentration- and affinity-dependent manner. Single-cell analysis revealed a transition from client-like recruitment at low binder concentrations to inhibition of condensate formation at higher concentrations. Ultra coarse-grained simulations showed how binders enrich within condensates and disrupt the multivalent network by competing for scaffold interaction sites. Furthermore, coupling designed binders to an RNA-binding domain enabled selective RNA recruitment to condensates. Our work establishes genetically encodable molecular regulators for programming condensate assembly and composition without redesigning the underlying scaffold.",
+        "authors": [
+          "Vu D",
+          "Amhaz S",
+          "Lavagna E",
+          "Rakotomalala-lo E",
+          "Aera V",
+          "Plamont M",
+          "Barducci A",
+          "Gueroui Z"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-19",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)+OpenAlex",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.18.775121",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/19/2026.12.18.775121.full.pdf",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 15.0,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 15.5,
+        "matched_keywords": [
+          "protein design",
+          "binder"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：protein design、binder。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《bioRxiv》的论文《De novo designed protein binders for programmable control of biomolecular condensates》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Controlling the molecular interactions that drive biomolecular condensation offers opportunities to manipulate cellular organization。",
+          "innovation": "该研究属于预印本成果，重点围绕 protein design、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-22 06:55:18"
       },
       {
         "id": "doi:10.64898/2026.12.14.773951",
@@ -3764,27 +3985,29 @@
         "archived_at": "2026-12-17 09:55:31"
       },
       {
-        "id": "doi:10.1002/ange-26-25279",
-        "pmid": "",
-        "doi": "10.1002/ange-26-25279",
+        "id": "doi:10.1002/anie-26-25279",
+        "pmid": "43182715",
+        "doi": "10.1002/anie-26-25279",
         "title": "Locate the Glycan Attachment Site of Native GlycoRNA on Live Cells by Cascade FRET Imaging",
         "abstract": "Recent studies have revealed the glycan-RNA linkage structure of glycoRNAs, while the location of the glycan attachment site of native glycoRNA is an urgent issue to be revealed. This study designs a cascade FRET (cFRET) imaging system, which utilizes cascade fluorescence energy transfer from donor to relayor and then to acceptor. The cFRET system respectively labels the fucose within N-glycan with cyanine 5 as the fluorescence acceptor, the glycan-RNA linkage structure 3-(3-amino-3-carboxypropyl) uridine with Rhodamine X as the fluorescence acceptor relayor, and a series of DNA probes complementary to the target RNA with 5-carboxyfluorescein at different sites as the donor. After sequential labeling on live cells, the DNA probe with the donor labeled closest to the glycan attachment site of the target glycoRNA exhibits the shortest spatial distance to the relayor, which can initiate the strongest cFRET signal from donor to relayor and then to acceptor, thus accurately locating the glycan attachment site of the target glycoRNA. The cFRET system is successfully applied to locate the native glycan attachment sites of glycoRNA on different live cells and tissues and reveal their difference between normal and malignant tissues, which promotes the research on the function and mechanism of glycoRNAs.",
         "authors": [
-          "Yi Ren",
-          "Mengke Liang",
-          "肖冰",
-          "Chengyao Geng",
-          "Jun Zhou",
-          "Yunlong Chen",
-          "Huangxian Ju"
+          "Ren Y",
+          "Liang M",
+          "Xiao B",
+          "Geng C",
+          "Zhou J",
+          "Chen Y",
+          "Ju H"
         ],
-        "journal": "Angewandte Chemie",
+        "journal": "Angewandte Chemie (International ed. in English)",
         "pub_date": "2026-12-14",
-        "pub_types": [],
-        "oa_type": "article",
-        "source": "OpenAlex",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
-        "url": "https://doi.org/10.1002/ange-26-25279",
+        "url": "https://doi.org/10.1002/anie-26-25279",
         "pdf_url": "",
         "primary_group": "probe",
         "cross_groups": [],
@@ -7646,6 +7869,57 @@
           "source": "rule"
         },
         "archived_at": "2026-12-21 06:01:35"
+      },
+      {
+        "id": "doi:10.1038/s41467-026-80874-1",
+        "pmid": "",
+        "doi": "10.1038/s41467-026-80874-1",
+        "title": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication",
+        "abstract": "Gene duplication has played a critical role in the evolutionary history of proteins, enabling complex multimers to emerge from simpler precursors. Yet in protein engineering, current methods for directed evolution do not exploit gene duplication, hampering access to the vast array of diverse variants that are only enriched in the presence of a wild-type copy. We establish a directed evolution strategy for multimeric proteins that harnesses gene duplication to compensate for metabolic burden and self-assembly fitness, allowing previously inaccessible variants to be enriched. Starting from a homomeric 240-mer capsid, gene duplication enables selection of both extreme homomeric variants and obligate heteromers. This strategy significantly expands engineering access to diverse high-performing variants, while also supporting a plausible model for evolutionary diversification of higher-order multimers in nature.",
+        "authors": [
+          "Rezwan Siddiquee",
+          "Felicia Lie",
+          "Taylor N. Szyszka",
+          "Alex Loustau",
+          "Michael P. Andreas",
+          "Tobias W. Giessen",
+          "Yu Heng Lau"
+        ],
+        "journal": "Nature Communications",
+        "pub_date": "2026-12-20",
+        "pub_types": [],
+        "oa_type": "article",
+        "source": "OpenAlex",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41467-026-80874-1",
+        "pdf_url": "https://www.nature.com/articles/s41467-026-80874-1_reference.pdf",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 19.25
+        },
+        "total_score": 29.25,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature Communications》的论文《Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Gene duplication has played a critical role in the evolutionary history of proteins, enabling complex multimers to emerge from simpler precursors。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-22 06:55:18"
       },
       {
         "id": "doi:10.1038/s41467-026-79127-y",
@@ -11721,23 +11995,21 @@
       },
       {
         "id": "doi:10.1021/acsnano.6c14783",
-        "pmid": "43187596",
+        "pmid": "",
         "doi": "10.1021/acsnano.6c14783",
         "title": "Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein",
         "abstract": "Protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. Repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than concentrated in a single hydrophobic core. Here, we used single-molecule optical tweezers, intramolecular cross-linking, and molecular dynamics simulations to dissect the folding landscape of DHR14R, a de novo designed helical repeat protein with a deep-learning-redesigned sequence. By introducing site-specific intramolecular cross-links, we imposed defined boundary conditions on the repeat array and directly manipulated its mechanical folding pathway. DHR14R unfolds reversibly from its mechanically weakest boundary, the N-terminus, through a series of discrete intermediates. Refolding begins with the formation of a three-helix seed rather than a complete two-helix repeat, showing that the structural repeat is not the elementary cooperative folding unit. Preformed terminal interfaces accelerate folding, indicating that seed formation is rate-limiting. Stabilizing both termini eliminates the low-force terminal-fraying pathway and forces disruption of internal interfaces, increasing mechanical stability more than 2-fold. Together, these results show that mechanical stability in a modular repeat protein is pathway-limited rather than simply determined by local structure stability. Eliminating weak boundary pathways can reroute the pathway and expose a much higher mechanical rupture barrier. This establishes intramolecular cross-linking as a strategy for rationally reshaping folding landscapes in designed proteins.",
         "authors": [
-          "Weiß M",
-          "Heit AL",
-          "Milles LF",
-          "Stigler J"
+          "Mélanie Weiss",
+          "Anna Lisa Heit",
+          "Lukas F. Milles",
+          "Johannes Stigler"
         ],
-        "journal": "ACS nano",
+        "journal": "ACS Nano",
         "pub_date": "2026-12-15",
-        "pub_types": [
-          "journal article"
-        ],
+        "pub_types": [],
         "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "source": "OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acsnano.6c14783",
         "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/02/2026.07.31.741961.full.pdf",
@@ -11937,6 +12209,61 @@
           "source": "ai"
         },
         "archived_at": "2026-12-15 10:18:25"
+      },
+      {
+        "id": "doi:10.1021/acsnano.6c15377",
+        "pmid": "43219247",
+        "doi": "10.1021/acsnano.6c15377",
+        "title": "Bidirectional Hydrogen Bond-Anchored Molecular Mirror for Early Screening and Staging of Renal Cancer",
+        "abstract": "Respiratory biomarkers provide abundant physiological and pathological information for early disease screening. Breathing behavior offers a continuous and sustainable energy source to power the detection of exhaled biomarkers. Nevertheless, existing active exhaled biomarker sensors (EBS) still exhibit significant deficiencies in the low coupling efficiency between target molecule perception and signal transduction. Herein, we developed a bidirectional hydrogen bond-anchored molecular mirror (BHAM) textile for autonomously detecting exhaled ammonia levels and respiratory dynamics. The polydopamine (PDA)-amino-based hydrogen bonds inwardly lock and stabilize the all-trans conformation of the polyvinylidene fluoride (PVDF) transducer core, while the PDA-hydroxyl-based hydrogen bonds outwardly facilitate π-π conjugation of the polyaniline (PANI) sensing shell. The construction of BHAM allows delocalized π-electrons of PANI to in situ shield the aligned dipole moment (-CH2-CF2-) within PVDF, simultaneously promoting the gas receptor function (123%), piezoelectric transducing ability (170%), and active gas-sensing responsivity (2300%). Integrated with a machine learning model, the system discriminates subjects with a renal mass from healthy volunteers under leave-one-subject-out validation, while malignant-versus-benign discrimination and tumor-stage classification were not supported at the present sample size. This work establishes a paradigm for the rational design and molecular engineering of multifunctional bioelectronics in point-of-care diagnostics.",
+        "authors": [
+          "Li W",
+          "Liu B",
+          "Yang S",
+          "Liu Y",
+          "Chen X",
+          "Zeng H",
+          "Mo R",
+          "Zhou Q"
+        ],
+        "journal": "ACS nano",
+        "pub_date": "2026-12-21",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acsnano.6c15377",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 6.0
+        },
+        "total_score": 11.0,
+        "matched_keywords": [
+          "point-of-care",
+          "diagnostics"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：point-of-care、diagnostics。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《ACS nano》的论文《Bidirectional Hydrogen Bond-Anchored Molecular Mirror for Early Screening and Staging of Renal Cancer》围绕生物传感/生物传感器方向开展研究，核心聚焦：Respiratory biomarkers provide abundant physiological and pathological information for early disease screening。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 point-of-care、diagnostics 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-22 06:55:18"
       },
       {
         "id": "doi:10.1021/acscentsci.6c00911",
@@ -12576,6 +12903,62 @@
           "source": "ai"
         },
         "archived_at": "2026-12-14 15:08:15"
+      },
+      {
+        "id": "doi:10.64898/2026.12.14.773928",
+        "pmid": "",
+        "doi": "10.64898/2026.12.14.773928",
+        "title": "ICECAP: A capture–based CRISPR diagnostic platform that decouples target recognition from nuclease activity",
+        "abstract": "CRISPR diagnostics typically rely on target–activated collateral cleavage and often require nucleic acid amplification to achieve useful sensitivity. Here, we introduce ICECAP (Immobilized CRISPR Enriches Captured Target Pathogens), a capture-based CRISPR diagnostic architecture that decouples target recognition from nuclease activity. By introducing defined mismatches into guide RNAs, Cas13 complexes retain sequence–specific binding while losing catalytic activity, enabling direct target capture without cleavage. Immobilized Cas13–dcrRNA complexes were evaluated against a panel of 25 bacterial, viral, fungal, and antimicrobial resistance targets. Most assays detected as few as one thousand copies per reaction, with selected assays detecting ten copies. Receiver Operating Characteristic (ROC) analysis demonstrated strong target discrimination, while inclusivity and exclusivity studies confirmed broad target coverage with minimal cross–reactivity. We further demonstrate proof–of–concept discrimination of selected SARS–CoV–2 variants. These findings establish target capture as a distinct CRISPR diagnostic paradigm and provide a foundation for future quantitative and multiplexed molecular detection.",
+        "authors": [
+          "Smith CA",
+          "Jarvis E",
+          "Simpson T",
+          "Howard RM",
+          "Mikowlski R",
+          "Winegar R",
+          "Lucas JL"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-16",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.14.773928",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 17.0
+        },
+        "total_score": 17.5,
+        "matched_keywords": [
+          "collateral cleavage",
+          "cas13",
+          "diagnostics",
+          "crispr"
+        ],
+        "zh_subtopics": [
+          "Cas功能改造/检测工程"
+        ],
+        "zh_reason": "【预印本】契合Cas 组「Cas功能改造/检测工程」方向，命中关键技术/靶点：collateral cleavage、cas13、diagnostics、crispr。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《bioRxiv》的论文《ICECAP: A capture–based CRISPR diagnostic platform that decouples target recognition from nuclease activity》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：CRISPR diagnostics typically rely on target–activated collateral cleavage and often require nucleic acid amplification to achieve useful sensitivity。",
+          "innovation": "该研究属于预印本成果，重点围绕 collateral cleavage、cas13、diagnostics、crispr 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-22 06:55:18"
       },
       {
         "id": "doi:10.64898/2026.12.06.771681",
