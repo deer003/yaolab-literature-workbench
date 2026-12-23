@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22 06:55:18",
-  "total_archived": 244,
+  "updated_at": "2026-12-23 06:23:38",
+  "total_archived": 251,
   "months": [
     {
       "month": "2026-12",
       "label": "2026年12月 归档",
       "file": "data/archive/2026-12.json",
-      "total": 244,
+      "total": 251,
       "counts": {
         "cell": 28,
-        "protein": 38,
-        "probe": 68,
-        "cas": 110
+        "protein": 39,
+        "probe": 69,
+        "cas": 115
       },
-      "updated_at": "2026-12-22 06:55:18"
+      "updated_at": "2026-12-23 06:23:38"
     }
   ]
 }

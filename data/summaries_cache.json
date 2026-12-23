@@ -2008,5 +2008,47 @@
     "innovation": "该研究属于预印本成果，重点围绕 collateral cleavage、cas13、diagnostics、crispr 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
     "source": "rule"
+  },
+  "doi:10.64898/2026.12.18.775093": {
+    "what": "发表于《bioRxiv》的论文《De novo designed protein induces p53-mediated anticancer activity》围绕AI从头设计/配体结合方向开展研究，核心聚焦：The tumor suppressor p53 is frequently inactivated in tumors through mechanisms such as mutation or through suppression of wild-type (WT) p53 by its negative re。",
+    "innovation": "该研究属于预印本成果，重点围绕 de novo protein、protein design、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.1016/j.cell.2026.10.008": {
+    "what": "发表于《Cell》的论文《A single-cell and spatial 3D multi-omic atlas of developing human basal ganglia》围绕探针组核心相关方向开展研究，核心聚焦：Human basal ganglia (BG) neurons and inhibitory interneurons originate in the ganglionic eminences (GEs), transient structures in the ventral prenatal brain。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 rna imaging 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1002/anie.5852472": {
+    "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Metal-Coordination Strain Drives Domain Swapping in De Novo Metalloproteins》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Metalloprotein folding remains poorly understood owing to the intricate coupling between metal coordination and global protein structure。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 protein design、enzyme engineering 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/jacs.6c19427": {
+    "what": "发表于《Journal of the American Chemical Society》的论文《Catalytic Oxidation of Linear Alkanes to Alcohols Using O2 by an Iron Porphyrin Bearing Both \"Push\" and \"Pull\" Effects》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Oxidation of primary C-H bonds is a veritable challenge, and their oxidation to primary alcohols, achieved by molecular O2, is a long-term goal of the chemistry。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06298": {
+    "what": "发表于《Analytical chemistry》的论文《A Portable Split-crRNA/Cas12a-Based Signal-Amplification Platform Integrated with Hairpin-Engineered Background Suppression for Rapid and Sensitive Detection of AMI-Associated microRNAs》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：MicroRNAs (miRNAs) are stable post-transcriptional regulators present in circulation。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 trans-cleavage、cas12a、cas13a、cas12、cas13 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+    "source": "rule"
+  },
+  "doi:10.21203/rs.3.rs-12038167/v1": {
+    "what": "发表于《Research Square》的论文《Laboratory evolution reveals cell envelope remodeling as a mechanism of hop tolerance in Lactobacillus brevis》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Abstract In this study, ARTP (Atmospheric Room-Temperature Plasma) combined with laboratory-directed evolution was used to improve the hop tolerance of Lactobac。",
+    "innovation": "该研究属于预印本成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.15.774159": {
+    "what": "发表于《bioRxiv》的论文《Tuning Productive and Nonproductive Pathway Partitioning to Boost Cre-loxP Recombination Efficiency》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Serine site-specific recombinases usually achieve unidirectionality by recognizing two distinct sites to generate a non-recombinable product。",
+    "innovation": "该研究属于预印本成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }

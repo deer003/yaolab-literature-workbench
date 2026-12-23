@@ -3,15 +3,15 @@ window.__YAOLAB_PAPERS__ = {
   "meta": {
     "lab": "YAO LAB",
     "title": "YAO LAB 文献情报工作台",
-    "updated_at": "2026-12-22 06:55:18",
-    "window_start": "2026-12-15",
-    "window_end": "2026-12-22",
-    "total_raw": 213,
-    "total_unique": 169,
-    "total_selected": 60,
+    "updated_at": "2026-12-23 06:23:38",
+    "window_start": "2026-12-16",
+    "window_end": "2026-12-23",
+    "total_raw": 206,
+    "total_unique": 163,
+    "total_selected": 57,
     "counts": {
-      "cell": 10,
-      "protein": 10,
+      "cell": 6,
+      "protein": 11,
       "probe": 20,
       "cas": 20
     },
@@ -226,114 +226,6 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.1038/s41467-026-80508-6",
-        "pmid": "43193533",
-        "doi": "10.1038/s41467-026-80508-6",
-        "title": "Three-dimensional multi-target super-resolution microscopy of cells using Metal-Induced Energy Transfer and DNA-PAINT",
-        "abstract": "Achieving nanometer-scale precision in three dimensions remains a major challenge in super-resolution microscopy. DNA-PAINT provides excellent lateral resolution and scalable multiplexing, but its axial localization precision is typically three-to-five-fold poorer, limiting quantitative 3D imaging. Here we introduce MIET-PAINT, which combines DNA-PAINT with Metal-Induced Energy Transfer (MIET) to achieve nanometer-scale axial localization while retaining the multiplexing and labeling flexibility of DNA-PAINT. We implement MIET-PAINT on both wide-field and confocal fluorescence lifetime single-molecule localization microscopy (FL-SMLM) microscopy platforms. Wide-field MIET-PAINT enables multiplexed 3D mapping of focal adhesion proteins and actin in fixed cells. Confocal MIET-PAINT achieves ~12 nm lateral precision while maintaining nanometer-scale axial localization, resolving the 3D organization of microtubules, vimentin, and actin. By combining nanometer-scale axial precision with dense molecular sampling, flexible fluorophore selection, and scalable multiplexing, MIET-PAINT expands the capabilities of quantitative 3D super-resolution microscopy for investigating cellular architecture.",
-        "authors": [
-          "Oleksiievets N",
-          "Mougios N",
-          "Basak S",
-          "Jans DC",
-          "Hauke L",
-          "Thiele JC",
-          "Jakobs S",
-          "Opazo F"
-        ],
-        "journal": "Nature communications",
-        "pub_date": "2026-12-15",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1038/s41467-026-80508-6",
-        "pdf_url": "",
-        "primary_group": "cell",
-        "cross_groups": [
-          "probe"
-        ],
-        "scores": {
-          "cell": 15.75,
-          "protein": 0.0,
-          "probe": 14.5,
-          "cas": 3.5
-        },
-        "total_score": 25.75,
-        "matched_keywords": [
-          "dna-paint"
-        ],
-        "zh_subtopics": [
-          "DNA力学探针/膜超分辨"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合细胞组「DNA力学探针/膜超分辨」方向，命中关键技术/靶点：dna-paint；同时交叉关联探针组。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对DNA-PAINT轴向精度比横向差3–5倍的问题，作者开发了MIET与DNA-PAINT联用的MIET-PAINT技术，并在宽场和共聚焦FL-SMLM平台实现固定细胞黏着斑蛋白、肌动蛋白、微管及波形蛋白三维多靶标成像，共聚焦横向精度达约12 nm。",
-          "innovation": "创新性地把对轴向距离高度敏感的金属诱导能量转移（MIET）荧光寿命信息引入DNA-PAINT，在不牺牲高密度分子采样、荧光团选择灵活性和可扩展多重编码的前提下，同步获得纳米级轴向与横向定位精度，突破传统3D定位瓶颈。",
-          "help": "对细胞组/王洪辉的膜超分辨与细胞器纳米成像研究很有借鉴价值：将MIET寿命读出与DNA-PAINT多重标记结合的策略，可助力课题组在解析膜受体空间分布、细胞骨架及细胞力学界面时获得纳米级轴向分辨能力，拓展定量3D多靶标成像维度。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1038/s41563-026-02823-z",
-        "pmid": "43193616",
-        "doi": "10.1038/s41563-026-02823-z",
-        "title": "Cooperative B-to-Z DNA transition enables pathogen-responsive treatment of multidrug-resistant bacterial sepsis",
-        "abstract": "Stimuli-responsive supramolecular biomaterials that remodel their architecture in response to biological cues can perform adaptive functions unachievable by static scaffolds. We report Lipo-CSN, a lipopeptide co-assembly that undergoes lipopolysaccharide-triggered transformation from cationic nanomicelles into β-sheet-rich nanofibres, which then bind neutrophil extracellular traps and drive their associated DNA from the canonical right-handed B form to the left-handed Z form, producing a peptide-DNA scaffold. Molecular dynamics, circular dichroism and 19F nuclear magnetic resonance show that lipopolysaccharide-driven β-sheet assembly and high-affinity neutrophil extracellular traps engagement cooperatively drive the B-to-Z conformational transition, yielding a nuclease-resistant composite biomaterial that functions as a programmable depot for sustained, low-dose release of pathogen-associated molecular patterns. In a murine model of lethal multidrug-resistant Gram-negative sepsis, where antibiotics alone are insufficient, the scaffold rapidly clears bacteria, resists nuclease degradation for weeks (orders of magnitude beyond the hours-long lifetime of native neutrophil extracellular traps) and sustains the low-dose signalling that reprograms alveolar-macrophage chromatin to imprint durable innate immune memory. The study establishes the pathogen-cue-triggered B-to-Z conformational transition as a design principle for immune-instructive biomaterials.",
-        "authors": [
-          "Cheng C",
-          "Li J",
-          "Zou P",
-          "Ning Q",
-          "Du J",
-          "Wu Z",
-          "Bi Q",
-          "He Y"
-        ],
-        "journal": "Nature materials",
-        "pub_date": "2026-12-15",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1038/s41563-026-02823-z",
-        "pdf_url": "",
-        "primary_group": "cell",
-        "cross_groups": [],
-        "scores": {
-          "cell": 5.0,
-          "protein": 2.0,
-          "probe": 0.0,
-          "cas": 0.0
-        },
-        "total_score": 15.0,
-        "matched_keywords": [
-          "dna scaffold"
-        ],
-        "zh_subtopics": [
-          "DNA纳米支架/膜受体调控"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合细胞组「DNA纳米支架/膜受体调控」方向，命中关键技术/靶点：dna scaffold。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对静态支架难响应病原信号的难题，作者设计脂肽Lipo-CSN：受脂多糖触发转为β-折叠纤维，结合NETs形成抗核酸酶肽-DNA复合支架。在致死性耐药菌脓毒症小鼠中快速清菌并可持续数周低剂量释放信号，重编程肺泡巨噬细胞以诱导持久天然免疫记忆。",
-          "innovation": "通过19F NMR、圆二色谱和分子动力学证明脂多糖驱动的β-折叠组装与NETs结合协同诱导DNA从B型向Z型转变，使支架抗核酸酶降解达数周（远超天然NETs数小时寿命），确立了基于病原触发B-to-Z构象转换的免疫调控生物材料设计原则。",
-          "help": "对细胞组/王洪辉开展DNA纳米支架与膜受体及免疫调控研究具有重要参考：利用内源NETs DNA与多肽协同触发B-to-Z构象转换从而大幅提升体内抗降解稳定性并调控巨噬细胞天然免疫记忆，可启发核酸纳米支架在免疫治疗与细胞命运调控中的新设计。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.1002/anie.6104899",
         "pmid": "43207107",
         "doi": "10.1002/anie.6104899",
@@ -384,58 +276,6 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.1021/acs.analchem.6c05725",
-        "pmid": "43190453",
-        "doi": "10.1021/acs.analchem.6c05725",
-        "title": "A Peptide Nucleic Acid-Integrated DNA Logic Gate Nanomachine Coupled with Inline CE-MS for Label-Free and High-Specificity Hepatocellular Carcinoma Exosome Subtyping",
-        "abstract": "Conventional exosome assays for hepatocellular carcinoma (HCC) suffer from high false-positive rates induced by coexisting non-tumor exosomes and lack the capacity to resolve intratumoral heterogeneity via multiplexed molecular subtyping. Herein, we report an inline capillary electrophoresis-mass spectrometry (CE-MS) platform seamlessly integrating a peptide nucleic acid (PNA)-functionalized capillary microreactor with a DNA AND logic gate nanomachine for automated, highly specific recognition of exosomal surface biomarkers. An AND logic gate is engineered to trigger signal output only upon synchronous detection of both epithelial cell adhesion molecule (EpCAM) and alpha-fetoprotein (AFP), thereby achieving highly specific identification of the high-risk AFP+EpCAM+ molecular subtype while minimizing cross-reactivity from single-positive or non-tumor exosomes. For signal amplification, terminal deoxynucleotidyl transferase (TdT)-mediated in situ polymerization generates poly-guanine tails, which are chemically depurinated to release guanine reporter molecules for direct, probe-labeling-free quantification by CE-MS. This strategy eliminates potential interference from probe modification and streamlines the workflow. The platform achieves a detection limit of 8.66 particles/μL across a dynamic linear range (10-105 particles/μL), with high inter-assay precision maintained over 21 regeneration cycles and 45 days of storage. In a prospectively collected clinical cohort (n = 75), the platform achieved an AUC of 0.98 for distinguishing HCC patients from healthy controls, and an AUC of 0.99 for non-invasively identifying the high-risk AFP+EpCAM+ exosome subtype. This work represents the first integration of a DNA logic gate, TdT-driven signal amplification, and inline CE-MS for antibody-free, molecularly stratified liquid biopsy of HCC, fundamentally advancing exosome analysis from conventional bulk detection to single-subtype precision subtyping.",
-        "authors": [
-          "Song Y",
-          "Fan S",
-          "Yan M",
-          "Wang A",
-          "Yang J",
-          "Yang L"
-        ],
-        "journal": "Analytical chemistry",
-        "pub_date": "2026-12-15",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.analchem.6c05725",
-        "pdf_url": "",
-        "primary_group": "cell",
-        "cross_groups": [],
-        "scores": {
-          "cell": 40.25,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 3.5
-        },
-        "total_score": 45.25,
-        "matched_keywords": [
-          "dna logic",
-          "logic gate"
-        ],
-        "zh_subtopics": [
-          "适配体门控/DNA逻辑电路"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合细胞组「适配体门控/DNA逻辑电路」方向，命中关键技术/靶点：dna logic、logic gate。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对肝癌外泌体检测假阳性高且难精准分型的问题，作者整合PNA毛细管微反应器、同步识别EpCAM和AFP的DNA“与”逻辑门、TdT聚合扩增及在线CE-MS。检出限达8.66 particles/μL，75例临床队列区分HCC的AUC为0.98，识别高危亚型AUC达0.99。",
-          "innovation": "首次将DNA“与”逻辑门、TdT原位聚合生成多聚鸟嘌呤尾并化学脱嘌呤释放鸟嘌呤报告分子与在线CE-MS无缝集成，实现无需抗体与荧光探针修饰的自动化高特异性液态活检，且经历21次再生循环与45天储存仍保持高精密度。",
-          "help": "对细胞组/王洪辉的适配体门控与DNA逻辑电路研究极具参考价值：双标志物“与”门逻辑结合PNA界面捕获与无标记多聚鸟嘌呤质谱报告输出，可有效消除单阳性外泌体交叉反应，为课题组外泌体及细胞表面蛋白组合分型与信号放大提供新范式。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.1021/acs.nanolett.6c04783",
         "pmid": "43222091",
         "doi": "10.1021/acs.nanolett.6c04783",
@@ -454,8 +294,8 @@ window.__YAOLAB_PAPERS__ = {
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.nanolett.6c04783",
         "pdf_url": "",
@@ -590,61 +430,6 @@ window.__YAOLAB_PAPERS__ = {
         "zh_summary": {
           "what": "发表于《Analytical chemistry》的论文《Machine Learning-Assisted Membrane-Confined DNA Hierarchical Profiling of Heterogeneous Cellular Mechanics and Associated Fluidity》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Profiling both cellular mechanical forces and membrane fluidity within the same living cell can provide insights into their coupled regulation。",
           "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 dnazyme、t cell 等关键技术或靶点进行设计、机理探索或性能验证。",
-          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
-          "source": "rule"
-        }
-      },
-      {
-        "id": "doi:10.21203/rs.3.rs-11898069/v1",
-        "pmid": "",
-        "doi": "10.21203/rs.3.rs-11898069/v1",
-        "title": "Programmable tetrahedral DNA nanoplatform integrates molecular logic and redox- responsive therapy to suppress ovarian tumor regrowth",
-        "abstract": "Abstract Background: Postoperative regrowth and DNA-repair-associated therapeutic resistance remain major challenges in ovarian cancer. Integrating molecular recognition with complementary tumor-cell killing mechanisms within a programmable nanostructure may improve the control of residual disease. Results: We engineered FDAL-RON-tFNA, a tetrahedral DNA nanoplatform combining folate-assisted targeting, a CA125/HE4-dependent AND-logic fluorescence reporter, RAD51-targeting siRNA, and disulfide-linked olaparib- and nigericin-bearing modules. Simultaneous recognition of CA125 and HE4 preferentially activated the fluorescence reporter, whereas glutathione promoted cargo-release-associated chromatographic signals, further enhanced by biomarker preactivation. In ovarian cancer cells, FDAL-RON-tFNA suppressed RAD51 expression, enhanced DNA-damage-associated signaling, and induced GSDMD-associated pyroptotic responses accompanied by inflammatory mediator release. Transcriptomic profiling identified changes in DNA-repair, cell-cycle, redox, and stress-response programs. The platform inhibited tumor growth in subcutaneous xenograft and peritoneal dissemination models. In immunocompetent mice, a murine-adapted IGFBP3/PD-L1 dual-aptamer formulation suppressed tumor growth, accompanied by increased dendritic-cell maturation, CD8⁺ T-cell activation, and type I interferon-associated responses. Perioperative administration reduced postoperative regrowth of residual tumors, while previously treated mice exhibited improved distant tumor rechallenge control and increased memory-phenotype CD8⁺ T-cell populations. Conclusions: This study highlights a modular DNA nanotechnology strategy that links biomarker-dependent molecular reporting with reduction-responsive therapeutic delivery and coordinated DNA-repair- and pyroptosis-associated antitumor effects. Such an approach may provide a basis for controlling residual ovarian tumors and limiting regrowth.",
-        "authors": [
-          "Wang C",
-          "Yao M",
-          "Xie J",
-          "Lu Y",
-          "Chen Y",
-          "Mao X",
-          "Lu C",
-          "Sun P"
-        ],
-        "journal": "Research Square",
-        "pub_date": "2026-12-15",
-        "pub_types": [
-          "preprint"
-        ],
-        "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
-        "is_preprint": true,
-        "url": "https://doi.org/10.21203/rs.3.rs-11898069/v1",
-        "pdf_url": "",
-        "primary_group": "cell",
-        "cross_groups": [],
-        "scores": {
-          "cell": 10.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 0.0
-        },
-        "total_score": 10.5,
-        "matched_keywords": [
-          "aptamer",
-          "dna nanotechnology"
-        ],
-        "zh_subtopics": [
-          "适配体门控/DNA逻辑电路",
-          "DNA纳米支架/膜受体调控"
-        ],
-        "zh_reason": "【预印本】契合细胞组「适配体门控/DNA逻辑电路 / DNA纳米支架/膜受体调控」方向，命中关键技术/靶点：aptamer、dna nanotechnology。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "发表于《Research Square》的论文《Programmable tetrahedral DNA nanoplatform integrates molecular logic and redox- responsive therapy to suppress ovarian tumor regrowth》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Abstract Background: Postoperative regrowth and DNA-repair-associated therapeutic resistance remain major challenges in ovarian cancer。",
-          "innovation": "该研究属于预印本成果，重点围绕 aptamer、dna nanotechnology 等关键技术或靶点进行设计、机理探索或性能验证。",
           "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
           "source": "rule"
         }
@@ -885,11 +670,11 @@ window.__YAOLAB_PAPERS__ = {
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.nanolett.6c04434",
-        "pdf_url": "",
+        "pdf_url": "https://doi.org/10.1021/acs.nanolett.6c04434",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -1137,6 +922,63 @@ window.__YAOLAB_PAPERS__ = {
           "innovation": "提出“生物学启发的局部构象模板+β-链延伸”从头设计策略，利用高热稳定性微蛋白（HS-31熔点76 °C，BB-6至90 °C未完全去折叠）锁定无序蛋白的局部β-发夹构象态，突破了靶向无序蛋白缺乏刚性结合口袋的瓶颈。",
           "help": "对蛋白组（黄燕方向）的AI结合蛋白与功能蛋白从头设计具有直接借鉴意义：其“生成式设计+无细胞快筛+噬菌体展示扩增+NMR/足迹法表征”闭环流程，可用于指导靶向柔性表位或疾病聚集蛋白的高稳健微蛋白结合剂研发。",
           "source": "ai"
+        }
+      },
+      {
+        "id": "doi:10.64898/2026.12.18.775093",
+        "pmid": "",
+        "doi": "10.64898/2026.12.18.775093",
+        "title": "De novo designed protein induces p53-mediated anticancer activity",
+        "abstract": "The tumor suppressor p53 is frequently inactivated in tumors through mechanisms such as mutation or through suppression of wild-type (WT) p53 by its negative regulator MDM2. Restoring WT p53 activity by inhibiting the MDM2-p53 interaction is therefore a promising therapeutic strategy. However, current approaches rely on small-molecule and peptide antagonists of MDM2, and none has resulted in an approved therapy. An alternative is to target the p53 transactivation domain (TAD) itself. Because the TAD is intrinsically disordered, it has remained undruggable by traditional structure-based approaches. Here, we use de novo protein design to generate binders of the MDM2-binding region of the p53 TAD. The designed binders induce diverse non-canonical conformations in the TAD, and the lead candidate binds with nanomolar affinity. The crystal structure of the complex confirms the design, in which the TAD adopts an extended conformation, unlike the helical conformation of its native binding partners. When delivered intracellularly, mediated by HP peptide coacervates, the binder induces p53-mediated cell death in cancer cells. Our findings show that de novo designed proteins can target the disordered p53 TAD and produce p53-dependent anticancer activity.",
+        "authors": [
+          "Stevens A",
+          "Neo QY",
+          "Vosselman T",
+          "Lohkamp B",
+          "Sharma P",
+          "Miserez A",
+          "Kannan P",
+          "Lane DP"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-20",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)+OpenAlex",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.18.775093",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/20/2026.12.18.775093.full.pdf",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 12.5,
+          "probe": 3.5,
+          "cas": 9.0
+        },
+        "total_score": 13.0,
+        "matched_keywords": [
+          "de novo protein",
+          "protein design",
+          "binder"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：de novo protein、protein design、binder；同时交叉关联Cas 组。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《bioRxiv》的论文《De novo designed protein induces p53-mediated anticancer activity》围绕AI从头设计/配体结合方向开展研究，核心聚焦：The tumor suppressor p53 is frequently inactivated in tumors through mechanisms such as mutation or through suppression of wild-type (WT) p53 by its negative re。",
+          "innovation": "该研究属于预印本成果，重点围绕 de novo protein、protein design、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+          "source": "rule"
         }
       },
       {
@@ -2020,104 +1862,108 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.1021/jacs.6c22948",
-        "pmid": "43188933",
-        "doi": "10.1021/jacs.6c22948",
-        "title": "Rectangular Macrocycle-Assisted Assembly of Charge-Transfer Cocrystals for Near-Infrared Photodetection",
-        "abstract": "Organic near-infrared (NIR) photodetectors hold great promise for next-generation biological imaging, optical communications, and night-vision technologies. However, extending the spectral response range of organic semiconductors beyond 1000 nm while maintaining efficient charge transport remains a formidable challenge, limiting the development of high-performance NIR photodetectors. Herein, we report a rigid rectangular macrocycle acceptor-assisted cocrystal strategy for constructing NIR optoelectronic materials. As a preorganized acceptor module, the 2NDI macrocycle interacts with different donor molecules and facilitates their assembly into three 1D charge-transfer (CT) cocrystals featuring similar donor-acceptor π-π stacking superstructures. With increasing donor strength, the CT cocrystals exhibit progressively narrowed bandgaps, accompanied by a red shift of the absorption edges from 842 to 995 nm and further to 1195 nm, providing a fundamental understanding of the superstructure-property relationship in organic NIR cocrystals. In particular, the DPTTA•2NDI cocrystal exhibits a low bandgap of 1.04 eV with pronounced NIR-II absorption. Benefiting from the continuous π-π stacking pathways, it displays typical hole transport behavior, which enables the construction of phototransistor devices with amplified photoresponse. Consequently, the device achieves a high photoresponsivity exceeding 960.4 A·W1- and a specific detectivity of 6.22 × 1013 Jones under 1000 nm illumination, which represents a rare example of macrocycle-based cocrystals for efficient NIR photodetection. Moreover, the 1D cocrystal arrays further enable proof-of-concept NIR optical communication, highlighting their great potential for integrated optoelectronic information technologies. This macrocycle-assisted cocrystal strategy establishes a universal platform for NIR optoelectronic materials, offering broad prospects for the development of advanced organic long-wavelength photodetectors.",
+        "id": "doi:10.1021/jacs.6c17854",
+        "pmid": "43196749",
+        "doi": "10.1021/jacs.6c17854",
+        "title": "Metabolically-Selective Super-Resolution Imaging Reveals Bacterial Capsular Polysaccharide Dynamics During Antimicrobial Tolerance-To-Resistance Evolution",
+        "abstract": "Antimicrobial tolerance (AMT) is a key mechanism by which bacteria survive antibiotic treatment. Long-term AMT can result in the emergence of populations with antimicrobial resistance (AMR). However, chemical tools for the in situ monitoring of AMT-mediated bacterial dynamics are all but unknown. Here, we develop a new super-resolution metabolic imaging strategy for the target-selective imaging of capsular polysaccharides (CPS; the outmost glycan layer surrounding pathogenic bacteria) during the AMT-to-AMR evolution of Escherichia coli (E. coli). Using stochastic optical reconstruction microscopy, we visualize accentuated CPS biosynthesis and outer-membrane localization in situ under the stress of antibiotics. Specifically, we observe a gradually thickened bacterial CPS layer from AMT to AMR, with the latter phenotype (AMR) exhibiting significantly attenuated phagocytosis by macrophages. Using RNA sequencing, we identify upregulated sugar-transport and copper ion-detoxification pathways associated with bacterial AMR, as well as evidence that copper ions enhance the susceptibility of E. coli to antibiotics.",
         "authors": [
-          "Ji A",
-          "Tan W",
-          "Duan S",
-          "Chen RQ",
-          "Qiao M",
-          "Wang X",
-          "Li J",
-          "Sun H"
+          "Gan HQ",
+          "Hu XL",
+          "Gui WZ",
+          "Sessler JL",
+          "Zhu WH",
+          "Tian H",
+          "He XP"
         ],
         "journal": "Journal of the American Chemical Society",
-        "pub_date": "2026-12-15",
+        "pub_date": "2026-12-16",
         "pub_types": [
           "journal article"
         ],
         "oa_type": "",
         "source": "PubMed",
         "is_preprint": false,
-        "url": "https://doi.org/10.1021/jacs.6c22948",
+        "url": "https://doi.org/10.1021/jacs.6c17854",
         "pdf_url": "",
         "primary_group": "probe",
         "cross_groups": [],
         "scores": {
           "cell": 0.0,
           "protein": 0.0,
-          "probe": 14.5,
+          "probe": 10.5,
           "cas": 0.0
         },
-        "total_score": 24.5,
+        "total_score": 20.5,
         "matched_keywords": [
-          "near-infrared",
-          "nir-ii"
+          "super-resolution"
         ],
         "zh_subtopics": [
           "近红外/超分辨与分子探针"
         ],
-        "zh_reason": "【CNS / JACS / Angew】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：near-infrared、nir-ii。",
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：super-resolution。",
         "journal_tier": "S",
         "journal_priority": 4,
         "journal_tier_label": "CNS / JACS / Angew",
         "rna_probe_focus": false,
         "zh_summary": {
-          "what": "针对>1000 nm有机近红外光电器件响应与载流子传输难兼顾的问题，作者利用矩形大环受体2NDI诱导组装出三种1D电荷转移共晶，吸收边从842 nm红移至1195 nm。DPTTA•2NDI带隙低至1.04 eV，在1000 nm下光响应度超960.4 A·W^-1，探测率达6.22×10^13 Jones。",
-          "innovation": "利用刚性预组织的2NDI矩形大环作为受体模块，精准调控不同给体分子组装形成具有连续π-π堆积通道的1D电荷转移超结构，系统揭示了D-A超结构与带隙窄化（至NIR-II区）及空穴传输性能的构效关系，并实现NIR光通信概念验证。",
-          "help": "对探针组/旷实的近红外分子探针研发具有跨界材料启发意义：通过大环受体预组织诱导电荷转移共晶并将吸收红移至1195 nm（NIR-II窗口）的超分子策略，可为课题组设计长波长NIR-II有机光敏分子、光声及光电生物传感材料提供结构参考。",
+          "what": "针对抗生素耐受（AMT）向耐药（AMR）演化缺乏原位监测工具的问题，作者建立代谢选择性超分辨成像策略，结合STORM与RNA测序，揭示大肠杆菌从AMT到AMR演化中荚膜多糖（CPS）层增厚、AMR菌被巨噬细胞吞噬减弱，且糖转运与铜离子解毒通路上调、铜离子可增强抗生素敏感性。",
+          "innovation": "区别于传统难以原位分辨细菌表层聚糖动态的方法，该研究将代谢糖标记选择性与单分子定位超分辨成像结合，在纳米尺度直接捕获抗生素压力下细菌最外层CPS合成及外膜定位演化，并联合转录组解析金属解毒通路关联。",
+          "help": "对探针组（旷实）微生物成像课题具直接启发：可借鉴代谢选择性标记与STORM联用策略，开发靶向致病菌表层多糖或膜结构的荧光探针，用于耐药演化原位示踪及宿主免疫逃逸过程的实时可视化解析。",
           "source": "ai"
         }
       },
       {
-        "id": "doi:10.1073/pnas.2627093123",
-        "pmid": "43191611",
-        "doi": "10.1073/pnas.2627093123",
-        "title": "Structural basis of BRD4 association with P-TEFb",
-        "abstract": "Cyclin-dependent kinases (CDKs) dynamically regulate RNA Polymerase (Pol) II during each stage of transcription. Phosphorylation of RNA Pol II and associated transcription factors by CDKs enables stage-specific exchange of factors. CDK9 and a cyclin partner (CYCT1, T2, or K) comprise the Positive Transcription Elongation Factor-b (P-TEFb) complex, which is responsible for releasing RNA Pol II from promoter proximal pausing into processive elongation. P-TEFb activity is stimulated by bromodomain-containing Protein 4 (BRD4); however, the structural basis for BRD4 association with P-TEFb has remained unclear. Using cryogenic-electron microscopy, AlphaFold modeling, and biochemical probing, we show that the P-TEFb interacting domain of BRD4 (BRD4-PID) interacts with P-TEFb via the C-lobe of CDK9 and the second cyclin box of CYCT1. The BRD4 binding surface on CDK9 is also used by super elongation complex component AFF4. Our analysis indicates that BRD4 may stimulate P-TEFb activity by remodeling the kinase αC helix relative to previous structures. Finally, P-TEFb activity is restricted when bound to the 7SK RNP complex. We show that in addition to BRD4-PID, the AFF4 N terminus can release P-TEFb from the 7SK RNP complex. Together, these findings define how P-TEFb activity is regulated by its incorporation into distinct complexes.",
+        "id": "doi:10.1016/j.cell.2026.10.008",
+        "pmid": "43020031",
+        "doi": "10.1016/j.cell.2026.10.008",
+        "title": "A single-cell and spatial 3D multi-omic atlas of developing human basal ganglia",
+        "abstract": "Human basal ganglia (BG) neurons and inhibitory interneurons originate in the ganglionic eminences (GEs), transient structures in the ventral prenatal brain. This study delineates the specification and maturation of GEs and GE-derived neurons using single-nucleus methyl-3C sequencing (snm3C-seq), spatial transcriptomics, and single-molecule chromatin + RNA imaging, and we found heterogeneous temporal progression across GE subregions. Spiny projection neurons (SPNs), the principal cells of the BG, acquire distinct subtypes through synchronized 3D-epigenomic remodeling, in contrast to the asynchronous maturation of other neuron types. Oligodendrocyte differentiation involves a transient short-range chromatin state during infancy, showing that the short-range and long-range chromatin conformations previously linked to terminal glial and neuronal fates can also be transient. The temporal cortex matured epigenomically faster than other cortical regions during this period. Lastly, SPNs were enriched in genetic risk for neuropsychiatric disease. Our study extends findings on unique 3D-epigenomic dynamics during human brain development.",
         "authors": [
-          "Mohamed AA",
-          "Vos SM"
+          "Heffel MG",
+          "Xu H",
+          "Pastor-Alonso O",
+          "Li X",
+          "Baig MS",
+          "Ghoor RI",
+          "Li R",
+          "Kern C"
         ],
-        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-        "pub_date": "2026-12-15",
+        "journal": "Cell",
+        "pub_date": "2026-11-12",
         "pub_types": [
           "journal article"
         ],
         "oa_type": "",
         "source": "PubMed",
         "is_preprint": false,
-        "url": "https://doi.org/10.1073/pnas.2627093123",
+        "url": "https://doi.org/10.1016/j.cell.2026.10.008",
         "pdf_url": "",
         "primary_group": "probe",
         "cross_groups": [],
         "scores": {
           "cell": 0.0,
-          "protein": 3.0,
-          "probe": 14.0,
-          "cas": 0.0
+          "protein": 0.0,
+          "probe": 7.0,
+          "cas": 3.5
         },
-        "total_score": 24.0,
+        "total_score": 17.0,
         "matched_keywords": [
-          "structural basis"
+          "rna imaging"
         ],
         "zh_subtopics": [
           "探针组核心相关"
         ],
-        "zh_reason": "【CNS / JACS / Angew】契合探针组「探针组核心相关」方向，命中关键技术/靶点：structural basis。",
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「探针组核心相关」方向，命中关键技术/靶点：rna imaging。",
         "journal_tier": "S",
         "journal_priority": 4,
         "journal_tier_label": "CNS / JACS / Angew",
         "rna_probe_focus": false,
         "zh_summary": {
-          "what": "为揭示BRD4激活转录延伸因子P-TEFb的结构基础，作者综合冷冻电镜、AlphaFold建模与生化分析，证实BRD4-PID结合CDK9的C叶与CYCT1第二细胞周期蛋白盒，重塑激酶αC螺旋，且BRD4-PID与AFF4 N端均可将P-TEFb从7SK RNP复合物中释放。",
-          "innovation": "首次阐明BRD4-PID识别P-TEFb的高分辨结构界面，发现其在CDK9上的结合位点与超级延伸复合体组分AFF4重叠，并提出BRD4通过重塑激酶αC螺旋激活P-TEFb的新机制，揭示了P-TEFb在不同调控复合物及7SK RNP间动态切换的分子基础。",
-          "help": "对探针组/旷实研究转录调控与RNP复合物动态监测有参考价值：该工作揭示了P-TEFb与7SK非编码RNA核糖核蛋白复合物（7SK RNP）之间受BRD4和AFF4竞争释放的精密结构界面，可启发课题组围绕7SK RNP解离或BRD4-CDK9互作开发靶向分子探针与调控工具。",
-          "source": "ai"
+          "what": "发表于《Cell》的论文《A single-cell and spatial 3D multi-omic atlas of developing human basal ganglia》围绕探针组核心相关方向开展研究，核心聚焦：Human basal ganglia (BG) neurons and inhibitory interneurons originate in the ganglionic eminences (GEs), transient structures in the ventral prenatal brain。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 rna imaging 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
         }
       },
       {
@@ -2507,30 +2353,83 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.1038/s41467-026-79127-y",
-        "pmid": "43193489",
-        "doi": "10.1038/s41467-026-79127-y",
-        "title": "Continuous directed evolution using engineered human B cell lines",
-        "abstract": "The B cells of the human immune system have evolved somatic hypermutation (SHM) mechanisms that introduce mutations at the immunoglobulin genomic loci at a significantly higher frequency than the rest of the genome thereby allowing them to evolve antibody sequences without compromising fitness due to genome-wide mutations. Inspired by these observations, here we develop a continuous directed evolution platform in human B cell lines (CODE-HB) that repurposes the SHM mechanisms to a stable, non-immunoglobulin genomic locus of the human B cell lines to continuously evolve cytosolic and surface displayed proteins with a broad mutational spectrum comprising of substitutions, deletions and insertions. Using our human B cell surface display platform and CODE-HB, we evolve neutralizing antibodies targeting avian influenza and escape variants of influenza. Given the modularity and simplicity of CODE-HB, we anticipate that this platform can be used for rapidly evolving biotechnologically relevant biomolecules directly in human cells.",
+        "id": "doi:10.1002/anie.5852472",
+        "pmid": "43224852",
+        "doi": "10.1002/anie.5852472",
+        "title": "Metal-Coordination Strain Drives Domain Swapping in De Novo Metalloproteins",
+        "abstract": "Metalloprotein folding remains poorly understood owing to the intricate coupling between metal coordination and global protein structure. We engineered a modular single-chain platform that connects zinc-binding coiled-coil modules via loops of varying length and rigidity, thereby enabling systematic dissection of this interplay. Crystal structures and solution speciation showed that metal ligation can distort helical packing through metal-coordination strain, while short loops introduce backbone strain even in apo proteins; both forms of strain can be relieved through domain swapping, which restores canonical geometries at oligomeric interfaces stabilized by Trp-Trp stacking. Comparisons of metal-free (apo) and zinc-bound (holo) forms, together with targeted mutations, showed that extending loops eliminated or minimized backbone strain, thereby revealing the contribution of metal-coordination strain; shorter Asp-His motifs generated greater strain than Glu-His motifs, whereas exogenous imidazole remodeled domain swapping in the holo state. These results establish metal-coordination strain as a significant factor linking local coordination chemistry to global folding outcomes, alongside backbone strain, with implications for de novo metalloprotein design, structure prediction, functional enzyme engineering and supramolecular assemblies.",
         "authors": [
-          "Bram S",
-          "Orea DJ",
-          "Lindsey G",
-          "Zi S",
-          "Quenneville J",
-          "Xu H",
-          "Leach S",
-          "Guthmiller JJ"
+          "Du G",
+          "Sun X",
+          "Zhang Y",
+          "Liu M",
+          "Long J",
+          "Liu L",
+          "Xiang S",
+          "Zhang SQ"
         ],
-        "journal": "Nature communications",
-        "pub_date": "2026-11-06",
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-21",
         "pub_types": [
           "journal article"
         ],
         "oa_type": "",
         "source": "PubMed",
         "is_preprint": false,
-        "url": "https://doi.org/10.1038/s41467-026-79127-y",
+        "url": "https://doi.org/10.1002/anie.5852472",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 4.5,
+          "probe": 3.5,
+          "cas": 9.0
+        },
+        "total_score": 19.0,
+        "matched_keywords": [
+          "protein design",
+          "enzyme engineering"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：protein design、enzyme engineering。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Metal-Coordination Strain Drives Domain Swapping in De Novo Metalloproteins》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Metalloprotein folding remains poorly understood owing to the intricate coupling between metal coordination and global protein structure。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 protein design、enzyme engineering 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        }
+      },
+      {
+        "id": "doi:10.1021/jacs.6c19427",
+        "pmid": "43226011",
+        "doi": "10.1021/jacs.6c19427",
+        "title": "Catalytic Oxidation of Linear Alkanes to Alcohols Using O2 by an Iron Porphyrin Bearing Both \"Push\" and \"Pull\" Effects",
+        "abstract": "Oxidation of primary C-H bonds is a veritable challenge, and their oxidation to primary alcohols, achieved by molecular O2, is a long-term goal of the chemistry community, as it allows functionalization of hydrocarbons obtained from natural gas, providing access to cheap starting materials for organic synthesis. Analogs of Cytochrome P450 obtained via directed evolution have shown promising monooxygenation activity toward primary C-H bonds. However, artificial analogs have met with limited success. Previous attempts to generate high-valent oxidants via reductive activation of O2 using iron porphyrins with thiolate axial ligands did not result in monooxygenation of primary C-H bonds. Reductive activation of O2 using thiolate-bound iron porphyrins on self-assembled monolayers on Au electrodes has emerged as a new promising strategy in artificial monooxygenation. However, to date, oxidation of primary C-H bonds has not been reported. Using an iron porphyrin that includes both \"push\" and \"pull\" effects allows monooxygenation of primary C-H bonds of unfunctionalized alkanes to their corresponding primary alcohols with >104 turnover numbers. Electronic structure calculations indicate that the combination of both \"push\" and \"pull\" effects allows access to very strong high-valent oxidants, which can hydroxylate primary C-H bonds of long-chain alkanes at room temperature. The \"push\" effect of the axial thiolate ligand enhances the pKa, while the \"pull\" effect exerted by a distal protonated amine group increases the E0 of these oxidants, resulting in oxidants that can monooxygenate C-H bonds having BDFE > 100 kcal mol-1.",
+        "authors": [
+          "Sengupta S",
+          "Roy T",
+          "Samanta S",
+          "Hazra S",
+          "Barman S",
+          "Jana B",
+          "Dey A"
+        ],
+        "journal": "Journal of the American Chemical Society",
+        "pub_date": "2026-12-22",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/jacs.6c19427",
         "pdf_url": "",
         "primary_group": "cas",
         "cross_groups": [],
@@ -2538,9 +2437,9 @@ window.__YAOLAB_PAPERS__ = {
           "cell": 0.0,
           "protein": 0.0,
           "probe": 0.0,
-          "cas": 19.25
+          "cas": 5.5
         },
-        "total_score": 29.25,
+        "total_score": 15.5,
         "matched_keywords": [
           "directed evolution"
         ],
@@ -2553,10 +2452,10 @@ window.__YAOLAB_PAPERS__ = {
         "journal_tier_label": "CNS / JACS / Angew",
         "rna_probe_focus": false,
         "zh_summary": {
-          "what": "借鉴人B细胞体细胞高频突变（SHM）机制，作者建立人B细胞系连续定向进化平台CODE-HB。将SHM重定向至稳定非免疫球蛋白位点，在不损害细胞适应度下对胞质及表面蛋白进行含替换、缺失和插入的连续进化，成功演化出抗禽流感及逃逸株中和抗体。",
-          "innovation": "相比需体外建库或缺乏人源翻译后修饰的细菌/酵母进化平台，CODE-HB将内源SHM精准靶向非免疫球蛋白稳态位点，直接产生点突变及插入缺失多元突变谱，在天然人源细胞环境下完成高效连续蛋白演化。",
-          "help": "对Cas组（雷春阳）CRISPR效应蛋白及功能蛋白定向进化具重要借鉴：可参考CODE-HB将SHM靶向特定基因组位点的连续演化思路，探索在哺乳动物细胞原生环境中对Cas核酸酶活性或特异性进行连续迭代筛选。",
-          "source": "ai"
+          "what": "发表于《Journal of the American Chemical Society》的论文《Catalytic Oxidation of Linear Alkanes to Alcohols Using O2 by an Iron Porphyrin Bearing Both \"Push\" and \"Pull\" Effects》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Oxidation of primary C-H bonds is a veritable challenge, and their oxidation to primary alcohols, achieved by molecular O2, is a long-term goal of the chemistry。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
         }
       },
       {
@@ -2678,6 +2577,66 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
+        "id": "doi:10.1021/acs.analchem.6c06298",
+        "pmid": "43226202",
+        "doi": "10.1021/acs.analchem.6c06298",
+        "title": "A Portable Split-crRNA/Cas12a-Based Signal-Amplification Platform Integrated with Hairpin-Engineered Background Suppression for Rapid and Sensitive Detection of AMI-Associated microRNAs",
+        "abstract": "MicroRNAs (miRNAs) are stable post-transcriptional regulators present in circulation. Following acute myocardial infarction (AMI), their expression profiles undergo rapid disease-specific perturbations, positioning them as high-potential candidate biomarkers for clinical application. However, conventional methods need specialized equipment and complex procedures, limiting POCT applicability. In this study, we successfully developed a portable detection platform, which for the first time integrates the split-crRNA CRISPR-Cas12a with a hairpin-structured RNA activator complex to achieve 512-/1024-fold and 1024-/8192-fold sensitivity improvements over traditional Cas12a and Cas13a for miR-499/miR-208a, respectively. Target-triggered trans-cleavage releases functional RNAs as recyclable spacers for cyclic Cas12a activation, enabling ultrasensitive AMI-miRNA detection. More importantly, our platform obviates the requirement for Cas13a by engineering crRNAs to confer RNA-target specificity, thereby reducing reagent costs without compromising analytical performance. Furthermore, hairpin RNA complex activators possess both target-specific recognition and steric hindrance regulation capabilities, which can effectively suppress non-specific cleavage and substantially reduce false-positive signals. When further coupled with lateral flow assay (LFA) strips, this completely eliminates reliance on large fluorescence readers. Only plasma sample heating and simple sample loading are required to achieve a femtomolar (fM) detection limit after 45 min of CRISPR reaction, which achieves 100% sensitivity in clinical samples, consistent with stem-loop RT-qPCR and enhancing its clinical feasibility and reliability.",
+        "authors": [
+          "Pan A",
+          "Zhu Y",
+          "Zhu Z",
+          "Lin Y",
+          "Qian K",
+          "Ji H",
+          "Wu M",
+          "Wu L"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-22",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06298",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 5.5,
+          "cas": 82.75
+        },
+        "total_score": 87.75,
+        "matched_keywords": [
+          "trans-cleavage",
+          "cas12a",
+          "cas13a",
+          "cas12",
+          "cas13",
+          "crrna",
+          "lateral flow",
+          "microrna"
+        ],
+        "zh_subtopics": [
+          "Cas功能改造/检测工程"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程」方向，命中关键技术/靶点：trans-cleavage、cas12a、cas13a、cas12。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《A Portable Split-crRNA/Cas12a-Based Signal-Amplification Platform Integrated with Hairpin-Engineered Background Suppression for Rapid and Sensitive Detection of AMI-Associated microRNAs》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：MicroRNAs (miRNAs) are stable post-transcriptional regulators present in circulation。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 trans-cleavage、cas12a、cas13a、cas12、cas13 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+          "source": "rule"
+        }
+      },
+      {
         "id": "doi:10.1021/acs.analchem.6c06310",
         "pmid": "43202703",
         "doi": "10.1021/acs.analchem.6c06310",
@@ -2737,122 +2696,6 @@ window.__YAOLAB_PAPERS__ = {
           "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 trans-cleavage、cas12a、cas13a、detectr、sherlock 等关键技术或靶点进行设计、机理探索或性能验证。",
           "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
           "source": "rule"
-        }
-      },
-      {
-        "id": "doi:10.1093/nar/gkag1365",
-        "pmid": "43190380",
-        "doi": "10.1093/nar/gkag1365",
-        "title": "Modular split-trigger synergistic activation enables a programmable Cas13-12 system",
-        "abstract": "Achieving precise control of CRISPR-Cas trans-cleavage depends on understanding how nucleic acid activators engage Cas effectors, yet the fundamental principles of split-trigger activation of Cas12a remain unclear. Here, we uncover the mechanistic determinants that enable fragmented nucleic acids to collectively initiate Cas12a activity. We show that split triggers bearing external extensions fully support the R-loop formation, whereas internal extensions that disrupt the spacer complementarity abolish Csa12a activation. We further demonstrate that covalent linkage of split-trigger fragments prevents R-loop propagation, revealing that Cas12a's activation strictly requires two physically independent split fragments. Together, these findings establish a synergistic split-trigger activation mechanism in which synergistic hybridization of two individual fragments nucleates and extends the Cas12a R-loop with high efficiency. Conceptually, this mechanism enables a Cas13-Cas12 architecture that transforms CRISPR diagnostics from a one-target one-Cas ribonucleoprotein (RNP) paradigm into a highly amplifying process in which a single target molecule activates numerous downstream Cas RNPs. Building on this principle, we show that the cleavage of a rationally designed linear DNA-RNA-DNA mediator by LbuCas13a generates optimally configured split triggers for Cas12a activation, thereby coupling RNA recognition to large-scale Cas12a activation without enzymatic preamplification. The resulting split trigger activated Cas13-Cas12 system achieves amplification-free detection down to 1 copy/µl in approximately 15 min and maintains robust performance in complex biological (serum, saliva) and environmental (mud) matrices. This work establishes a generalizable strategy for engineering programmable CRISPR networks with high Cas RNP activation multiplicity for ultrasensitive molecular diagnostics.",
-        "authors": [
-          "Sang R",
-          "Mavaneh AM",
-          "Goldys EM",
-          "Deng F"
-        ],
-        "journal": "Nucleic acids research",
-        "pub_date": "2026-12-15",
-        "pub_types": [
-          "journal article",
-          "research support, non-u.s. gov't"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1093/nar/gkag1365",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": -4.0,
-          "probe": -4.0,
-          "cas": 50.0
-        },
-        "total_score": 55.0,
-        "matched_keywords": [
-          "trans-cleavage",
-          "cas12a",
-          "cas13a",
-          "amplification-free",
-          "cas12",
-          "cas13",
-          "molecular diagnostics",
-          "diagnostics"
-        ],
-        "zh_subtopics": [
-          "Cas功能改造/检测工程",
-          "生物分析/生物检测"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程 / 生物分析/生物检测」方向，命中关键技术/靶点：trans-cleavage、cas12a、cas13a、amplification-free。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "作者揭示Cas12a激活严格依赖两个物理独立分裂触发片段协同杂交成核并延伸R-loop（共价连接或破坏间隔区互补均抑制激活）。据此构建Cas13-Cas12级联系统，由LbuCas13a切割DNA-RNA-DNA中介体释放分裂触发子，实现免预扩增1 copy/µL检测（约15分钟）且抗血清、唾液和泥浆干扰。",
-          "innovation": "突破“单靶标激活单个Cas RNP”的传统诊断范式，首次阐明物理独立分裂触发子的R-loop协同延伸规律，通过Cas13a切割中介体级联生成大量触发子放大Cas12a激活倍数，摆脱等温预扩增依赖并兼顾复杂基质耐受性。",
-          "help": "直击Cas组（雷春阳）Cas功能改造与检测工程方向：可将物理独立分裂触发子激活机制与DNA-RNA-DNA中介体模块引入组内CRISPR级联诊断体系，开发无需预扩增、抗血清/唾液基质干扰的超灵敏快速核酸检测试剂。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1093/nar/gkag1369",
-        "pmid": "43190383",
-        "doi": "10.1093/nar/gkag1369",
-        "title": "Excision of the disease-causing C9ORF72 repeat expansion with fully chemically protected Cas12a CRISPR RNAs",
-        "abstract": "CRISPR-Cas systems offer great potential for therapeutic correction of genetic mutations. However, persistent expression of CRISPR (clustered regularly interspaced short palindromic repeats) components delivered via viral vectors can trigger immune responses and elevate off-target risks. While transient, non-viral delivery methods, such as lipid nanoparticles, provide a safer alternative, their clinical utility is hindered by limited stability of the CRISPR RNA (crRNA) component and effective extrahepatic delivery, particularly to the brain. Chemical modification of crRNA can enhance both metabolic stability and delivery options. Here, we demonstrate that the Cas12a crRNA tolerates 2'-fluoro modifications and phosphorothioate linkage chemistry, thereby protecting all positions while maintaining robust editing. When applied to targeted removal of the GGGGCC repeat expansion that causes C9ORF72-mediated frontotemporal dementia and amyotrophic lateral sclerosis, fully chemically protected crRNA matched the performance of unmodified crRNA at repeat excision and reduction of toxic RNA foci. Our in vitro findings establish highly functional, chemically stabilized crRNA designs to help advance therapeutic gene editing using the CRISPR-Cas12a system.",
-        "authors": [
-          "Barber HM",
-          "Sasu EK",
-          "Eddington SB",
-          "Pater AA",
-          "Dhakal A",
-          "Bosmeny MS",
-          "Chilamkurthy R",
-          "Azzouzi FE"
-        ],
-        "journal": "Nucleic acids research",
-        "pub_date": "2026-12-15",
-        "pub_types": [
-          "journal article",
-          "research support, non-u.s. gov't",
-          "research support, n.i.h., extramural"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1093/nar/gkag1369",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 46.0
-        },
-        "total_score": 51.0,
-        "matched_keywords": [
-          "cas12a",
-          "cas12",
-          "crrna",
-          "crispr"
-        ],
-        "zh_subtopics": [
-          "Cas功能改造/检测工程"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程」方向，命中关键技术/靶点：cas12a、cas12、crrna、crispr。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对LNP等非病毒递送Cas12a时crRNA稳定性不足限制脑部基因治疗的难题，作者证明Cas12a crRNA耐受全位点2'-氟与硫代磷酸酯（PS）化学保护。在C9ORF72相关FTD与ALS体外模型中，全保护crRNA切除致病GGGGCC重复及减少毒性RNA聚集体效果与未修饰crRNA相当。",
-          "innovation": "克服部分修饰防护不足或过度修饰致Cas失活的瓶颈，首次证实Cas12a crRNA全位点引入2'-氟代糖环与硫代磷酸酯骨架修饰后仍保持完整靶向编辑活性，为非病毒肝外及中枢神经系统基因治疗奠定分子稳定性基础。",
-          "help": "对Cas组（雷春阳）Cas12a工程化改造具直接参考价值：全位点2'-氟与硫代磷酸酯修饰方案可用于提升体外粗样本检测或胞内递送中crRNA的抗核酸酶降解能力，显著延长Cas12a RNP在复杂环境中的工作寿命。",
-          "source": "ai"
         }
       },
       {
@@ -3134,113 +2977,6 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.1021/acs.analchem.6c06273",
-        "pmid": "43190674",
-        "doi": "10.1021/acs.analchem.6c06273",
-        "title": "Rational Design of Metal Aerogels with High Self-Cascading Enzyme-Mimetic Activity for Portable Colorimetric Glucose Sensing",
-        "abstract": "Self-cascade nanozymes integrating sequential enzyme-mimetic reactions within a unified catalytic architecture hold great promise for practical biosensing, yet rational coordination of multiple catalytic functions remains challenging. Here, a ternary AuNiFe aerogel nanozyme is engineered to couple glucose oxidase (GOD)-like glucose oxidation with peroxidase (POD)-like H2O2 activation for high-performance colorimetric glucose sensing. Mechanistic studies combining experiments and density functional theory calculations reveal that the hierarchical AuNi/Ni(OH)2 interface strengthens glucose adsorption and lowers the dehydrogenation barrier, whereas Fe incorporation facilitates H2O2 dissociation and •OH generation while partially suppressing glucose oxidation, creating a trade-off between GOD-like and POD-like activities. By balancing these competing functions at 7.5% Fe, the optimized AuNiFe aerogel achieves a self-cascade activity 120.1- and 7.1-fold higher than those of Au and AuNi aerogels, respectively. The resulting high cascade efficiency enables selective glucose detection over 0.02-6 mM with excellent reproducibility and long-term stability. Furthermore, integration of the AuNiFe7.5% aerogel into paper-based sensing and microfluidic platforms, combined with smartphone-assisted color analysis, yields portable glucose quantification in human serum and sweat, with results in good agreement with reference methods. This work establishes the rational coordination of complementary enzyme-mimetic activities as a general design principle for high-efficiency self-cascade nanozymes, offering a versatile framework for portable colorimetric bioanalysis.",
-        "authors": [
-          "Li X",
-          "Ye J",
-          "Mao L",
-          "Wan X",
-          "Hu X",
-          "Fan H",
-          "Wang J",
-          "Tan L"
-        ],
-        "journal": "Analytical chemistry",
-        "pub_date": "2026-12-15",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.analchem.6c06273",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 11.5
-        },
-        "total_score": 16.5,
-        "matched_keywords": [
-          "biosensing",
-          "bioanalysis",
-          "microfluidic"
-        ],
-        "zh_subtopics": [
-          "生物传感/生物传感器",
-          "生物分析/生物检测"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：biosensing、bioanalysis、microfluidic。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对自级联纳米酶多活性位点难理性协同的问题，作者设计耦合类GOD与POD活性的AuNiFe气凝胶纳米酶。实验与DFT揭示AuNi/Ni(OH)2界面降低脱氢能垒，Fe促进•OH生成但部分抑制糖氧化；7.5% Fe时自级联活性较Au和AuNi分别提升120.1与7.1倍，联合纸基/微流控与手机实现0.02–6 mM血清和汗液葡萄糖定量。",
-          "innovation": "不同于经验试错制备纳米酶的常规方法，该工作结合实验与DFT计算阐明双类酶活性竞争权衡机制，提出7.5% Fe精准配比调控原则，并与纸基微流控及智能手机色度分析集成构建便携POCT比色传感平台。",
-          "help": "对Cas组（雷春阳）生物传感与POCT器件开发具借鉴意义：可将DFT指导的多金属级联催化优化及纸基微流控/智能手机比色读出模块引入CRISPR或核酸联用比色传感体系，提升现场即时检测的放大效率与便携性。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1021/acsnano.6c14783",
-        "pmid": "",
-        "doi": "10.1021/acsnano.6c14783",
-        "title": "Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein",
-        "abstract": "Protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. Repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than concentrated in a single hydrophobic core. Here, we used single-molecule optical tweezers, intramolecular cross-linking, and molecular dynamics simulations to dissect the folding landscape of DHR14R, a de novo designed helical repeat protein with a deep-learning-redesigned sequence. By introducing site-specific intramolecular cross-links, we imposed defined boundary conditions on the repeat array and directly manipulated its mechanical folding pathway. DHR14R unfolds reversibly from its mechanically weakest boundary, the N-terminus, through a series of discrete intermediates. Refolding begins with the formation of a three-helix seed rather than a complete two-helix repeat, showing that the structural repeat is not the elementary cooperative folding unit. Preformed terminal interfaces accelerate folding, indicating that seed formation is rate-limiting. Stabilizing both termini eliminates the low-force terminal-fraying pathway and forces disruption of internal interfaces, increasing mechanical stability more than 2-fold. Together, these results show that mechanical stability in a modular repeat protein is pathway-limited rather than simply determined by local structure stability. Eliminating weak boundary pathways can reroute the pathway and expose a much higher mechanical rupture barrier. This establishes intramolecular cross-linking as a strategy for rationally reshaping folding landscapes in designed proteins.",
-        "authors": [
-          "Mélanie Weiss",
-          "Anna Lisa Heit",
-          "Lukas F. Milles",
-          "Johannes Stigler"
-        ],
-        "journal": "ACS Nano",
-        "pub_date": "2026-12-15",
-        "pub_types": [],
-        "oa_type": "article",
-        "source": "OpenAlex",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acsnano.6c14783",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/08/02/2026.07.31.741961.full.pdf",
-        "primary_group": "cas",
-        "cross_groups": [
-          "protein"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 6.5,
-          "probe": 0.0,
-          "cas": 8.0
-        },
-        "total_score": 13.0,
-        "matched_keywords": [
-          "protein design",
-          "single-molecule"
-        ],
-        "zh_subtopics": [
-          "生物分析/生物检测",
-          "蛋白质设计/定向进化"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物分析/生物检测 / 蛋白质设计/定向进化」方向，命中关键技术/靶点：protein design、single-molecule；同时交叉关联蛋白组。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "作者联合单分子光镊、位点特异性分子内交联与分子动力学模拟解析重设计螺旋重复蛋白DHR14R的折叠景观。发现其从最弱N端经离散中间态可逆展开，再折叠以三螺旋晶核（非两螺旋单元）为限速步骤；双端交联消除末端解链路径并迫使内部界面断裂，使力学稳定性提高2倍以上。",
-          "innovation": "突破局域结构稳定性决定力学强度的传统认知，在单分子层面证实模块化重复蛋白稳定性受限于最薄弱边界解折叠路径，通过分子内交联精准封闭末端脆弱路径即可重塑折叠景观并暴露高内部界面断裂势垒，实现力学强度倍增。",
-          "help": "对Cas组（雷春阳）蛋白支架改造与稳定性设计富有启发：在构建工程化重复蛋白识别支架或高耐受性生物传感蛋白元件时，可应用分子内交联封闭末端弱界面路径的策略，从折叠动力学层面提升人工蛋白结构稳定性。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.1021/acsnano.6c15377",
         "pmid": "43219247",
         "doi": "10.1021/acsnano.6c15377",
@@ -3453,26 +3189,131 @@ window.__YAOLAB_PAPERS__ = {
           "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
           "source": "rule"
         }
+      },
+      {
+        "id": "doi:10.21203/rs.3.rs-12038167/v1",
+        "pmid": "",
+        "doi": "10.21203/rs.3.rs-12038167/v1",
+        "title": "Laboratory evolution reveals cell envelope remodeling as a mechanism of hop tolerance in Lactobacillus brevis",
+        "abstract": "Abstract In this study, ARTP (Atmospheric Room-Temperature Plasma) combined with laboratory-directed evolution was used to improve the hop tolerance of Lactobacillus brevis JFB3001. A genetically stable mutant strain JFB3001-1 was acquired, which was capable of growth under the stress of 40 IBU bitterness. Genome resequencing identified 143 mutation sites distributed in 27 genes of JFB3001-1. Transcriptional detection of seven heavily mutated genes showed that two genes were significantly upregulated and one was obviously downregulated. Transmission electron microscopy results presented that the average cell length, perimeter and cell wall thickness of JFB3001-1 were 93.09%, 98.81% and 92.54% of the original strain, accompanied by decreased intracellular staining contrast. Biochemical tests revealed that the content of cell wall teichoic acids increased by 157.02%. The contents of oleic acid and linoleic acid in cell membranes increased by 256.99% and 572.22%, respectively. Further verification on membrane permeability and intracellular macromolecule leakage confirmed that JFB3001-1 could effectively inhibit abnormal membrane leakage under hop stress.",
+        "authors": [
+          "wang j",
+          "lu m",
+          "zhang m",
+          "zheng f",
+          "liu c",
+          "niu c",
+          "li q"
+        ],
+        "journal": "Research Square",
+        "pub_date": "2026-12-17",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.21203/rs.3.rs-12038167/v1",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 5.5
+        },
+        "total_score": 6.0,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【预印本】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Research Square》的论文《Laboratory evolution reveals cell envelope remodeling as a mechanism of hop tolerance in Lactobacillus brevis》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Abstract In this study, ARTP (Atmospheric Room-Temperature Plasma) combined with laboratory-directed evolution was used to improve the hop tolerance of Lactobac。",
+          "innovation": "该研究属于预印本成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        }
+      },
+      {
+        "id": "doi:10.64898/2026.12.15.774159",
+        "pmid": "",
+        "doi": "10.64898/2026.12.15.774159",
+        "title": "Tuning Productive and Nonproductive Pathway Partitioning to Boost Cre-loxP Recombination Efficiency",
+        "abstract": "Serine site-specific recombinases usually achieve unidirectionality by recognizing two distinct sites to generate a non-recombinable product. Simple tyrosine recombinases, such as Cre/loxP, act on identical sites and appear reversible, potentially limiting editing efficiency. Combining biochemical assays with cryoEM, we captured conformational snapshots of Cre/loxP complexes throughout recombination and identified competing productive and nonproductive pathways. In the productive pathway, sequential synapsis and desynapsis of the N-terminal domains drive the first and second strand exchanges. After recombination, the complex adopts a nonproductive conformation that barely catalyzes the reverse reaction. The balance between these pathways therefore determines editing efficiency. Combining high-throughput phenotyping with directed evolution, we identified variants that preferentially assemble into productive conformations, thereby markedly enhancing editing efficiency. These findings reveal a mechanism that limits Cre/loxP recombination and may constrain other simple tyrosine recombinases, while providing a strategy for engineering more efficient recombinases for genome editing and synthetic biology.",
+        "authors": [
+          "Chen X",
+          "Wang S",
+          "Zhang Y",
+          "Yang J",
+          "Yan L",
+          "Gao R",
+          "Chen F",
+          "Xu J"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-12-16",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.15.774159",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 5.5
+        },
+        "total_score": 6.0,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【预印本】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《bioRxiv》的论文《Tuning Productive and Nonproductive Pathway Partitioning to Boost Cre-loxP Recombination Efficiency》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Serine site-specific recombinases usually achieve unidirectionality by recognizing two distinct sites to generate a non-recombinable product。",
+          "innovation": "该研究属于预印本成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        }
       }
     ]
   }
 };
 window.__YAOLAB_ARCHIVE_INDEX__ = {
-  "updated_at": "2026-12-22 06:55:18",
-  "total_archived": 244,
+  "updated_at": "2026-12-23 06:23:38",
+  "total_archived": 251,
   "months": [
     {
       "month": "2026-12",
       "label": "2026年12月 归档",
       "file": "data/archive/2026-12.json",
-      "total": 244,
+      "total": 251,
       "counts": {
         "cell": 28,
-        "protein": 38,
-        "probe": 68,
-        "cas": 110
+        "protein": 39,
+        "probe": 69,
+        "cas": 115
       },
-      "updated_at": "2026-12-22 06:55:18"
+      "updated_at": "2026-12-23 06:23:38"
     }
   ]
 };
