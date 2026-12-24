@@ -2074,5 +2074,35 @@
     "innovation": "在不改造原有BiFC构建体的前提下，巧妙利用双纳米抗体协同桥接将弱荧光互补信号“即插即用”地转换为高信噪比、适合高通量酶标仪读出的定量BRET信号。",
     "help": "贴合Cas组（雷春阳）生物传感与蛋白质工具改造方向：双纳米抗体桥接NanoLuc的通用模块化BRET转导策略，可借鉴用于将Cas蛋白构象重排或核酸酶介导的弱荧光互补事件转化为高信噪比（高Z′因子）的免激发光、高通量均相检测读出。",
     "source": "ai"
+  },
+  "doi:10.1038/s41467-026-79686-0": {
+    "what": "发表于《Nature communications》的论文《Near-infrared plasmonic response in hyperdoped silicon nanoantennas for all-silicon photodetection》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Plasmonic materials enable subwavelength confinement of light through the collective response of free carriers, but their operational spectral range is typicall。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 near-infrared 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+    "source": "rule"
+  },
+  "doi:10.1002/anie.1091528": {
+    "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Bioinspired Metal-Nonmetal Dual-Site Catalyst Drives Ultrahigh-Sensitive Electrochemical Detection of Uric Acid》围绕生物传感/生物传感器方向开展研究，核心聚焦：The critical need for monitoring uric acid (UA) levels associated with various chronic diseases has driven the development of electrochemical point-of-care test。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 point-of-care、microfluidic、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1073/pnas.2625584123": {
+    "what": "发表于《Proceedings of the National Academy of Sciences of the United States of America》的论文《Histotripsy generates dynamic changes in plasma DNA concentrations, tissue compositions, and fragmentomic features》围绕生物传感/生物传感器方向开展研究，核心聚焦：Circulating cell-free DNA (cfDNA) has emerged as a promising biomarker with a wide range of applications in cancer detection and monitoring。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 cell-free 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.48550/arxiv.2612.33788": {
+    "what": "发表于《arXiv》的论文《Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design》围绕蛋白设计·A线方向开展研究，核心聚焦：Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging。",
+    "innovation": "该研究属于预印本成果，重点围绕 protein design、alphafold、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06244": {
+    "what": "发表于《Analytical chemistry》的论文《A Structure-Rearranged Hybridized Chain Reaction Strategy for Efficient miRNA Analysis in Living Cells》围绕生物传感/生物传感器方向开展研究，核心聚焦：Hybridization chain reaction (HCR) has emerged as a powerful enzyme-free nucleic acid amplification strategy for biosensing applications。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing、nucleic acid detection、microrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }

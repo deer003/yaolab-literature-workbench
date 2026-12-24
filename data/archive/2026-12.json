@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-23",
-    "updated_at": "2026-12-23 21:33:36",
-    "total_selected": 255,
+    "window_end": "2026-12-24",
+    "updated_at": "2026-12-24 06:33:33",
+    "total_selected": 260,
     "counts": {
       "cell": 28,
-      "protein": 40,
-      "probe": 70,
-      "cas": 117
+      "protein": 39,
+      "probe": 71,
+      "cas": 122
     }
   },
   "subgroups": {
@@ -781,8 +781,8 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.nanolett.6c04783",
         "pdf_url": "",
@@ -2071,61 +2071,6 @@
         "archived_at": "2026-12-06 17:33:31"
       },
       {
-        "id": "doi:10.1021/jacs.6c04842",
-        "pmid": "43222641",
-        "doi": "10.1021/jacs.6c04842",
-        "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA",
-        "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
-        "authors": [
-          "Mishra P",
-          "Chazin-Gray A",
-          "Lamon G",
-          "Tao K",
-          "Kim D",
-          "Baker D",
-          "Traaseth NJ"
-        ],
-        "journal": "Journal of the American Chemical Society",
-        "pub_date": "2026-12-21",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/jacs.6c04842",
-        "pdf_url": "",
-        "primary_group": "protein",
-        "cross_groups": [
-          "cas"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 4.5,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 14.5,
-        "matched_keywords": [
-          "protein design"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：protein design；同时交叉关联Cas 组。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对金黄色葡萄球菌多重耐药外排泵NorA缺乏抑制剂，结合计算蛋白设计与大肠杆菌共表达生长筛选，从86条微型蛋白库中获得先导抑制剂I-23（约7–8 kDa）。冷冻电镜结构证实I-23呈铁氧还蛋白样折叠，其β-发卡插入底物结合口袋且Arg邻近阴离子斑块，将NorA稳定于外向开放态；但其在金葡菌中尚未展现佐剂抑菌活性。",
-          "innovation": "首次以计算从头设计的微型蛋白作为细菌外排泵变构/口袋锁定抑制剂，并以高分辨cryo-EM揭示其多点界面阻断构象循环机制，同时明确指出现实瓶颈在于7–8 kDa微型蛋白穿透革兰氏阳性菌肽聚糖壁的能力。",
-          "help": "契合蛋白组（黄燕）AI蛋白从头设计与表达纯化方向。其“小型聚焦文库（86个）+大肠杆菌胞内共表达高通量筛选+冷冻电镜解析”闭环效率极高，可借鉴至膜蛋白或功能靶点微型结合蛋白的设计筛选，同时提醒关注跨膜/穿壁递送限制。",
-          "source": "ai"
-        },
-        "archived_at": "2026-12-22 06:55:18"
-      },
-      {
         "id": "doi:10.1038/s41586-026-11398-3",
         "pmid": "43199587",
         "doi": "10.1038/s41586-026-11398-3",
@@ -2202,11 +2147,11 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.nanolett.6c04434",
-        "pdf_url": "",
+        "pdf_url": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c04434/69576579/acs.nanolett.6c04434.pdf",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -2741,10 +2686,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.16.774716",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/17/2026.12.16.774716.full.pdf",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -2783,8 +2728,9 @@
         "title": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
         "abstract": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ ≥ 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ ≥ 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic's Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling.",
         "authors": [
-          "Xu S",
-          "Chen X"
+          "IterMIX Labs Team",
+          "Shihao Xu",
+          "Xindong Chen"
         ],
         "journal": "bioRxiv",
         "pub_date": "2026-12-18",
@@ -2792,10 +2738,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.12.769985",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.12.769985.full.pdf",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -3010,10 +2956,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.18.775121",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/19/2026.12.18.775121.full.pdf",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -3125,10 +3071,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.18.775093",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/20/2026.12.18.775093.full.pdf",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -5337,6 +5283,60 @@
           "source": "ai"
         },
         "archived_at": "2026-12-06 17:33:31"
+      },
+      {
+        "id": "doi:10.1038/s41467-026-79686-0",
+        "pmid": "43228730",
+        "doi": "10.1038/s41467-026-79686-0",
+        "title": "Near-infrared plasmonic response in hyperdoped silicon nanoantennas for all-silicon photodetection",
+        "abstract": "Plasmonic materials enable subwavelength confinement of light through the collective response of free carriers, but their operational spectral range is typically constrained by intrinsic carrier densities. Hyperdoped semiconductors offer a route to engineer plasmonic properties within a CMOS-compatible platform, yet their plasmonic response in silicon remains largely limited to the mid-infrared. Here we show that nanoantenna engineering extends the plasmonic response of phosphorus-hyperdoped silicon toward the near-infrared. The nanoantenna arrays exhibit tunable, polarization-dependent resonances in the 1-2 μm range, arising from geometry-driven localized modes on a Drude-like electronic background. Leveraging these effects, we realize all-silicon photoconductive detectors operating at 1.55 μm and room temperature, with a maximum bias-assisted responsivity of 0.58 A/W at 0.5 V. This response arises from plasmon-enhanced sub-bandgap absorption combined with trap-assisted photoconductive gain and therefore does not represent the intrinsic quantum efficiency. These results extend the spectral functionality of silicon photonics beyond its intrinsic absorption limits for integrated sensing, imaging, and optical communication.",
+        "authors": [
+          "Li R",
+          "Liu Y",
+          "Shaikh MS",
+          "Wang X",
+          "Georgiev Y",
+          "Sun X",
+          "Pang C",
+          "Jamshidi K"
+        ],
+        "journal": "Nature communications",
+        "pub_date": "2026-11-11",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41467-026-79686-0",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 10.5,
+          "cas": 0.0
+        },
+        "total_score": 20.5,
+        "matched_keywords": [
+          "near-infrared"
+        ],
+        "zh_subtopics": [
+          "近红外/超分辨与分子探针"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：near-infrared。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature communications》的论文《Near-infrared plasmonic response in hyperdoped silicon nanoantennas for all-silicon photodetection》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Plasmonic materials enable subwavelength confinement of light through the collective response of free carriers, but their operational spectral range is typicall。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 near-infrared 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-24 06:33:33"
       },
       {
         "id": "doi:10.1126/sciadv.aee7174",
@@ -7751,6 +7751,70 @@
         "archived_at": "2026-12-11 09:40:20"
       },
       {
+        "id": "doi:10.1021/jacs.6c04842",
+        "pmid": "43222641",
+        "doi": "10.1021/jacs.6c04842",
+        "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA",
+        "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
+        "authors": [
+          "Mishra P",
+          "Chazin-Gray A",
+          "Lamon G",
+          "Tao K",
+          "Kim D",
+          "Baker D",
+          "Traaseth NJ"
+        ],
+        "journal": "Journal of the American Chemical Society",
+        "pub_date": "2026-12-21",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex(学者追踪)",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/jacs.6c04842",
+        "pdf_url": "https://doi.org/10.1021/jacs.6c04842",
+        "tracked_scholar": {
+          "name_zh": "David Baker",
+          "name_en": "David Baker",
+          "institution": "华盛顿大学蛋白质设计研究所",
+          "line": "A线",
+          "role": "通讯/末作"
+        },
+        "force_group": "cas",
+        "primary_group": "cas",
+        "cross_groups": [
+          "protein"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 4.5,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 30.0,
+        "matched_keywords": [
+          "protein design"
+        ],
+        "zh_subtopics": [
+          "蛋白设计·A线",
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】命中 Cas 组追踪学者 David Baker（华盛顿大学蛋白质设计研究所·A线·通讯/末作），方向契合「蛋白设计·A线 / 蛋白质设计/定向进化」。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对金黄色葡萄球菌多重耐药外排泵NorA缺乏抑制剂，结合计算蛋白设计与大肠杆菌共表达生长筛选，从86条微型蛋白库中获得先导抑制剂I-23（约7–8 kDa）。冷冻电镜结构证实I-23呈铁氧还蛋白样折叠，其β-发卡插入底物结合口袋且Arg邻近阴离子斑块，将NorA稳定于外向开放态；但其在金葡菌中尚未展现佐剂抑菌活性。",
+          "innovation": "首次以计算从头设计的微型蛋白作为细菌外排泵变构/口袋锁定抑制剂，并以高分辨cryo-EM揭示其多点界面阻断构象循环机制，同时明确指出现实瓶颈在于7–8 kDa微型蛋白穿透革兰氏阳性菌肽聚糖壁的能力。",
+          "help": "契合蛋白组（黄燕）AI蛋白从头设计与表达纯化方向。其“小型聚焦文库（86个）+大肠杆菌胞内共表达高通量筛选+冷冻电镜解析”闭环效率极高，可借鉴至膜蛋白或功能靶点微型结合蛋白的设计筛选，同时提醒关注跨膜/穿壁递送限制。",
+          "source": "ai"
+        },
+        "archived_at": "2026-12-22 06:55:18"
+      },
+      {
         "id": "doi:10.1038/s41467-026-80211-6",
         "pmid": "",
         "doi": "10.1038/s41467-026-80211-6",
@@ -8249,6 +8313,63 @@
         "archived_at": "2026-12-17 09:55:31"
       },
       {
+        "id": "doi:10.1002/anie.1091528",
+        "pmid": "43234773",
+        "doi": "10.1002/anie.1091528",
+        "title": "Bioinspired Metal-Nonmetal Dual-Site Catalyst Drives Ultrahigh-Sensitive Electrochemical Detection of Uric Acid",
+        "abstract": "The critical need for monitoring uric acid (UA) levels associated with various chronic diseases has driven the development of electrochemical point-of-care testing technologies for rapid and accurate UA monitoring. However, most studies overlook multisite synergistic catalysis for the simultaneous activation of multiple hydrogen atoms involved in UA electrooxidation, resulting in limited sensitivity and substantial relative errors at physiologically relevant low UA levels. Inspired by the synergistic mechanism of amino and hydroxyl groups in uricase, we herein report a metal-nonmetal dual-site catalyst, atomically dispersed Fe-N4 sites with adjacent amino groups (FeNC-NH2), for ultrasensitive UA detection. Beyond the conventional role of Fe-OH sites in UA adsorption and proton transfer, adjacent amino functional groups form hydrogen-bonding interactions with UA, further enhancing UA adsorption and inducing N─H bond polarization. The existence of metal-nonmetal dual sites facilitates proton-coupled electron transfer-driven dehydrogenation, resulting in an exceptional sensitivity of 1.206 µA µM-1 and a low detection limit of 0.093 µM, significantly outperforming most previously reported systems. Benefiting from the superior catalytic performance, a FeNC-NH2-based microfluidic electrochemical sensing platform is constructed and enables sensitive detection of low-level UA in sweat. This work offers new insight into the biomimetic construction of multi-active-site catalysts for high-sensitivity electrochemical sensing.",
+        "authors": [
+          "Wang J",
+          "Jiang W",
+          "Wu Y",
+          "Li R",
+          "Xu L",
+          "Dong X",
+          "Zheng L",
+          "Hu L"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-23",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.1091528",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 14.75
+        },
+        "total_score": 24.75,
+        "matched_keywords": [
+          "point-of-care",
+          "microfluidic",
+          "electrochemical"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：point-of-care、microfluidic、electrochemical。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Bioinspired Metal-Nonmetal Dual-Site Catalyst Drives Ultrahigh-Sensitive Electrochemical Detection of Uric Acid》围绕生物传感/生物传感器方向开展研究，核心聚焦：The critical need for monitoring uric acid (UA) levels associated with various chronic diseases has driven the development of electrochemical point-of-care test。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 point-of-care、microfluidic、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-24 06:33:33"
+      },
+      {
         "id": "doi:10.1038/s41467-026-79183-4",
         "pmid": "43113646",
         "doi": "10.1038/s41467-026-79183-4",
@@ -8430,8 +8551,8 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1002/anie.5852472",
         "pdf_url": "",
@@ -9407,6 +9528,60 @@
         "archived_at": "2026-12-06 17:33:31"
       },
       {
+        "id": "doi:10.1073/pnas.2625584123",
+        "pmid": "43231543",
+        "doi": "10.1073/pnas.2625584123",
+        "title": "Histotripsy generates dynamic changes in plasma DNA concentrations, tissue compositions, and fragmentomic features",
+        "abstract": "Circulating cell-free DNA (cfDNA) has emerged as a promising biomarker with a wide range of applications in cancer detection and monitoring. Temporal profiles of cfDNA provide a real-time assessment of tumor burden and cellular turnover following therapeutic interventions. Here, we analyzed plasma cfDNA profiles in liver cancer patients undergoing histotripsy treatment, an emerging and minimally invasive method that ablates tumors via acoustic cavitation. Serial sampling revealed a marked increase in total plasma cfDNA concentrations (median, 20-fold) immediately after treatment, followed by rapid clearance and a commonly observed secondary peak at days 1 to 3 posttreatment. Tumor DNA fraction peaked within the first 3 d after histotripsy and was significantly higher than the pretreatment baseline (median, 20.1% vs. 1.4%). Leveraging the transiently induced surge in tumor DNA allowed enhanced characterization of tumor-associated molecular signatures for longitudinal monitoring, named \"Histotripsy-Enhanced Tumor Informed Analysis.\" The immediate posttreatment time points exhibited elevated contributions from hepatocytes and T- and B-lymphocytes in hepatocellular carcinoma cases and increased primary tumor-origin signals in metastatic cases. Notably, granulocyte-derived cfDNA was the major contributor to the secondary cfDNA concentration peak. Fragmentomic analysis revealed distinctive features of cfDNA immediately after histotripsy, including enrichment of subnucleosomal fragments, 5'G-end motifs, and nucleosomal patterns in mitochondrial DNA, reflecting cfDNA fragmentation patterns associated with mechanically induced cell death. This study improves the understanding of tumor destruction and physiological response and lays the foundation for future clinical applications of cfDNA in histotripsy treatment monitoring.",
+        "authors": [
+          "Malki Y",
+          "Chok KSH",
+          "Peng W",
+          "Lam WKJ",
+          "Schulz LSE",
+          "Zhou Q",
+          "Shi Y",
+          "Yu SCY"
+        ],
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "pub_date": "2026-12-23",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1073/pnas.2625584123",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 4.0
+        },
+        "total_score": 14.0,
+        "matched_keywords": [
+          "cell-free"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：cell-free。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Proceedings of the National Academy of Sciences of the United States of America》的论文《Histotripsy generates dynamic changes in plasma DNA concentrations, tissue compositions, and fragmentomic features》围绕生物传感/生物传感器方向开展研究，核心聚焦：Circulating cell-free DNA (cfDNA) has emerged as a promising biomarker with a wide range of applications in cancer detection and monitoring。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 cell-free 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-24 06:33:33"
+      },
+      {
         "id": "doi:10.64898/2026.12.03.771211",
         "pmid": "",
         "doi": "10.64898/2026.12.03.771211",
@@ -9543,6 +9718,71 @@
           "source": "ai"
         },
         "archived_at": "2026-12-17 09:55:31"
+      },
+      {
+        "id": "doi:10.48550/arxiv.2612.33788",
+        "pmid": "",
+        "doi": "10.48550/arxiv.2612.33788",
+        "title": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+        "abstract": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Reinforcement-based post-training can adapt the generator but is expensive for long denoising trajectories, while inference-time search improves candidate quality without updating the model. We introduce Search-Augmented Reinforcement Post-Training (SARP), which combines trajectory-free endpoint-based reinforcement with temporary supervision on high-reward endpoints discovered through reward-guided search. Across small-molecule binder, enzyme-design, and DNA-binder design tasks, SARP improves design quality under standard sampling. In small-molecule binder design, SARP decreases binding energy by up to 14.6 REU and RF3 min-iPAE by up to 2.2 Å relative to the pretrained model in the standard benchmark and also generalizes to five more held-out ligand targets. Across five enzyme targets, SARP produces 42.2 unique successes per 100 designs, compared with 11.2 for the pretrained model and 35.6 for DGPO. On three held-out DNA-binding targets, SARP achieves the best average min-iPAE, DNA-aligned backbone RMSD threshold pass rate, and ipTM, increasing the unique pass rate to 8.33%, compared with 3.33% for the pretrained model and 6% for DGPO. Independent AlphaFold3 cross-evaluation supports the original design-task improvements. Gradient analysis reveals increasing conflict between search supervision and reinforcement, motivating adaptive supervision schedules. Overall, SARP provides an effective post-training framework for all-atom protein generation without additional inference-time search.",
+        "authors": [
+          "Yanjing Li",
+          "Shayaan Uddin",
+          "Kieran Didi",
+          "Maxwell W. Kazman",
+          "Nathaniel Corley",
+          "Rafael I. Brent",
+          "Rohith Krishna",
+          "Fanglei Xue"
+        ],
+        "journal": "arXiv",
+        "pub_date": "2026-12-21",
+        "pub_types": [],
+        "oa_type": "preprint",
+        "source": "OpenAlex(学者追踪)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.48550/arxiv.2612.33788",
+        "pdf_url": "https://arxiv.org/pdf/2612.33788",
+        "force_group": "cas",
+        "tracked_scholar": {
+          "name_zh": "David Baker",
+          "name_en": "David Baker",
+          "institution": "华盛顿大学蛋白质设计研究所",
+          "line": "A线",
+          "role": "通讯/末作"
+        },
+        "primary_group": "cas",
+        "cross_groups": [
+          "protein"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 17.25,
+          "probe": 0.0,
+          "cas": 11.25
+        },
+        "total_score": 29.75,
+        "matched_keywords": [
+          "protein design",
+          "alphafold",
+          "binder"
+        ],
+        "zh_subtopics": [
+          "蛋白设计·A线",
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【预印本】命中 Cas 组追踪学者 David Baker（华盛顿大学蛋白质设计研究所·A线·通讯/末作），方向契合「蛋白设计·A线 / 蛋白质设计/定向进化」。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《arXiv》的论文《Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design》围绕蛋白设计·A线方向开展研究，核心聚焦：Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging。",
+          "innovation": "该研究属于预印本成果，重点围绕 protein design、alphafold、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-24 06:33:33"
       },
       {
         "id": "doi:10.64898/2026.12.05.771650",
@@ -12220,6 +12460,63 @@
           "source": "ai"
         },
         "archived_at": "2026-12-15 10:18:25"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c06244",
+        "pmid": "43230993",
+        "doi": "10.1021/acs.analchem.6c06244",
+        "title": "A Structure-Rearranged Hybridized Chain Reaction Strategy for Efficient miRNA Analysis in Living Cells",
+        "abstract": "Hybridization chain reaction (HCR) has emerged as a powerful enzyme-free nucleic acid amplification strategy for biosensing applications. However, conventional HCR systems often suffer from undesired spontaneous hairpin opening and leakage reactions in the absence of target molecules, resulting in elevated background signals and limited signal-to-background ratios. Herein, we develop a structured rearranged HCR strategy based on target-induced conformational switching for low background and highly sensitive nucleic acid detection. Through rational structural engineering of the SH1 probe, the probe preferentially maintains a stable preferred conformation in the absence of target molecules, effectively concealing the HCR initiation domain and suppressing nonspecific activation. Upon specific recognition of target microRNA, SH1 undergoes a target-triggered conformational switching process, leading to the exposure of the single-stranded region required for subsequent HCR assembly. This target-responsive structural regulation enables precise activation of the HCR process while minimizing background leakage in the absence of targets, thereby significantly improving the signal-to-background ratio. The proposed structured HCR strategy exhibits desirable sequence specificity and a limit of detection of 8.484 pM. It is promising for sensitive nucleic acid detection and provides a thermodynamically guided structural regulation approach to develop low background, high-performance enzyme-free nucleic acid amplification systems.",
+        "authors": [
+          "Cao JY",
+          "Yang WG",
+          "Su ML",
+          "Chen QL",
+          "Yang XH",
+          "Song QD",
+          "He XJ",
+          "Peng LL"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-23",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06244",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 11.5
+        },
+        "total_score": 16.5,
+        "matched_keywords": [
+          "biosensing",
+          "nucleic acid detection",
+          "microrna"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：biosensing、nucleic acid detection、microrna。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《A Structure-Rearranged Hybridized Chain Reaction Strategy for Efficient miRNA Analysis in Living Cells》围绕生物传感/生物传感器方向开展研究，核心聚焦：Hybridization chain reaction (HCR) has emerged as a powerful enzyme-free nucleic acid amplification strategy for biosensing applications。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing、nucleic acid detection、microrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-24 06:33:33"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c06273",

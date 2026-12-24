@@ -3,15 +3,15 @@ window.__YAOLAB_PAPERS__ = {
   "meta": {
     "lab": "YAO LAB",
     "title": "YAO LAB 文献情报工作台",
-    "updated_at": "2026-12-23 21:33:36",
-    "window_start": "2026-12-16",
-    "window_end": "2026-12-23",
-    "total_raw": 162,
-    "total_unique": 132,
-    "total_selected": 57,
+    "updated_at": "2026-12-24 06:33:33",
+    "window_start": "2026-12-17",
+    "window_end": "2026-12-24",
+    "total_raw": 199,
+    "total_unique": 160,
+    "total_selected": 55,
     "counts": {
       "cell": 6,
-      "protein": 11,
+      "protein": 9,
       "probe": 20,
       "cas": 20
     },
@@ -20,12 +20,10 @@ window.__YAOLAB_PAPERS__ = {
     "source_stats": {
       "pubmed_queries": 12,
       "epmc_preprint_queries": 5,
-      "openalex_queries": 1,
-      "cas_scholar_hits": 0,
-      "openalex_rate_limited": true,
-      "errors": [
-        "OpenAlex error (cell): HTTP 429 rate-limited for https://api.openalex.org/works?filter=from_publication_date%3A2026-12-16%2Cto_publication_date%3A202"
-      ]
+      "openalex_queries": 11,
+      "cas_scholar_hits": 5,
+      "openalex_rate_limited": false,
+      "errors": []
     }
   },
   "subgroups": {
@@ -296,8 +294,8 @@ window.__YAOLAB_PAPERS__ = {
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.nanolett.6c04783",
         "pdf_url": "",
@@ -596,116 +594,6 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.1021/jacs.6c04842",
-        "pmid": "43222641",
-        "doi": "10.1021/jacs.6c04842",
-        "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA",
-        "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
-        "authors": [
-          "Mishra P",
-          "Chazin-Gray A",
-          "Lamon G",
-          "Tao K",
-          "Kim D",
-          "Baker D",
-          "Traaseth NJ"
-        ],
-        "journal": "Journal of the American Chemical Society",
-        "pub_date": "2026-12-21",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/jacs.6c04842",
-        "pdf_url": "",
-        "primary_group": "protein",
-        "cross_groups": [
-          "cas"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 4.5,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 14.5,
-        "matched_keywords": [
-          "protein design"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：protein design；同时交叉关联Cas 组。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对金黄色葡萄球菌多重耐药外排泵NorA缺乏抑制剂，结合计算蛋白设计与大肠杆菌共表达生长筛选，从86条微型蛋白库中获得先导抑制剂I-23（约7–8 kDa）。冷冻电镜结构证实I-23呈铁氧还蛋白样折叠，其β-发卡插入底物结合口袋且Arg邻近阴离子斑块，将NorA稳定于外向开放态；但其在金葡菌中尚未展现佐剂抑菌活性。",
-          "innovation": "首次以计算从头设计的微型蛋白作为细菌外排泵变构/口袋锁定抑制剂，并以高分辨cryo-EM揭示其多点界面阻断构象循环机制，同时明确指出现实瓶颈在于7–8 kDa微型蛋白穿透革兰氏阳性菌肽聚糖壁的能力。",
-          "help": "契合蛋白组（黄燕）AI蛋白从头设计与表达纯化方向。其“小型聚焦文库（86个）+大肠杆菌胞内共表达高通量筛选+冷冻电镜解析”闭环效率极高，可借鉴至膜蛋白或功能靶点微型结合蛋白的设计筛选，同时提醒关注跨膜/穿壁递送限制。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1038/s41586-026-11398-3",
-        "pmid": "43199587",
-        "doi": "10.1038/s41586-026-11398-3",
-        "title": "Computational design of a zero-radius proximity labelling enzyme",
-        "abstract": "Accurate mapping of interactomes and organelle proteomes is foundational for achieving a molecular understanding of living cells1. Proximity labelling provides a powerful strategy, but existing enzymes2-4 and photocatalysts5,6 are limited by their spatial resolution, reliance on biotin and/or in vivo compatibility. Here we report FlexID, an engineered promiscuous ligase that catalyses the rapid attachment of diverse small-molecule probes to proximal endogenous proteins in living cells. Critically, FlexID operates through a zero-radius, direct-contact mechanism, offering superior spatial specificity compared with other proximity labelling methods. We engineered FlexID by combining sequence- and structure-trained computational models7-9 to increase the promiscuous activity and structural stability of our starting template, lipoic acid ligase. FlexID was used for in vivo proximity labelling, organelle proteome mapping, molecular glue target identification, and a high-throughput, fluorescence-based screen for drug-modulated protein-protein interactions. Our study shows that computational protein design methods can be harnessed to create mechanistically distinct proximity labelling enzymes and establishes FlexID as a flexible, high-resolution tool for mapping protein interactions and organelle proteomes in living cells.",
-        "authors": [
-          "Dai SA",
-          "Cavanagh PE",
-          "Qiang A",
-          "Geng Q",
-          "Zhang Z",
-          "Dwyer BG",
-          "Anguiano M",
-          "Lin C"
-        ],
-        "journal": "Nature",
-        "pub_date": "2026-12-16",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1038/s41586-026-11398-3",
-        "pdf_url": "",
-        "primary_group": "protein",
-        "cross_groups": [
-          "cas"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 4.5,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 14.5,
-        "matched_keywords": [
-          "protein design"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合",
-          "从头酶与功能蛋白"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合 / 从头酶与功能蛋白」方向，命中关键技术/靶点：protein design；同时交叉关联Cas 组。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对邻近标记空间分辨率与生物素依赖瓶颈，作者以硫辛酸连接酶为模板，结合序列和结构计算模型设计出广谱连接酶FlexID，实现活细胞内多种小分子探针对邻近内源蛋白的快速标记，并用于细胞器蛋白组测绘、分子胶靶点鉴定及药物调控蛋白互作高通量荧光筛选。",
-          "innovation": "不同于依赖自由基扩散或生物素的常规邻近标记法，FlexID通过零半径直接接触机制催化标记，显著提升空间特异性；同时以计算蛋白设计同步增强了起始连接酶的混杂催化活性与结构稳定性，拓展了非生物素小分子探针的活体兼容应用。",
-          "help": "对蛋白组（黄燕方向）的AI酶设计与功能蛋白改造极具启发：可借鉴“天然酶模板+序列/结构联合计算模型”思路提升工具酶混杂活性与稳定性，或将FlexID零半径标记与高通量荧光筛选体系引入蛋白互作网络解析及分子胶靶点发现。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.1021/acs.nanolett.6c04434",
         "pmid": "43222422",
         "doi": "10.1021/acs.nanolett.6c04434",
@@ -725,11 +613,11 @@ window.__YAOLAB_PAPERS__ = {
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.nanolett.6c04434",
-        "pdf_url": "",
+        "pdf_url": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c04434/69576579/acs.nanolett.6c04434.pdf",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -781,10 +669,10 @@ window.__YAOLAB_PAPERS__ = {
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.16.774716",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/17/2026.12.16.774716.full.pdf",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -822,8 +710,9 @@ window.__YAOLAB_PAPERS__ = {
         "title": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
         "abstract": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ ≥ 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ ≥ 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic's Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling.",
         "authors": [
-          "Xu S",
-          "Chen X"
+          "IterMIX Labs Team",
+          "Shihao Xu",
+          "Xindong Chen"
         ],
         "journal": "bioRxiv",
         "pub_date": "2026-12-18",
@@ -831,10 +720,10 @@ window.__YAOLAB_PAPERS__ = {
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.12.769985",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.12.769985.full.pdf",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -887,10 +776,10 @@ window.__YAOLAB_PAPERS__ = {
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.18.775121",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/19/2026.12.18.775121.full.pdf",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -920,65 +809,6 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.64898/2026.12.14.773951",
-        "pmid": "",
-        "doi": "10.64898/2026.12.14.773951",
-        "title": "De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation",
-        "abstract": "De novo protein design enables programmable molecular recognition, yet intrinsically disordered proteins (IDPs) remain challenging targets because they lack well-defined structural interfaces. α-synuclein (αSyn), a protein involved in synaptic vesicle regulation, undergoes pathological aggregation into amyloid fibrils associated with Parkinson's disease and related synucleinopathies. Selective stabilization of local conformational states offers a potential strategy for modulating amyloid assembly. Here, we use β-strand augmentation as a design principle and the αSyn segment encompassing the AS69-bound β-hairpin core as a biologically informed template to generate miniproteins that inhibit fibril formation. Combining generative protein design with rapid cell-free expression and biolayer interferometry (BLI), we identified BB-6, a single-domain miniprotein with a dissociation constant (KD) of 60.1 nM for full-length αSyn, from an initial panel of 24 designs. Flow-induced dispersion analysis (FIDA) independently supported recognition of full-length monomeric αSyn in solution, yielding an apparent KD of 31 nM. Subsequent phage-display screening of 1,000 computationally designed miniproteins expanded the sequence and predicted scaffold diversity of the binder panel. Selected fragment crystallizable (Fc) fusions exhibited apparent single-digit nanomolar binding affinities. BB-6 and HS-31 retained nanomolar binding to the familial Parkinson's disease-associated A53T and E46K variants. Chemical protein footprinting and residue-resolved nuclear magnetic resonance (NMR) measurements supported recognition of the intended αSyn region, while circular dichroism (CD) revealed binding-associated gains in ordered secondary structure. BB-6 exhibited low nonspecific binding in a baculovirus-particle enzyme-linked immunosorbent assay (BVP ELISA) in both His-tagged and Fc-fused formats. HS-31 displayed an apparent melting temperature of 76 °C, and BB-6 remained incompletely unfolded at 90 °C. Both miniproteins inhibited spontaneous aggregation at substoichiometric concentrations, reduced elongation-dominated seeded growth by more than 90% at equimolar concentrations relative to αSyn monomer. Together, these findings demonstrate that biologically informed conformational templates, generative protein design and experimental optimization enable the engineering of high-affinity, thermally robust miniproteins that modulate the assembly of IDPs, providing a framework for targeting pathological protein aggregation.",
-        "authors": [
-          "Bachas S",
-          "Tran VQ",
-          "Werner S",
-          "Collins KM",
-          "Kunka A",
-          "Sangkhapreecha P",
-          "Calman I",
-          "lawton a"
-        ],
-        "journal": "bioRxiv",
-        "pub_date": "2026-12-16",
-        "pub_types": [
-          "preprint"
-        ],
-        "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
-        "is_preprint": true,
-        "url": "https://doi.org/10.64898/2026.12.14.773951",
-        "pdf_url": "",
-        "primary_group": "protein",
-        "cross_groups": [
-          "cas"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 14.7,
-          "probe": 3.0,
-          "cas": 13.0
-        },
-        "total_score": 15.2,
-        "matched_keywords": [
-          "de novo protein",
-          "protein design",
-          "binder",
-          "generative"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合",
-          "从头酶与功能蛋白"
-        ],
-        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合 / 从头酶与功能蛋白」方向，命中关键技术/靶点：de novo protein、protein design、binder、generative；同时交叉关联Cas 组。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对固有无序蛋白α-突触核蛋白（αSyn）缺乏稳定界面的难题，作者以β-发夹核心区为模板开展生成式蛋白设计，经无细胞表达、BLI与千例噬菌体展示筛选获得微蛋白BB-6（KD=60.1 nM）和HS-31；二者可纳摩尔结合A53T/E46K突变体，等摩尔下抑制>90%种子介导纤维延伸。",
-          "innovation": "提出“生物学启发的局部构象模板+β-链延伸”从头设计策略，利用高热稳定性微蛋白（HS-31熔点76 °C，BB-6至90 °C未完全去折叠）锁定无序蛋白的局部β-发夹构象态，突破了靶向无序蛋白缺乏刚性结合口袋的瓶颈。",
-          "help": "对蛋白组（黄燕方向）的AI结合蛋白与功能蛋白从头设计具有直接借鉴意义：其“生成式设计+无细胞快筛+噬菌体展示扩增+NMR/足迹法表征”闭环流程，可用于指导靶向柔性表位或疾病聚集蛋白的高稳健微蛋白结合剂研发。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.64898/2026.12.18.775093",
         "pmid": "",
         "doi": "10.64898/2026.12.18.775093",
@@ -1000,10 +830,10 @@ window.__YAOLAB_PAPERS__ = {
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
+        "source": "EuropePMC(预印本)+OpenAlex",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.18.775093",
-        "pdf_url": "",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/20/2026.12.18.775093.full.pdf",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -1085,6 +915,60 @@ window.__YAOLAB_PAPERS__ = {
           "what": "针对血脑屏障（BBB）穿透蛋白评估依赖终末解剖、通量低的瓶颈，构建生物发光成像平台ACCESS：在神经元表面展示分裂萤光素酶，外周给药HiBiT标签蛋白入脑后即可非侵入定量读出。用其快速筛选抗人转铁蛋白受体（hTfR）纳米抗体并经正交生化验证，仅用2周小队列即完成剂量依赖、药代、给药途径与“特洛伊木马”载药验证。",
           "innovation": "将传统有创、终点式组织匀浆定量转化为活体可重复监测的分裂萤光素酶互补发光信号，以极小动物队列在数周内实现穿透效率与药代动力学同步高通量筛选，显著加速脑靶向生物药研发。",
           "help": "直接契合蛋白组（黄燕）从头酶/萤光素酶工程方向。可将自研高亮度从头萤光素酶或优化的分裂互补报告系统嵌入ACCESS式组织靶向展示架构，拓展至更多生理屏障穿透与活体蛋白递送效率的非侵入筛选。",
+          "source": "ai"
+        }
+      },
+      {
+        "id": "doi:10.64898/2026.12.18.774847",
+        "pmid": "",
+        "doi": "10.64898/2026.12.18.774847",
+        "title": "Zero-parameter protein binding energetics from dynamics with SOLARIS",
+        "abstract": "Deep-learning models resolve complex structures and generate de novo binder backbones, yet leave binding free-energy changes (ΔΔG) and solvent pose persistence unresolved. [1-3] Data-driven scores shrink strong hot spots or conflate monomer stability and conservation with binding, whereas physical methods split between costly alchemical sampling and uncalibrated endpoints. Here we introduce SOLARIS, a zero-parameter physical framework extracting calibrated single- and multi-site ΔΔG landscapes from one short wild-type explicit-solvent ensemble. Dipolar-ionic screening and pre-exponential scaling of electrostatic and Lennard-Jones energies by water's inverse optical dielectric constant calibrate all residue types, while joint truncation captures non-additive coupling. Across 544 substitutions in 41 soluble and membrane complexes, SOLARIS lowers error across all eight residue classes, outperforms parameter-trained models without shrinkage bias and preserves energetic signs. It outperforms AMBER thermodynamic integration at 55.6-fold lower logged GPU cost, matches 10- and 100-ns FEP+ with 137- to 1,368-fold less molecular dynamics sampling, and resolves 209 multi-site combinations. Across eight whole-domain scans and six de novo miniproteins, SOLARIS separates binding from monomer stability, pinpoints germinal-centre-enriched antibody affinity gains and protects exposed hydrophobic anchors. Paired with trajectory pose stability across 92 AlphaFold 3-filtered designs, it nearly doubles binder hit rates across five held-out targets. Pre-exponential continuum calibration of short reference ensembles thus bridges generative design and quantitative thermodynamics for rapid mutational triage.",
+        "authors": [
+          "Wei Xia",
+          "Yuzhi Xu",
+          "Fanyu Zhao",
+          "Zhenjia Gan",
+          "Xue Wu",
+          "Xintai Zhang",
+          "Yingfeng Zhang",
+          "John Z. H. Zhang"
+        ],
+        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "pub_date": "2026-12-18",
+        "pub_types": [],
+        "oa_type": "preprint",
+        "source": "OpenAlex",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.18.774847",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.18.774847.full.pdf",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 10.2,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 10.7,
+        "matched_keywords": [
+          "alphafold",
+          "binder",
+          "molecular dynamics",
+          "generative"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：alphafold、binder、molecular dynamics、generative。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "（bioRxiv预印本）针对深度学习模型难准确评估ΔΔG与溶剂构象稳定性的瓶颈，作者提出零参数物理框架SOLARIS，仅需单条短野生型显式溶剂MD系综，结合偶极-离子屏蔽、水逆光学介电常数指数前缩放及联合截断校准ΔΔG。在41个复合物544个突变上误差全面降低且无收缩偏倚，GPU成本较AMBER TI低55.6倍，精度比肩10–100 ns FEP+而采样少137–1368倍，可解209个多位点组合；在92个AF3筛选设计中将5个保留靶标的结合剂命中率近翻倍。",
+          "innovation": "无需拟合训练参数，通过连续介质校准直接从短WT MD轨迹提取非加性多位点ΔΔG，消除数据驱动打分的热点收缩偏倚，并解耦结合能与单体稳定性。",
+          "help": "契合蛋白组（黄燕）AI从头设计与结合蛋白改造方向：SOLARIS可作为AF3/生成设计后的低算力物理分诊工具，提升从头结合剂/酶的命中率，并用于评估Lanmodulin多位点突变对亲和力与稳定性的解耦贡献。",
           "source": "ai"
         }
       }
@@ -1647,58 +1531,6 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.1002/anie.1830350",
-        "pmid": "43199808",
-        "doi": "10.1002/anie.1830350",
-        "title": "Pyreneimide-Based Ratiometric NIR-II Photoacoustic Probe for H2S Imaging in Colorectal Cancer",
-        "abstract": "Photoacoustic (PA) imaging in the second near-infrared (NIR-II) window enables deep-tissue visualization but is hindered by the lack of small-molecule probes that combine biomarker activation with built-in self-calibration. Here, we report a molecular platform based on pyreneimide derivatives that addresses this challenge. Through linear π-extension and bay-position donor functionalization, we synthesized a library of chromophores whose absorption maxima are continuously tunable from the visible to the NIR‑II window. Density functional theory calculations corroborate the design rationale: π-extension narrows the HOMO-LUMO gap, and donor substitution imparts pronounced intramolecular charge-transfer (ICT) character. Systematic investigations reveal that this scaffold generally responds to hydrogen sulfide (H2S), where the aromatic system of perylene undergoes a reduction-protonation cascade, converting the probe molecule into a stable aromatic dianion with a new absorption band, while the original absorption remains invariant. Serving as a proof of concept, the optimized probe QDI, formulated as polymer-encapsulated nanoprobes (QDP), enables ratiometric PA imaging of endogenous H2S in both subcutaneous and orthotopic colorectal cancer mouse models, achieving a 5.7-fold enhancement in PA1255/PA790. These comparative results highlight the modular design of pyreneimide and demonstrate its potential as a promising platform for engineering activatable ratiometric NIR-II PA probes for precise molecular imaging of deep-seated tumors.",
-        "authors": [
-          "Yuan M",
-          "Cai M",
-          "Bao S",
-          "Fang X",
-          "Gao J",
-          "Yang H"
-        ],
-        "journal": "Angewandte Chemie (International ed. in English)",
-        "pub_date": "2026-12-16",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1002/anie.1830350",
-        "pdf_url": "",
-        "primary_group": "probe",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 17.0,
-          "cas": 0.0
-        },
-        "total_score": 27.0,
-        "matched_keywords": [
-          "near-infrared",
-          "nir-ii"
-        ],
-        "zh_subtopics": [
-          "近红外/超分辨与分子探针"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：near-infrared、nir-ii。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对自校准NIR-II光声小分子探针匮乏的难题，作者通过线性π扩展与湾位给体修饰合成波长覆盖可见至NIR-II区的芘酰亚胺分子库，将优选探针QDI制成聚合物纳米探针QDP，在皮下及原位结直肠癌小鼠中实现内源H2S比率光声成像，PA1255/PA790提升5.7倍。",
-          "innovation": "基于DFT揭示的“π扩展缩窄HOMO-LUMO能隙+给体增强ICT”机理，利用该骨架与H2S发生还原-质子化级联反应生成稳定芳香双阴离子，在产生新吸收带的同时保持原有吸收不变，由此构筑了内源性自校准比率光声响应平台。",
-          "help": "对探针组（旷实方向）的肿瘤微环境NIR-II比率光学/光声探针开发颇具启发：可参考芘酰亚胺母核的“还原-质子化生成稳定双阴离子”光声开关机制，将不变原吸收峰作为内参通道，提升深层肿瘤标志物定量成像的信噪比与精度。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.1021/jacs.6c18413",
         "pmid": "43125155",
         "doi": "10.1021/jacs.6c18413",
@@ -1915,29 +1747,30 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.1021/jacs.6c17854",
-        "pmid": "43196749",
-        "doi": "10.1021/jacs.6c17854",
-        "title": "Metabolically-Selective Super-Resolution Imaging Reveals Bacterial Capsular Polysaccharide Dynamics During Antimicrobial Tolerance-To-Resistance Evolution",
-        "abstract": "Antimicrobial tolerance (AMT) is a key mechanism by which bacteria survive antibiotic treatment. Long-term AMT can result in the emergence of populations with antimicrobial resistance (AMR). However, chemical tools for the in situ monitoring of AMT-mediated bacterial dynamics are all but unknown. Here, we develop a new super-resolution metabolic imaging strategy for the target-selective imaging of capsular polysaccharides (CPS; the outmost glycan layer surrounding pathogenic bacteria) during the AMT-to-AMR evolution of Escherichia coli (E. coli). Using stochastic optical reconstruction microscopy, we visualize accentuated CPS biosynthesis and outer-membrane localization in situ under the stress of antibiotics. Specifically, we observe a gradually thickened bacterial CPS layer from AMT to AMR, with the latter phenotype (AMR) exhibiting significantly attenuated phagocytosis by macrophages. Using RNA sequencing, we identify upregulated sugar-transport and copper ion-detoxification pathways associated with bacterial AMR, as well as evidence that copper ions enhance the susceptibility of E. coli to antibiotics.",
+        "id": "doi:10.1038/s41467-026-79686-0",
+        "pmid": "43228730",
+        "doi": "10.1038/s41467-026-79686-0",
+        "title": "Near-infrared plasmonic response in hyperdoped silicon nanoantennas for all-silicon photodetection",
+        "abstract": "Plasmonic materials enable subwavelength confinement of light through the collective response of free carriers, but their operational spectral range is typically constrained by intrinsic carrier densities. Hyperdoped semiconductors offer a route to engineer plasmonic properties within a CMOS-compatible platform, yet their plasmonic response in silicon remains largely limited to the mid-infrared. Here we show that nanoantenna engineering extends the plasmonic response of phosphorus-hyperdoped silicon toward the near-infrared. The nanoantenna arrays exhibit tunable, polarization-dependent resonances in the 1-2 μm range, arising from geometry-driven localized modes on a Drude-like electronic background. Leveraging these effects, we realize all-silicon photoconductive detectors operating at 1.55 μm and room temperature, with a maximum bias-assisted responsivity of 0.58 A/W at 0.5 V. This response arises from plasmon-enhanced sub-bandgap absorption combined with trap-assisted photoconductive gain and therefore does not represent the intrinsic quantum efficiency. These results extend the spectral functionality of silicon photonics beyond its intrinsic absorption limits for integrated sensing, imaging, and optical communication.",
         "authors": [
-          "Gan HQ",
-          "Hu XL",
-          "Gui WZ",
-          "Sessler JL",
-          "Zhu WH",
-          "Tian H",
-          "He XP"
+          "Li R",
+          "Liu Y",
+          "Shaikh MS",
+          "Wang X",
+          "Georgiev Y",
+          "Sun X",
+          "Pang C",
+          "Jamshidi K"
         ],
-        "journal": "Journal of the American Chemical Society",
-        "pub_date": "2026-12-16",
+        "journal": "Nature communications",
+        "pub_date": "2026-11-11",
         "pub_types": [
           "journal article"
         ],
         "oa_type": "",
         "source": "PubMed",
         "is_preprint": false,
-        "url": "https://doi.org/10.1021/jacs.6c17854",
+        "url": "https://doi.org/10.1038/s41467-026-79686-0",
         "pdf_url": "",
         "primary_group": "probe",
         "cross_groups": [],
@@ -1949,20 +1782,73 @@ window.__YAOLAB_PAPERS__ = {
         },
         "total_score": 20.5,
         "matched_keywords": [
-          "super-resolution"
+          "near-infrared"
         ],
         "zh_subtopics": [
           "近红外/超分辨与分子探针"
         ],
-        "zh_reason": "【CNS / JACS / Angew】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：super-resolution。",
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「近红外/超分辨与分子探针」方向，命中关键技术/靶点：near-infrared。",
         "journal_tier": "S",
         "journal_priority": 4,
         "journal_tier_label": "CNS / JACS / Angew",
         "rna_probe_focus": false,
         "zh_summary": {
-          "what": "针对抗生素耐受（AMT）向耐药（AMR）演化缺乏原位监测工具的问题，作者建立代谢选择性超分辨成像策略，结合STORM与RNA测序，揭示大肠杆菌从AMT到AMR演化中荚膜多糖（CPS）层增厚、AMR菌被巨噬细胞吞噬减弱，且糖转运与铜离子解毒通路上调、铜离子可增强抗生素敏感性。",
-          "innovation": "区别于传统难以原位分辨细菌表层聚糖动态的方法，该研究将代谢糖标记选择性与单分子定位超分辨成像结合，在纳米尺度直接捕获抗生素压力下细菌最外层CPS合成及外膜定位演化，并联合转录组解析金属解毒通路关联。",
-          "help": "对探针组（旷实）微生物成像课题具直接启发：可借鉴代谢选择性标记与STORM联用策略，开发靶向致病菌表层多糖或膜结构的荧光探针，用于耐药演化原位示踪及宿主免疫逃逸过程的实时可视化解析。",
+          "what": "发表于《Nature communications》的论文《Near-infrared plasmonic response in hyperdoped silicon nanoantennas for all-silicon photodetection》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Plasmonic materials enable subwavelength confinement of light through the collective response of free carriers, but their operational spectral range is typicall。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 near-infrared 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+          "source": "rule"
+        }
+      },
+      {
+        "id": "doi:10.1016/j.cell.2026.10.008",
+        "pmid": "43020031",
+        "doi": "10.1016/j.cell.2026.10.008",
+        "title": "A single-cell and spatial 3D multi-omic atlas of developing human basal ganglia",
+        "abstract": "Human basal ganglia (BG) neurons and inhibitory interneurons originate in the ganglionic eminences (GEs), transient structures in the ventral prenatal brain. This study delineates the specification and maturation of GEs and GE-derived neurons using single-nucleus methyl-3C sequencing (snm3C-seq), spatial transcriptomics, and single-molecule chromatin + RNA imaging, and we found heterogeneous temporal progression across GE subregions. Spiny projection neurons (SPNs), the principal cells of the BG, acquire distinct subtypes through synchronized 3D-epigenomic remodeling, in contrast to the asynchronous maturation of other neuron types. Oligodendrocyte differentiation involves a transient short-range chromatin state during infancy, showing that the short-range and long-range chromatin conformations previously linked to terminal glial and neuronal fates can also be transient. The temporal cortex matured epigenomically faster than other cortical regions during this period. Lastly, SPNs were enriched in genetic risk for neuropsychiatric disease. Our study extends findings on unique 3D-epigenomic dynamics during human brain development.",
+        "authors": [
+          "Heffel MG",
+          "Xu H",
+          "Pastor-Alonso O",
+          "Li X",
+          "Baig MS",
+          "Ghoor RI",
+          "Li R",
+          "Kern C"
+        ],
+        "journal": "Cell",
+        "pub_date": "2026-11-12",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1016/j.cell.2026.10.008",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 7.0,
+          "cas": 3.5
+        },
+        "total_score": 17.0,
+        "matched_keywords": [
+          "rna imaging"
+        ],
+        "zh_subtopics": [
+          "探针组核心相关"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「探针组核心相关」方向，命中关键技术/靶点：rna imaging。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "为解析人脑基底神经节（BG）发育中神经节隆起（GE）神经元谱系特化与成熟规律，作者综合单核甲基-3C测序（snm3C-seq）、空间转录组学与单分子染色质+RNA成像，构建了单细胞与空间3D多组学图谱。研究发现GE亚区时间进程异质，纹状体棘状投射神经元（SPNs）经同步化3D表观基因组重塑形成不同亚型；婴儿期少突胶质细胞分化呈现瞬时短程染色质状态；颞叶皮层表观遗传成熟快于其他皮层，且SPNs富集神经精神疾病遗传风险。",
+          "innovation": "整合snm3C-seq三维表观组、空间转录组与单分子染色质+RNA联合原位成像，在人脑发育尺度上揭示三维染色质构象（包括可逆瞬时短程状态）与细胞命运特化、疾病风险间的时空对应关系。",
+          "help": "针对探针组（旷实）活细胞/原位RNA成像方向：本文作为Cell级应用标杆，展示了单分子RNA成像与染色质三维构象及空间转录组联合解析的迫切需求与分析范式，可启发课题组发展高信噪比、多重化且兼容3D表观检测的新型荧光RNA或发光原位探针工具。",
           "source": "ai"
         }
       },
@@ -2198,6 +2084,69 @@ window.__YAOLAB_PAPERS__ = {
     ],
     "cas": [
       {
+        "id": "doi:10.1021/jacs.6c04842",
+        "pmid": "43222641",
+        "doi": "10.1021/jacs.6c04842",
+        "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA",
+        "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
+        "authors": [
+          "Mishra P",
+          "Chazin-Gray A",
+          "Lamon G",
+          "Tao K",
+          "Kim D",
+          "Baker D",
+          "Traaseth NJ"
+        ],
+        "journal": "Journal of the American Chemical Society",
+        "pub_date": "2026-12-21",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex(学者追踪)",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/jacs.6c04842",
+        "pdf_url": "https://doi.org/10.1021/jacs.6c04842",
+        "tracked_scholar": {
+          "name_zh": "David Baker",
+          "name_en": "David Baker",
+          "institution": "华盛顿大学蛋白质设计研究所",
+          "line": "A线",
+          "role": "通讯/末作"
+        },
+        "force_group": "cas",
+        "primary_group": "cas",
+        "cross_groups": [
+          "protein"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 4.5,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 30.0,
+        "matched_keywords": [
+          "protein design"
+        ],
+        "zh_subtopics": [
+          "蛋白设计·A线",
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】命中 Cas 组追踪学者 David Baker（华盛顿大学蛋白质设计研究所·A线·通讯/末作），方向契合「蛋白设计·A线 / 蛋白质设计/定向进化」。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对金黄色葡萄球菌多重耐药外排泵NorA缺乏抑制剂，结合计算蛋白设计与大肠杆菌共表达生长筛选，从86条微型蛋白库中获得先导抑制剂I-23（约7–8 kDa）。冷冻电镜结构证实I-23呈铁氧还蛋白样折叠，其β-发卡插入底物结合口袋且Arg邻近阴离子斑块，将NorA稳定于外向开放态；但其在金葡菌中尚未展现佐剂抑菌活性。",
+          "innovation": "首次以计算从头设计的微型蛋白作为细菌外排泵变构/口袋锁定抑制剂，并以高分辨cryo-EM揭示其多点界面阻断构象循环机制，同时明确指出现实瓶颈在于7–8 kDa微型蛋白穿透革兰氏阳性菌肽聚糖壁的能力。",
+          "help": "契合蛋白组（黄燕）AI蛋白从头设计与表达纯化方向。其“小型聚焦文库（86个）+大肠杆菌胞内共表达高通量筛选+冷冻电镜解析”闭环效率极高，可借鉴至膜蛋白或功能靶点微型结合蛋白的设计筛选，同时提醒关注跨膜/穿壁递送限制。",
+          "source": "ai"
+        }
+      },
+      {
         "id": "doi:10.1038/s41563-026-02833-x",
         "pmid": "43212297",
         "doi": "10.1038/s41563-026-02833-x",
@@ -2303,6 +2252,112 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
+        "id": "doi:10.1038/s41467-026-80874-1",
+        "pmid": "",
+        "doi": "10.1038/s41467-026-80874-1",
+        "title": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication",
+        "abstract": "Gene duplication has played a critical role in the evolutionary history of proteins, enabling complex multimers to emerge from simpler precursors. Yet in protein engineering, current methods for directed evolution do not exploit gene duplication, hampering access to the vast array of diverse variants that are only enriched in the presence of a wild-type copy. We establish a directed evolution strategy for multimeric proteins that harnesses gene duplication to compensate for metabolic burden and self-assembly fitness, allowing previously inaccessible variants to be enriched. Starting from a homomeric 240-mer capsid, gene duplication enables selection of both extreme homomeric variants and obligate heteromers. This strategy significantly expands engineering access to diverse high-performing variants, while also supporting a plausible model for evolutionary diversification of higher-order multimers in nature.",
+        "authors": [
+          "Rezwan Siddiquee",
+          "Felicia Lie",
+          "Taylor N. Szyszka",
+          "Alex Loustau",
+          "Michael P. Andreas",
+          "Tobias W. Giessen",
+          "Yu Heng Lau"
+        ],
+        "journal": "Nature Communications",
+        "pub_date": "2026-12-20",
+        "pub_types": [],
+        "oa_type": "article",
+        "source": "OpenAlex",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41467-026-80874-1",
+        "pdf_url": "https://www.nature.com/articles/s41467-026-80874-1_reference.pdf",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 19.25
+        },
+        "total_score": 29.25,
+        "matched_keywords": [
+          "directed evolution"
+        ],
+        "zh_subtopics": [
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对传统定向进化难以利用基因重复、导致仅在野生型共存时才富集的多聚体变体无法被筛选的局限，作者建立双补偿基因重复定向进化策略，通过引入野生型拷贝补偿代谢负担与自组装适应度。以同源240聚体衣壳蛋白为起点，该策略成功筛选出极端同源变体以及专性异源多聚体，显著拓宽了高阶多聚体蛋白的工程改造空间，并为自然界多聚体演化分化提供了实验支持。",
+          "innovation": "首次在工程化多聚体定向进化中系统利用“基因重复双补偿”机制，打破单体稳定性/组装适应度瓶颈，使传统单拷贝文库中被淘汰的极端突变体和专性异源组装体得以富集。",
+          "help": "对Cas组（雷春阳）蛋白质设计与定向进化方向具有重要方法论启发：针对多聚体功能蛋白、复合物或需要维持精密组装的改造体系，双补偿基因重复筛选策略可扩展可及突变空间，助力挖掘兼顾高活性与稳定组装的稀有变体（亦可供蛋白自组装研究跨组借鉴）。",
+          "source": "ai"
+        }
+      },
+      {
+        "id": "doi:10.1002/anie.1091528",
+        "pmid": "43234773",
+        "doi": "10.1002/anie.1091528",
+        "title": "Bioinspired Metal-Nonmetal Dual-Site Catalyst Drives Ultrahigh-Sensitive Electrochemical Detection of Uric Acid",
+        "abstract": "The critical need for monitoring uric acid (UA) levels associated with various chronic diseases has driven the development of electrochemical point-of-care testing technologies for rapid and accurate UA monitoring. However, most studies overlook multisite synergistic catalysis for the simultaneous activation of multiple hydrogen atoms involved in UA electrooxidation, resulting in limited sensitivity and substantial relative errors at physiologically relevant low UA levels. Inspired by the synergistic mechanism of amino and hydroxyl groups in uricase, we herein report a metal-nonmetal dual-site catalyst, atomically dispersed Fe-N4 sites with adjacent amino groups (FeNC-NH2), for ultrasensitive UA detection. Beyond the conventional role of Fe-OH sites in UA adsorption and proton transfer, adjacent amino functional groups form hydrogen-bonding interactions with UA, further enhancing UA adsorption and inducing N─H bond polarization. The existence of metal-nonmetal dual sites facilitates proton-coupled electron transfer-driven dehydrogenation, resulting in an exceptional sensitivity of 1.206 µA µM-1 and a low detection limit of 0.093 µM, significantly outperforming most previously reported systems. Benefiting from the superior catalytic performance, a FeNC-NH2-based microfluidic electrochemical sensing platform is constructed and enables sensitive detection of low-level UA in sweat. This work offers new insight into the biomimetic construction of multi-active-site catalysts for high-sensitivity electrochemical sensing.",
+        "authors": [
+          "Wang J",
+          "Jiang W",
+          "Wu Y",
+          "Li R",
+          "Xu L",
+          "Dong X",
+          "Zheng L",
+          "Hu L"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-23",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.1091528",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 14.75
+        },
+        "total_score": 24.75,
+        "matched_keywords": [
+          "point-of-care",
+          "microfluidic",
+          "electrochemical"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：point-of-care、microfluidic、electrochemical。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Bioinspired Metal-Nonmetal Dual-Site Catalyst Drives Ultrahigh-Sensitive Electrochemical Detection of Uric Acid》围绕生物传感/生物传感器方向开展研究，核心聚焦：The critical need for monitoring uric acid (UA) levels associated with various chronic diseases has driven the development of electrochemical point-of-care test。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 point-of-care、microfluidic、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        }
+      },
+      {
         "id": "doi:10.1002/anie.5852472",
         "pmid": "43224852",
         "doi": "10.1002/anie.5852472",
@@ -2323,8 +2378,8 @@ window.__YAOLAB_PAPERS__ = {
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1002/anie.5852472",
         "pdf_url": "",
@@ -2405,6 +2460,182 @@ window.__YAOLAB_PAPERS__ = {
           "what": "针对温和条件下O2直接氧化未官能化直链烷烃伯C–H键的难题，构建兼具“推”（轴向硫醇配体提高pKa）与“拉”（远端质子化胺基提高E0）双效应的铁卟啉催化剂。在室温下将直链烷烃伯C–H键（BDFE>100 kcal/mol）单加氧转化为伯醇，转换数>10⁴；电子结构计算表明双效应协同生成强高价氧化中间体。",
           "innovation": "相较于依赖定向进化的P450酶类似物及此前仅含“推”效应无法活化解离能超100 kcal/mol伯C–H键的硫醇铁卟啉，首次在人工合成铁卟啉上实现推-拉协同电子调控，突破室温O2直接活化惰性伯C–H键瓶颈。",
           "help": "作为Cas组（雷春阳）“蛋白质设计/定向进化”关键词相关参考，虽属小分子仿酶催化，但其中“轴向推电子+远端氢键/质子化拉电子”精准调控活性中心氧化还原电位与pKa的机制，可启发人工金属酶与Cas催化微环境的理性设计。",
+          "source": "ai"
+        }
+      },
+      {
+        "id": "doi:10.1073/pnas.2625584123",
+        "pmid": "43231543",
+        "doi": "10.1073/pnas.2625584123",
+        "title": "Histotripsy generates dynamic changes in plasma DNA concentrations, tissue compositions, and fragmentomic features",
+        "abstract": "Circulating cell-free DNA (cfDNA) has emerged as a promising biomarker with a wide range of applications in cancer detection and monitoring. Temporal profiles of cfDNA provide a real-time assessment of tumor burden and cellular turnover following therapeutic interventions. Here, we analyzed plasma cfDNA profiles in liver cancer patients undergoing histotripsy treatment, an emerging and minimally invasive method that ablates tumors via acoustic cavitation. Serial sampling revealed a marked increase in total plasma cfDNA concentrations (median, 20-fold) immediately after treatment, followed by rapid clearance and a commonly observed secondary peak at days 1 to 3 posttreatment. Tumor DNA fraction peaked within the first 3 d after histotripsy and was significantly higher than the pretreatment baseline (median, 20.1% vs. 1.4%). Leveraging the transiently induced surge in tumor DNA allowed enhanced characterization of tumor-associated molecular signatures for longitudinal monitoring, named \"Histotripsy-Enhanced Tumor Informed Analysis.\" The immediate posttreatment time points exhibited elevated contributions from hepatocytes and T- and B-lymphocytes in hepatocellular carcinoma cases and increased primary tumor-origin signals in metastatic cases. Notably, granulocyte-derived cfDNA was the major contributor to the secondary cfDNA concentration peak. Fragmentomic analysis revealed distinctive features of cfDNA immediately after histotripsy, including enrichment of subnucleosomal fragments, 5'G-end motifs, and nucleosomal patterns in mitochondrial DNA, reflecting cfDNA fragmentation patterns associated with mechanically induced cell death. This study improves the understanding of tumor destruction and physiological response and lays the foundation for future clinical applications of cfDNA in histotripsy treatment monitoring.",
+        "authors": [
+          "Malki Y",
+          "Chok KSH",
+          "Peng W",
+          "Lam WKJ",
+          "Schulz LSE",
+          "Zhou Q",
+          "Shi Y",
+          "Yu SCY"
+        ],
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "pub_date": "2026-12-23",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1073/pnas.2625584123",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 4.0
+        },
+        "total_score": 14.0,
+        "matched_keywords": [
+          "cell-free"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：cell-free。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Proceedings of the National Academy of Sciences of the United States of America》的论文《Histotripsy generates dynamic changes in plasma DNA concentrations, tissue compositions, and fragmentomic features》围绕生物传感/生物传感器方向开展研究，核心聚焦：Circulating cell-free DNA (cfDNA) has emerged as a promising biomarker with a wide range of applications in cancer detection and monitoring。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 cell-free 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        }
+      },
+      {
+        "id": "doi:10.48550/arxiv.2612.33788",
+        "pmid": "",
+        "doi": "10.48550/arxiv.2612.33788",
+        "title": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+        "abstract": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Reinforcement-based post-training can adapt the generator but is expensive for long denoising trajectories, while inference-time search improves candidate quality without updating the model. We introduce Search-Augmented Reinforcement Post-Training (SARP), which combines trajectory-free endpoint-based reinforcement with temporary supervision on high-reward endpoints discovered through reward-guided search. Across small-molecule binder, enzyme-design, and DNA-binder design tasks, SARP improves design quality under standard sampling. In small-molecule binder design, SARP decreases binding energy by up to 14.6 REU and RF3 min-iPAE by up to 2.2 Å relative to the pretrained model in the standard benchmark and also generalizes to five more held-out ligand targets. Across five enzyme targets, SARP produces 42.2 unique successes per 100 designs, compared with 11.2 for the pretrained model and 35.6 for DGPO. On three held-out DNA-binding targets, SARP achieves the best average min-iPAE, DNA-aligned backbone RMSD threshold pass rate, and ipTM, increasing the unique pass rate to 8.33%, compared with 3.33% for the pretrained model and 6% for DGPO. Independent AlphaFold3 cross-evaluation supports the original design-task improvements. Gradient analysis reveals increasing conflict between search supervision and reinforcement, motivating adaptive supervision schedules. Overall, SARP provides an effective post-training framework for all-atom protein generation without additional inference-time search.",
+        "authors": [
+          "Yanjing Li",
+          "Shayaan Uddin",
+          "Kieran Didi",
+          "Maxwell W. Kazman",
+          "Nathaniel Corley",
+          "Rafael I. Brent",
+          "Rohith Krishna",
+          "Fanglei Xue"
+        ],
+        "journal": "arXiv",
+        "pub_date": "2026-12-21",
+        "pub_types": [],
+        "oa_type": "preprint",
+        "source": "OpenAlex(学者追踪)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.48550/arxiv.2612.33788",
+        "pdf_url": "https://arxiv.org/pdf/2612.33788",
+        "force_group": "cas",
+        "tracked_scholar": {
+          "name_zh": "David Baker",
+          "name_en": "David Baker",
+          "institution": "华盛顿大学蛋白质设计研究所",
+          "line": "A线",
+          "role": "通讯/末作"
+        },
+        "primary_group": "cas",
+        "cross_groups": [
+          "protein"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 17.25,
+          "probe": 0.0,
+          "cas": 11.25
+        },
+        "total_score": 29.75,
+        "matched_keywords": [
+          "protein design",
+          "alphafold",
+          "binder"
+        ],
+        "zh_subtopics": [
+          "蛋白设计·A线",
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【预印本】命中 Cas 组追踪学者 David Baker（华盛顿大学蛋白质设计研究所·A线·通讯/末作），方向契合「蛋白设计·A线 / 蛋白质设计/定向进化」。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《arXiv》的论文《Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design》围绕蛋白设计·A线方向开展研究，核心聚焦：Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging。",
+          "innovation": "该研究属于预印本成果，重点围绕 protein design、alphafold、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        }
+      },
+      {
+        "id": "doi:10.64898/2026.12.16.774607",
+        "pmid": "",
+        "doi": "10.64898/2026.12.16.774607",
+        "title": "Unveiling molecular recognition mechanisms in de novo designed beta-barrels",
+        "abstract": "Natural and engineered peptide-binding proteins typically recognize their ligands through solvent-exposed interfaces. Here, we computationally designed soluble β-barrels that encapsulate α-helical, extended and β-hairpin peptide motifs within their structural core. Crystallographic characterization confirmed the designed architectures. Upon removal of the internal peptide motifs, the resulting apo barrels retained substantial secondary structure and specifically recognized their cognate peptides in trans. Detailed biophysical characterization revealed that peptide recognition by a conformationally heterogeneous apo barrel proceeds through the formation of a peptide-bound intermediate, followed by hour-scale conformational maturation into a highly stable complex. Encapsulation-mediated recognition was further exploited to drive transcriptional activation in mammalian cells and engineer a tripartite assembly system enabling concentration-dependent proximity induction through short peptide tags. Together, these findings establish peptide encapsulation as a designable mode of molecular recognition and demonstrate how coupling ligand binding to conformational ordering can enable programmable protein interactions.",
+        "authors": [
+          "Ekaterina Pyatova",
+          "Luciano Andres Abriata",
+          "Stephen M. Buckley",
+          "Kelvin Lau",
+          "Bruno E. Correia"
+        ],
+        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "pub_date": "2026-12-18",
+        "pub_types": [],
+        "oa_type": "preprint",
+        "source": "OpenAlex+OpenAlex(学者追踪)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.12.16.774607",
+        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.16.774607.full.pdf",
+        "tracked_scholar": {
+          "name_zh": "Bruno Correia",
+          "name_en": "Bruno Correia",
+          "institution": "洛桑联邦理工",
+          "line": "A线",
+          "role": "通讯/末作"
+        },
+        "force_group": "cas",
+        "primary_group": "cas",
+        "cross_groups": [
+          "protein"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 3.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 20.5,
+        "matched_keywords": [
+          "ligand binding"
+        ],
+        "zh_subtopics": [
+          "蛋白设计·A线",
+          "Cas 组核心相关"
+        ],
+        "zh_reason": "【预印本】命中 Cas 组追踪学者 Bruno Correia（洛桑联邦理工·A线·通讯/末作），方向契合「蛋白设计·A线 / Cas 组核心相关」。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "（bioRxiv预印本）不同于天然蛋白通过溶剂暴露界面识别配体，作者计算设计了可在结构核心内部包封α螺旋、伸展链及β发夹肽段的可溶性β桶蛋白，经晶体学确认设计构型。移除内部肽段后，apo β桶保留大量二级结构并可在trans位特异性识别同源肽段；生物物理表征揭示其经“结合中间体→小时级构象成熟”形成高稳定复合物。作者进一步将该包封识别用于哺乳动物细胞转录激活及短肽标签驱动的浓度依赖性三元邻近诱导组装。",
+          "innovation": "建立“核心包封”这一可从头设计的全新分子识别模式，将配体结合与长时标构象有序化深度耦合，实现不同于传统表层界面结合的高稳定性与可编程蛋白互作调控。",
+          "help": "对Cas组（雷春阳）蛋白质设计与合成生物学工具开发富有启发：该“apo态动态→肽段包封诱导成熟”的开关特性可作为新型可编程邻近诱导模块或蛋白-蛋白互作传感元件，用于调控Cas效应蛋白招募或设计响应特定短肽标签的分子开关（同时亦极具蛋白组跨组参考价值）。",
           "source": "ai"
         }
       },
@@ -2925,30 +3156,30 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.1021/acsnano.6c15377",
-        "pmid": "43219247",
-        "doi": "10.1021/acsnano.6c15377",
-        "title": "Bidirectional Hydrogen Bond-Anchored Molecular Mirror for Early Screening and Staging of Renal Cancer",
-        "abstract": "Respiratory biomarkers provide abundant physiological and pathological information for early disease screening. Breathing behavior offers a continuous and sustainable energy source to power the detection of exhaled biomarkers. Nevertheless, existing active exhaled biomarker sensors (EBS) still exhibit significant deficiencies in the low coupling efficiency between target molecule perception and signal transduction. Herein, we developed a bidirectional hydrogen bond-anchored molecular mirror (BHAM) textile for autonomously detecting exhaled ammonia levels and respiratory dynamics. The polydopamine (PDA)-amino-based hydrogen bonds inwardly lock and stabilize the all-trans conformation of the polyvinylidene fluoride (PVDF) transducer core, while the PDA-hydroxyl-based hydrogen bonds outwardly facilitate π-π conjugation of the polyaniline (PANI) sensing shell. The construction of BHAM allows delocalized π-electrons of PANI to in situ shield the aligned dipole moment (-CH2-CF2-) within PVDF, simultaneously promoting the gas receptor function (123%), piezoelectric transducing ability (170%), and active gas-sensing responsivity (2300%). Integrated with a machine learning model, the system discriminates subjects with a renal mass from healthy volunteers under leave-one-subject-out validation, while malignant-versus-benign discrimination and tumor-stage classification were not supported at the present sample size. This work establishes a paradigm for the rational design and molecular engineering of multifunctional bioelectronics in point-of-care diagnostics.",
+        "id": "doi:10.1021/acs.analchem.6c06244",
+        "pmid": "43230993",
+        "doi": "10.1021/acs.analchem.6c06244",
+        "title": "A Structure-Rearranged Hybridized Chain Reaction Strategy for Efficient miRNA Analysis in Living Cells",
+        "abstract": "Hybridization chain reaction (HCR) has emerged as a powerful enzyme-free nucleic acid amplification strategy for biosensing applications. However, conventional HCR systems often suffer from undesired spontaneous hairpin opening and leakage reactions in the absence of target molecules, resulting in elevated background signals and limited signal-to-background ratios. Herein, we develop a structured rearranged HCR strategy based on target-induced conformational switching for low background and highly sensitive nucleic acid detection. Through rational structural engineering of the SH1 probe, the probe preferentially maintains a stable preferred conformation in the absence of target molecules, effectively concealing the HCR initiation domain and suppressing nonspecific activation. Upon specific recognition of target microRNA, SH1 undergoes a target-triggered conformational switching process, leading to the exposure of the single-stranded region required for subsequent HCR assembly. This target-responsive structural regulation enables precise activation of the HCR process while minimizing background leakage in the absence of targets, thereby significantly improving the signal-to-background ratio. The proposed structured HCR strategy exhibits desirable sequence specificity and a limit of detection of 8.484 pM. It is promising for sensitive nucleic acid detection and provides a thermodynamically guided structural regulation approach to develop low background, high-performance enzyme-free nucleic acid amplification systems.",
         "authors": [
-          "Li W",
-          "Liu B",
-          "Yang S",
-          "Liu Y",
-          "Chen X",
-          "Zeng H",
-          "Mo R",
-          "Zhou Q"
+          "Cao JY",
+          "Yang WG",
+          "Su ML",
+          "Chen QL",
+          "Yang XH",
+          "Song QD",
+          "He XJ",
+          "Peng LL"
         ],
-        "journal": "ACS nano",
-        "pub_date": "2026-12-21",
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-23",
         "pub_types": [
           "journal article"
         ],
         "oa_type": "",
         "source": "PubMed",
         "is_preprint": false,
-        "url": "https://doi.org/10.1021/acsnano.6c15377",
+        "url": "https://doi.org/10.1021/acs.analchem.6c06244",
         "pdf_url": "",
         "primary_group": "cas",
         "cross_groups": [],
@@ -2956,361 +3187,49 @@ window.__YAOLAB_PAPERS__ = {
           "cell": 0.0,
           "protein": 0.0,
           "probe": 0.0,
-          "cas": 6.0
+          "cas": 11.5
         },
-        "total_score": 11.0,
+        "total_score": 16.5,
         "matched_keywords": [
-          "point-of-care",
-          "diagnostics"
+          "biosensing",
+          "nucleic acid detection",
+          "microrna"
         ],
         "zh_subtopics": [
-          "生物传感/生物传感器"
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
         ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：point-of-care、diagnostics。",
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：biosensing、nucleic acid detection、microrna。",
         "journal_tier": "A",
         "journal_priority": 3,
         "journal_tier_label": "ACS / 高分子 / 权威",
         "rna_probe_focus": false,
         "zh_summary": {
-          "what": "针对主动式呼出气生物标志物传感器中分子感知与信号换能耦合效率低的问题，作者构建双向氢键锚定分子镜（BHAM）织物用于自主监测呼出氨气与呼吸动力学。聚多巴胺（PDA）氨基氢键向内锁定PVDF全反式构象，羟基氢键向外促进聚苯胺（PANI）π-π共轭；PANI离域π电子原位屏蔽PVDF偶极，使气体受体功能提升123%、压电换能提升170%、主动传感响应提升2300%。结合机器学习在留一法交叉验证下区分肾肿物患者与健康人（现有样本量不支持良恶性与分期区分）。",
-          "innovation": "通过双向氢键分子界面工程同步稳固压电核心构象与导电传感壳层共轭，并利用π电子原位屏蔽效应高效打通化学吸附与压电能量转换的耦合通道，实现呼吸自供电的高响应度气敏传感。",
-          "help": "面向Cas组（雷春阳）生物传感与POCT器件方向，BHAM“界面氢键锚定+自供电换能”的理性分子设计理念及机器学习辅助临床队列评估规范（明确样本量边界），可启发课题组在可穿戴/无创呼吸诊断接口和微弱生物信号放大上的跨学科探索。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1002/adma.76187",
-        "pmid": "43207135",
-        "doi": "10.1002/adma.76187",
-        "title": "A Smart Suture Platform for Therapy and In Situ Monitoring of Wound Healing",
-        "abstract": "Effective tissue injury management is essential for clinical recovery, yet conventional sutures offer limited anti-inflammatory action, unpredictable wound regeneration, and no real-time healing feedback. Here, we present an integrated electroceutical system, termed the synergistic monitoring, activation, regeneration, and therapy (SMART) Suture system. It comprises a body-motion-powered fabric, a multifunctional electroceutical suture (EC-suture) for wound closure and electrically triggered drug delivery, and a wireless biosensing interface. Pulsed direct current generated by the fabric drives electrical stimulation and anti-inflammatory drug release through the EC-suture, thereby promoting tissue regeneration. The EC-suture also serves as an implanted myoelectric sensing interface, which, when connected to the wireless biosensing interface, enables real-time, in situ electromyographic (EMG) monitoring of local muscle activity. In vivo experiments demonstrate markedly improved healing of full-thickness skin and deep muscle wounds. This integrated theranostic platform shifts wound management from passive closure to active, monitored regeneration, offering a new strategy for intelligent tissue recovery.",
-        "authors": [
-          "Peng X",
-          "Hu Q",
-          "Lyu T",
-          "Wei C",
-          "Li L",
-          "Dong K",
-          "Zhang Y"
-        ],
-        "journal": "Advanced materials (Deerfield Beach, Fla.)",
-        "pub_date": "2026-12-17",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1002/adma.76187",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 9.5,
-        "matched_keywords": [
-          "biosensing"
-        ],
-        "zh_subtopics": [
-          "生物传感/生物传感器"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensing。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对传统缝合线缺乏抗炎作用及实时愈合反馈的问题，作者提出集成电疗系统SMART Suture，包含体动供电织物、兼具伤口闭合与电控给药功能的多功能缝线（EC-suture）以及无线生物传感接口。织物产生的脉冲直流电驱动EC-suture电刺激与抗炎药物释放，同时EC-suture作为植入式肌电界面连接无线模块实时原位监测局部肌电（EMG）。体内全层皮肤及深部肌肉创伤实验均显示愈合显著改善。",
-          "innovation": "将被动缝合材料升级为“自供电电刺激治疗-按需给药-原位无线肌电监测”一体化诊疗闭环平台，实现了无需外接电源的伤口主动再生干预与动态生理状态反馈。",
-          "help": "对Cas组（雷春阳）生物传感方向具有跨界拓展参考价值：其植入式电极与无线传感接口耦合的集成架构，以及将生理电信号原位读取与动态干预闭环的设计思路，可为今后发展体内连续监测型生物传感器与智能诊疗贴片提供工程范式。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1021/acsnano.6c18388",
-        "pmid": "43202907",
-        "doi": "10.1021/acsnano.6c18388",
-        "title": "Microdroplet-Confined Protein Imprinting with Label-Free Surface-Enhanced Raman Scattering for Suppressed Nonspecific Recognition in Clinical Samples",
-        "abstract": "The reproducible, scalable, and affordable fabrication of biomolecular recognition interfaces with high specificity remains a key challenge for translating molecularly imprinted polymer (MIP)-based biosensors from laboratory research to real-world applications. Here we report an equipment-free microdroplet-confined protein imprinting (MPI) strategy for rapid formation of selective binding sites on surface-enhanced Raman scattering (SERS) substrates. Microdroplet confinement simultaneously accelerates the polymerization rate and reduces reagent consumption while allowing precise control over the polymer layer characteristics. The MPI strategy is versatile, independent of the underlying substrate morphology, material, and wettability, and applicable to a wide range of biomolecules. Additionally, the resulting MIP enables the implementation of label-free SERS detection through a permeability-inspection recognition mechanism, in which specific protein binding restricts the accessibility of the Raman reporter to the underlying SERS-active regions, thereby curbing nonspecific recognition. Using a simple and fast workflow consisting of dropping 10 μL of sample, immersing in a Raman reporter, and acquiring the SERS signal, the sensor realizes quantitative analysis of lactoferrin, here as a model protein biomarker, with a detection limit of 0.026 μg L-1. Moreover, the clinical applicability of the MIP-SERS sensor was demonstrated by analyzing lactoferrin in urine and tear samples and comparing the results with those of the standard ELISA method. Overall, the MPI provides a versatile strategy for fabricating biomolecular recognition interfaces, while permeability inspection offers an approach for translating specific molecular recognition events into analytical signals in complex samples.",
-        "authors": [
-          "Sun Y",
-          "Arabi M",
-          "Wang Y",
-          "Chen J",
-          "Gao R",
-          "Liu R",
-          "Ostovan A",
-          "Chen L"
-        ],
-        "journal": "ACS nano",
-        "pub_date": "2026-12-17",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acsnano.6c18388",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 9.5,
-        "matched_keywords": [
-          "biosensor"
-        ],
-        "zh_subtopics": [
-          "生物传感/生物传感器"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensor。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对分子印迹聚合物（MIP）识别界面制备难规模化、非特异性吸附干扰强的问题，作者提出无需设备的微液滴限域蛋白印迹（MPI）策略，可在多种SERS基底上快速构建选择性结合位点并减少试剂消耗。基于渗透性检查机制（特定蛋白结合阻碍拉曼报告分子接近SERS活性区），仅需滴加10 μL样本、浸入报告分子并采集SERS信号即可无标记定量乳铁蛋白，检出限0.026 μg/L，尿液和泪液检测结果与标准ELISA一致。",
-          "innovation": "利用微液滴限域效应加速聚合且不依赖基底形貌/材质/润湿性，同时以“渗透性检查”取代传统直接拉曼指纹识别，从信号转导机制上有效抑制复杂临床体液中的非特异性背景干扰。",
-          "help": "对Cas组（雷春阳）生物传感与临床样本检测具有借鉴意义：低成本、无设备的MPI界面构筑及“空间位阻调控小分子探针渗透”的无标记抗干扰读出思路，可用于解决核酸/蛋白传感器在尿液、泪液等复杂基质中的非特异性吸附与背景噪声问题。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.64898/2026.12.14.773928",
-        "pmid": "",
-        "doi": "10.64898/2026.12.14.773928",
-        "title": "ICECAP: A capture–based CRISPR diagnostic platform that decouples target recognition from nuclease activity",
-        "abstract": "CRISPR diagnostics typically rely on target–activated collateral cleavage and often require nucleic acid amplification to achieve useful sensitivity. Here, we introduce ICECAP (Immobilized CRISPR Enriches Captured Target Pathogens), a capture-based CRISPR diagnostic architecture that decouples target recognition from nuclease activity. By introducing defined mismatches into guide RNAs, Cas13 complexes retain sequence–specific binding while losing catalytic activity, enabling direct target capture without cleavage. Immobilized Cas13–dcrRNA complexes were evaluated against a panel of 25 bacterial, viral, fungal, and antimicrobial resistance targets. Most assays detected as few as one thousand copies per reaction, with selected assays detecting ten copies. Receiver Operating Characteristic (ROC) analysis demonstrated strong target discrimination, while inclusivity and exclusivity studies confirmed broad target coverage with minimal cross–reactivity. We further demonstrate proof–of–concept discrimination of selected SARS–CoV–2 variants. These findings establish target capture as a distinct CRISPR diagnostic paradigm and provide a foundation for future quantitative and multiplexed molecular detection.",
-        "authors": [
-          "Smith CA",
-          "Jarvis E",
-          "Simpson T",
-          "Howard RM",
-          "Mikowlski R",
-          "Winegar R",
-          "Lucas JL"
-        ],
-        "journal": "bioRxiv",
-        "pub_date": "2026-12-16",
-        "pub_types": [
-          "preprint"
-        ],
-        "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
-        "is_preprint": true,
-        "url": "https://doi.org/10.64898/2026.12.14.773928",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 17.0
-        },
-        "total_score": 17.5,
-        "matched_keywords": [
-          "collateral cleavage",
-          "cas13",
-          "diagnostics",
-          "crispr"
-        ],
-        "zh_subtopics": [
-          "Cas功能改造/检测工程"
-        ],
-        "zh_reason": "【预印本】契合Cas 组「Cas功能改造/检测工程」方向，命中关键技术/靶点：collateral cleavage、cas13、diagnostics、crispr。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "（bioRxiv预印本）针对传统CRISPR诊断依赖反式切割且常需核酸扩增的问题，作者开发基于靶标捕获的ICECAP平台：通过在引导RNA中引入特定错配，使固定化的Cas13-dcrRNA保留序列特异性结合能力但丧失催化切割活性，实现免切割、免扩增的直接捕获检测。在25种细菌、病毒、真菌及耐药基因靶标评估中，多数检出约1000 copies/反应，部分达10 copies，交叉反应低，并验证了部分SARS-CoV-2变异株的概念验证区分。",
-          "innovation": "打破CRISPR诊断绑定“反式切割+预扩增”的既有范式，利用失活错配dcrRNA将靶标识别与核酸酶活性解耦，转为固相物理捕获与富集，为无扩增、多重化及定量CRISPR分子诊断开辟新路径。",
-          "help": "高度契合Cas组（雷春阳）改进Cas功能用于检测的核心方向：通过设计错配crRNA精确解耦Cas13结合与切割的新范式，可直接启发课题组拓展dCas13/dCas12固相捕获富集架构，用于复杂样品中超低丰度RNA或耐药变异的免扩增平行检测。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.21203/rs.3.rs-12038167/v1",
-        "pmid": "",
-        "doi": "10.21203/rs.3.rs-12038167/v1",
-        "title": "Laboratory evolution reveals cell envelope remodeling as a mechanism of hop tolerance in Lactobacillus brevis",
-        "abstract": "Abstract In this study, ARTP (Atmospheric Room-Temperature Plasma) combined with laboratory-directed evolution was used to improve the hop tolerance of Lactobacillus brevis JFB3001. A genetically stable mutant strain JFB3001-1 was acquired, which was capable of growth under the stress of 40 IBU bitterness. Genome resequencing identified 143 mutation sites distributed in 27 genes of JFB3001-1. Transcriptional detection of seven heavily mutated genes showed that two genes were significantly upregulated and one was obviously downregulated. Transmission electron microscopy results presented that the average cell length, perimeter and cell wall thickness of JFB3001-1 were 93.09%, 98.81% and 92.54% of the original strain, accompanied by decreased intracellular staining contrast. Biochemical tests revealed that the content of cell wall teichoic acids increased by 157.02%. The contents of oleic acid and linoleic acid in cell membranes increased by 256.99% and 572.22%, respectively. Further verification on membrane permeability and intracellular macromolecule leakage confirmed that JFB3001-1 could effectively inhibit abnormal membrane leakage under hop stress.",
-        "authors": [
-          "wang j",
-          "lu m",
-          "zhang m",
-          "zheng f",
-          "liu c",
-          "niu c",
-          "li q"
-        ],
-        "journal": "Research Square",
-        "pub_date": "2026-12-17",
-        "pub_types": [
-          "preprint"
-        ],
-        "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
-        "is_preprint": true,
-        "url": "https://doi.org/10.21203/rs.3.rs-12038167/v1",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 5.5
-        },
-        "total_score": 6.0,
-        "matched_keywords": [
-          "directed evolution"
-        ],
-        "zh_subtopics": [
-          "蛋白质设计/定向进化"
-        ],
-        "zh_reason": "【预印本】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "（Research Square预印本）为提升短乳杆菌（Lactobacillus brevis）JFB3001的酒花耐受性，作者结合常压室温等离子体（ARTP）诱变与实验室定向进化获得稳定突变株JFB3001-1，可在40 IBU苦度胁迫下生长。基因组重测序发现27个基因共143个突变位点，7个高频突变基因中2个上调、1个下调。电镜显示细胞平均长度、周长和壁厚为原株的93.09%、98.81%和92.54%，磷壁酸增加157.02%，膜油酸和亚油酸分别增加256.99%和572.22%，显著抑制异常膜渗漏。",
-          "innovation": "将ARTP物理诱变与连续胁迫定向进化结合，系统解析细菌通过细胞壁磷壁酸重构和膜不饱和脂肪酸比例大幅上调以抵抗酒花渗透胁迫的细胞包膜适应机制。",
-          "help": "与Cas组（雷春阳）蛋白质设计与定向进化子方向（进化筛选范式）相关，但偏微生物代谢工程而非酶/Cas蛋白改造；其中“物理诱变+多轮胁迫富集+重测序溯源”的流程框架可作为构建鲁棒底盘宿主或耐受性生物传感工程菌时的常规参考。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.64898/2026.12.15.774159",
-        "pmid": "",
-        "doi": "10.64898/2026.12.15.774159",
-        "title": "Tuning Productive and Nonproductive Pathway Partitioning to Boost Cre-loxP Recombination Efficiency",
-        "abstract": "Serine site-specific recombinases usually achieve unidirectionality by recognizing two distinct sites to generate a non-recombinable product. Simple tyrosine recombinases, such as Cre/loxP, act on identical sites and appear reversible, potentially limiting editing efficiency. Combining biochemical assays with cryoEM, we captured conformational snapshots of Cre/loxP complexes throughout recombination and identified competing productive and nonproductive pathways. In the productive pathway, sequential synapsis and desynapsis of the N-terminal domains drive the first and second strand exchanges. After recombination, the complex adopts a nonproductive conformation that barely catalyzes the reverse reaction. The balance between these pathways therefore determines editing efficiency. Combining high-throughput phenotyping with directed evolution, we identified variants that preferentially assemble into productive conformations, thereby markedly enhancing editing efficiency. These findings reveal a mechanism that limits Cre/loxP recombination and may constrain other simple tyrosine recombinases, while providing a strategy for engineering more efficient recombinases for genome editing and synthetic biology.",
-        "authors": [
-          "Chen X",
-          "Wang S",
-          "Zhang Y",
-          "Yang J",
-          "Yan L",
-          "Gao R",
-          "Chen F",
-          "Xu J"
-        ],
-        "journal": "bioRxiv",
-        "pub_date": "2026-12-16",
-        "pub_types": [
-          "preprint"
-        ],
-        "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
-        "is_preprint": true,
-        "url": "https://doi.org/10.64898/2026.12.15.774159",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 5.5
-        },
-        "total_score": 6.0,
-        "matched_keywords": [
-          "directed evolution"
-        ],
-        "zh_subtopics": [
-          "蛋白质设计/定向进化"
-        ],
-        "zh_reason": "【预印本】契合Cas 组「蛋白质设计/定向进化」方向，命中关键技术/靶点：directed evolution。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "（bioRxiv预印本）针对简单酪氨酸重组酶Cre/loxP因识别相同位点而被认为存在可逆反应、限制编辑效率的问题，作者结合生化实验与冷冻电镜（cryoEM）捕获重组全周期构象快照，发现竞争性的生产性与非生产性通路：生产性通路中N端结构域依次联会与解联驱动两次链交换，重组后复合物处于几乎不催化逆反应的非生产性构象。结合高通量表型筛选与定向进化，获得偏好组装生产性构象的高效变体，显著提升编辑效率。",
-          "innovation": "从结构动力学层面揭示Cre/loxP效率瓶颈源于“生产性/非生产性通路分配”而非单纯的热力学可逆性，并据此建立以构象通路偏好为导向的高通量定向进化改造策略。",
-          "help": "直接启发Cas组（雷春阳）的蛋白质设计与定向进化课题：将cryoEM构象中间态解析与高通量定向进化相结合的“理性机制—通路偏置筛选”思路，可迁移至Cas12a/Cas13a等核酸酶，通过抑制非生产性构象来提高靶标激活率与反式切割周转效率。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.64898/2026.12.17.774768",
-        "pmid": "",
-        "doi": "10.64898/2026.12.17.774768",
-        "title": "BiLuC: Nanobody - NanoLuc Probes Convert Bimolecular Fluorescence Complementation into a Quantitative, High-Throughput BRET Readout",
-        "abstract": "Bimolecular fluorescence complementation (BiFC) with split fluorescent proteins (spFPs) is widely used to visualize protein-protein interactions (PPIs) in living cells. However, quantitative detection by fluorescence intensity measurements can be challenging, particularly when low complementation levels yield signals barely distinguishable from cellular autofluorescence. To overcome these technical limitations, we developed a bioluminescence resonance energy transfer (BRET)-based intracellular biosensor, BiLuC, that repurposes existing BiFC systems for a quantitative, high-throughput-compatible readout. BiLuC combines the GFP-binding nanobodies LaG16 and GFP-enhancer with the bright luciferase NanoLuc. While GFP-enhancer improves the fluorescent properties of the reconstituted FP, LaG16 and GFP-enhancer cooperatively bring NanoLuc into close proximity with the complemented FP, enabling its detection through BRET. Because unassembled fragments lack a functional BRET acceptor, the probe selectively reports complemented FP abundance in living cells. Using BiFC of split Venus-tagged Gβ and Gγ subunits of heterotrimeric G proteins as a model system, we show that BiLuC detects complemented Venus under conditions where conventional fluorescence measurements fail to distinguish the signal from background. Furthermore, the probe provides a titratable response and excellent assay performance (Z′ = 0.90). Importantly, BiLuC requires no modification of existing BiFC constructs, enabling their adaptation for sensitive, scalable, plate reader-based measurements that complement microscopy-dependent BiFC assays.",
-        "authors": [
-          "Bonn Garcia SJ",
-          "Afflerbach L",
-          "Hilger D",
-          "Schihada H"
-        ],
-        "journal": "bioRxiv",
-        "pub_date": "2026-12-17",
-        "pub_types": [
-          "preprint"
-        ],
-        "oa_type": "preprint",
-        "source": "EuropePMC(预印本)",
-        "is_preprint": true,
-        "url": "https://doi.org/10.64898/2026.12.17.774768",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 3.0,
-          "probe": 4.0,
-          "cas": 4.5
-        },
-        "total_score": 5.0,
-        "matched_keywords": [
-          "biosensor"
-        ],
-        "zh_subtopics": [
-          "生物传感/生物传感器"
-        ],
-        "zh_reason": "【预印本】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensor。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "（bioRxiv预印本）针对双分子荧光互补（BiFC）在低互补水平下易受细胞自发荧光干扰、难以定量的问题，作者开发基于BRET的胞内生物传感器BiLuC，由GFP结合纳米抗体LaG16、GFP-enhancer与NanoLuc组合而成。两者协同将NanoLuc拉近互补荧光蛋白，其中GFP-enhancer增强荧光蛋白发光性质，未组装片段缺乏有效受体故背景极低。在劈裂Venus标记Gβ/Gγ模型中，成功检出传统荧光无法区分的信号，呈滴定响应且Z′ = 0.90，无需改动现有BiFC质粒。",
-          "innovation": "在不改造原有BiFC构建体的前提下，巧妙利用双纳米抗体协同桥接将弱荧光互补信号“即插即用”地转换为高信噪比、适合高通量酶标仪读出的定量BRET信号。",
-          "help": "贴合Cas组（雷春阳）生物传感与蛋白质工具改造方向：双纳米抗体桥接NanoLuc的通用模块化BRET转导策略，可借鉴用于将Cas蛋白构象重排或核酸酶介导的弱荧光互补事件转化为高信噪比（高Z′因子）的免激发光、高通量均相检测读出。",
-          "source": "ai"
+          "what": "发表于《Analytical chemistry》的论文《A Structure-Rearranged Hybridized Chain Reaction Strategy for Efficient miRNA Analysis in Living Cells》围绕生物传感/生物传感器方向开展研究，核心聚焦：Hybridization chain reaction (HCR) has emerged as a powerful enzyme-free nucleic acid amplification strategy for biosensing applications。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing、nucleic acid detection、microrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
         }
       }
     ]
   }
 };
 window.__YAOLAB_ARCHIVE_INDEX__ = {
-  "updated_at": "2026-12-23 21:33:36",
-  "total_archived": 255,
+  "updated_at": "2026-12-24 06:33:33",
+  "total_archived": 260,
   "months": [
     {
       "month": "2026-12",
       "label": "2026年12月 归档",
       "file": "data/archive/2026-12.json",
-      "total": 255,
+      "total": 260,
       "counts": {
         "cell": 28,
-        "protein": 40,
-        "probe": 70,
-        "cas": 117
+        "protein": 39,
+        "probe": 71,
+        "cas": 122
       },
-      "updated_at": "2026-12-23 21:33:36"
+      "updated_at": "2026-12-24 06:33:33"
     }
   ]
 };
