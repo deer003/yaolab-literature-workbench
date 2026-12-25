@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-24",
-    "updated_at": "2026-12-24 06:33:33",
-    "total_selected": 260,
+    "window_end": "2026-12-25",
+    "updated_at": "2026-12-25 06:43:29",
+    "total_selected": 266,
     "counts": {
-      "cell": 28,
+      "cell": 30,
       "protein": 39,
-      "probe": 71,
-      "cas": 122
+      "probe": 72,
+      "cas": 125
     }
   },
   "subgroups": {
@@ -781,8 +781,8 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.nanolett.6c04783",
         "pdf_url": "",
@@ -1302,6 +1302,112 @@
           "source": "ai"
         },
         "archived_at": "2026-12-06 17:33:31"
+      },
+      {
+        "id": "doi:10.1021/acsnano.6c17482",
+        "pmid": "43235561",
+        "doi": "10.1021/acsnano.6c17482",
+        "title": "Glycosylphosphatidylinositol Anchoring Enhances Angiotensin-Converting Enzyme 2 Incorporation into HIV-1 Virus-Like Particles for Spike Neutralization and mRNA Delivery",
+        "abstract": "Virus-like particles (VLPs) provide a unique membrane-based scaffold for multivalent receptor presentation with broad therapeutic potential; however, achieving efficient and controlled incorporation of functional host receptors into VLP membranes remains challenging. Here, inspired by the assembly of the HIV-1 group-specific antigen (Gag) protein at liquid-ordered (Lo) plasma membrane domains and the recruitment of membrane proteins with Lo-domain affinity to these assembly sites, we developed an angiotensin-converting enzyme 2 (ACE2)-displaying VLP platform that exploits lipid-domain compatibility for enhanced receptor incorporation. Specifically, we fused the ACE2 extracellular domain to a glycosylphosphatidylinositol anchor (ACE2ECD-GPI), which promotes ACE2ECD association with Lo membrane domains that overlap with HIV-1 Gag assembly sites. This strategy increased ACE2 release by ∼3.5-fold compared with full-length ACE2. The ACE2ECD-GPI-decorated VLPs potently neutralized SARS-CoV-2 Spike pseudovirus infection, exhibiting an ∼18-fold lower IC50 than soluble dimeric ACE2-hFc. Furthermore, replacing Gag with an RNA-binding-deficient Gag derivative fused to an MS2 coat protein (MCP) preserved receptor incorporation and neutralization activity while enabling MCP-mediated packaging of MS2 aptamer-tagged mRNAs and functional protein expression in Spike-expressing cells. This programmable RNA delivery capability was further leveraged to establish a proof of concept for an mRNA delivery-based Spike-blocking assay, in which inhibition of ACE2-Spike interactions by neutralizing antibodies suppressed VLP-mediated mRNA delivery and reporter expression. Collectively, this study establishes an ACE2-displaying VLP platform that integrates potent SARS-CoV-2 decoy activity with programmable RNA delivery, and highlights the potential of exploiting membrane lipid organization to guide the engineering of VLP surfaces with customized biological functions.",
+        "authors": [
+          "Ying Y",
+          "Sun Z",
+          "Chen AK"
+        ],
+        "journal": "ACS nano",
+        "pub_date": "2026-12-24",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acsnano.6c17482",
+        "pdf_url": "",
+        "primary_group": "cell",
+        "cross_groups": [],
+        "scores": {
+          "cell": 8.5,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 13.5,
+        "matched_keywords": [
+          "aptamer",
+          "membrane protein",
+          "receptor"
+        ],
+        "zh_subtopics": [
+          "适配体门控/DNA逻辑电路"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合细胞组「适配体门控/DNA逻辑电路」方向，命中关键技术/靶点：aptamer、membrane protein、receptor。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《ACS nano》的论文《Glycosylphosphatidylinositol Anchoring Enhances Angiotensin-Converting Enzyme 2 Incorporation into HIV-1 Virus-Like Particles for Spike Neutralization and mRNA Delivery》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Virus-like particles (VLPs) provide a unique membrane-based scaffold for multivalent receptor presentation with broad therapeutic potential; however, achieving 。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 aptamer、membrane protein、receptor 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-25 06:43:29"
+      },
+      {
+        "id": "doi:10.1021/acsnano.6c18381",
+        "pmid": "43235539",
+        "doi": "10.1021/acsnano.6c18381",
+        "title": "Spatiotemporal Integration of Transmembrane Translocation and Intracellular Processing Drives Dynamic Behaviors in Programmable Artificial Cells",
+        "abstract": "A key feature of living cells is their capacity to execute dynamic behaviors that emerge from sophisticated signal processing across lipid bilayer membranes. Reconstituting such complex behaviors in synthetic cells remains exceptionally challenging due to the demanded precise spatiotemporal integration of transmembrane signaling and downstream processing. We report transmembrane signaling in which a cholesterol-modified single-stranded DNA receptor transduces specific DNA signals across the lipid bilayers of a synthetic cell. The transmitted DNA signal is anchored at the inner membrane and amplified into homogeneous vesicular responses by enzyme-free DNA reactions. Implementation of orthogonal circuits and Boolean gates demonstrates the functional scalability of this amplification strategy. Additionally, we spatiotemporally control DNA transmembrane signaling through strand displacement reactions, achieving temporal regulation including switching between different activation rates and competitive activation of multiple signals, as well as spatial translocation of the signal from the membrane to the internal solution phase. The spatial regulation of signals is further combined with enzyme-assisted circuits to achieve actively dissipative transmembrane signaling. These results establish a versatile approach for transmembrane signaling in artificial cells with regulated reaction networks and spatiotemporal controls.",
+        "authors": [
+          "Qian Y",
+          "Zhang J",
+          "Guan Q",
+          "Shi Q",
+          "Zhu J",
+          "Zhang L",
+          "Li J",
+          "Wang F"
+        ],
+        "journal": "ACS nano",
+        "pub_date": "2026-12-24",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acsnano.6c18381",
+        "pdf_url": "",
+        "primary_group": "cell",
+        "cross_groups": [],
+        "scores": {
+          "cell": 6.5,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 11.5,
+        "matched_keywords": [
+          "strand displacement",
+          "receptor"
+        ],
+        "zh_subtopics": [
+          "适配体门控/DNA逻辑电路"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合细胞组「适配体门控/DNA逻辑电路」方向，命中关键技术/靶点：strand displacement、receptor。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《ACS nano》的论文《Spatiotemporal Integration of Transmembrane Translocation and Intracellular Processing Drives Dynamic Behaviors in Programmable Artificial Cells》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：A key feature of living cells is their capacity to execute dynamic behaviors that emerge from sophisticated signal processing across lipid bilayer membranes。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 strand displacement、receptor 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-25 06:43:29"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c06830",
@@ -2147,11 +2253,11 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acs.nanolett.6c04434",
-        "pdf_url": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c04434/69576579/acs.nanolett.6c04434.pdf",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -2728,9 +2834,8 @@
         "title": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
         "abstract": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ ≥ 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ ≥ 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to reconstruct large protein assemblies from predicted subcomplexes. Compared with published results from Anthropic's Claude-optimized Big mode, IterFold achieved higher global TM-scores for both the p97 double hexamer (0.982 versus 0.54) and the PA28-capped proteasome (0.995 versus 0.69). Its largest reconstruction captured the architecture of a 216-chain clathrin cage (TM-score 0.852) comprising 183,600 residues, 2.61 times the residue count of the largest system tested in the Big mode study. Starting from these reconstructed assemblies could substantially shorten molecular dynamics sampling times, making local virtual-cell simulations computationally feasible. IterFold-v0.8 thus provides a common molecular interaction foundation for protein design and virtual-cell modeling.",
         "authors": [
-          "IterMIX Labs Team",
-          "Shihao Xu",
-          "Xindong Chen"
+          "Xu S",
+          "Chen X"
         ],
         "journal": "bioRxiv",
         "pub_date": "2026-12-18",
@@ -2738,10 +2843,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.12.769985",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.12.769985.full.pdf",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -2956,10 +3061,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.18.775121",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/19/2026.12.18.775121.full.pdf",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [],
         "scores": {
@@ -3071,10 +3176,10 @@
           "preprint"
         ],
         "oa_type": "preprint",
-        "source": "EuropePMC(预印本)+OpenAlex",
+        "source": "EuropePMC(预印本)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.18.775093",
-        "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/20/2026.12.18.775093.full.pdf",
+        "pdf_url": "",
         "primary_group": "protein",
         "cross_groups": [
           "cas"
@@ -4377,6 +4482,61 @@
         "archived_at": "2026-12-08 09:33:04"
       },
       {
+        "id": "doi:10.1038/s41586-026-11420-8",
+        "pmid": "43234966",
+        "doi": "10.1038/s41586-026-11420-8",
+        "title": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid-RNA condensate",
+        "abstract": "The nucleocapsid (N) protein-the core component of the SARS-CoV-2 virus-binds to the 30-kb viral genomic RNA (vgRNA) to form ribonucleoprotein assemblies that are packaged into membrane-enclosed virions of approximately 100 nm. In addition to viral assembly, the N protein performs other functions, including roles in viral mRNA transcription, replication and immune regulation, making it a key target for developing diagnostics and vaccines. Recent studies show that the N protein and RNA undergo phase separation to form a biomolecular condensate1-3 that is proposed to constitute the viral core. However, how this condensate becomes enveloped selectively by a membrane remains unclear. Here, using a minimal reconstituted system, we demonstrate that N protein-vgRNA condensates are enveloped spontaneously by lipid bilayer membranes, whereas condensates formed by N protein alone or with genomic RNA fragments fail to undergo envelopment and instead adhere to, or weakly deform, membranes. We show that RNA length tunes the material properties of N protein condensates, with vgRNA imparting enhanced elasticity. We propose a physical model for SARS-CoV-2 maturation in which adhesion between the membrane and the N protein-vgRNA condensate drives membrane bending, whereas condensate elasticity preserves core geometry. These results identify RNA-dependent material properties as an underlying physical principle for selective SARS-CoV-2 maturation.",
+        "authors": [
+          "Ravindran R",
+          "Guérin B",
+          "Mahmood A",
+          "Leung SSW",
+          "Wahba HM",
+          "Dagenais P",
+          "Baid K",
+          "Shrivastava S"
+        ],
+        "journal": "Nature",
+        "pub_date": "2026-12-23",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1038/s41586-026-11420-8",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 19.25,
+          "cas": 2.5
+        },
+        "total_score": 29.25,
+        "matched_keywords": [
+          "phase separation",
+          "rna condensate"
+        ],
+        "zh_subtopics": [
+          "RNA相分离/无膜细胞器"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「RNA相分离/无膜细胞器」方向，命中关键技术/靶点：phase separation、rna condensate。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Nature》的论文《SARS-CoV-2 maturation driven by a mechano-active nucleocapsid-RNA condensate》围绕RNA相分离/无膜细胞器方向开展研究，核心聚焦：The nucleocapsid (N) protein-the core component of the SARS-CoV-2 virus-binds to the 30-kb viral genomic RNA (vgRNA) to form ribonucleoprotein assemblies that a。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 phase separation、rna condensate 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可拓展探针组在哺乳动物细胞内人工 RNA 凝聚体调控、相分离动态追踪及无膜亚细胞器成像工具构建上的研究思路。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-25 06:43:29"
+      },
+      {
         "id": "doi:10.1021/jacs.6c11797",
         "pmid": "43200197",
         "doi": "10.1021/jacs.6c11797",
@@ -4826,7 +4986,10 @@
         "journal": "Nature communications",
         "pub_date": "2026-11-13",
         "pub_types": [
-          "journal article"
+          "journal article",
+          "research support, n.i.h., extramural",
+          "research support, non-u.s. gov't",
+          "research support, u.s. gov't, non-p.h.s."
         ],
         "oa_type": "",
         "source": "PubMed",
@@ -8551,8 +8714,8 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1002/anie.5852472",
         "pdf_url": "",
@@ -8584,6 +8747,59 @@
           "source": "ai"
         },
         "archived_at": "2026-12-23 06:23:38"
+      },
+      {
+        "id": "doi:10.1021/jacs.6c21288",
+        "pmid": "43239990",
+        "doi": "10.1021/jacs.6c21288",
+        "title": "β-Barrel Nanopores Designed for Insertion into Thick Block Copolymer Membranes",
+        "abstract": "Efficient integration of proteins into amphiphilic polymer membranes offers new opportunities in synthetic biology and nanotechnology. However, long-term protein reconstitution into artificial membranes remains challenging due to the lack of the stabilizing protein-membrane interactions found in native lipid bilayers. Here, we redesigned the CytK nanopore for stable insertion into 3.5-6.6 nm thick PBD11PEO8 and PBD22PEO14 (PBD-PEO, poly(1,2-butadiene)-b-poly(ethylene oxide)) bilayers, which offer high mechanical and chemical stability combined with low electrical noise. By applying design principles that included matching the hydrophobic thickness of the membrane through amphipathic patterning, reducing the strain of the β-barrel tilt by introducing glycine residues, and keeping amphiphilic residues (Y/W) at the membrane-water interface, we found several constructs that enabled successful detection of cyclodextrins and translocation of polypeptides and full-length proteins. Molecular dynamics simulations and single-molecule assays revealed that nanopores folded spontaneously into PBD-PEO bilayers and clarified the molecular details of the nanopore-membrane interactions. Our study provides useful guidelines for the reconstitution of membrane proteins into artificial membranes. Moreover, these highly robust nanopore-membrane interfaces can be readily integrated into biosensing devices, enabling peptide and protein analysis directly from complex solutions.",
+        "authors": [
+          "Vreeker E",
+          "Sauciuc A",
+          "Grünewald F",
+          "Hammoudi A",
+          "Maglia G"
+        ],
+        "journal": "Journal of the American Chemical Society",
+        "pub_date": "2026-12-24",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/jacs.6c21288",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 2.0,
+          "probe": 0.0,
+          "cas": 8.0
+        },
+        "total_score": 18.0,
+        "matched_keywords": [
+          "biosensing",
+          "single-molecule"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：biosensing、single-molecule。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Journal of the American Chemical Society》的论文《β-Barrel Nanopores Designed for Insertion into Thick Block Copolymer Membranes》围绕生物传感/生物传感器方向开展研究，核心聚焦：Efficient integration of proteins into amphiphilic polymer membranes offers new opportunities in synthetic biology and nanotechnology。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 biosensing、single-molecule 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-25 06:43:29"
       },
       {
         "id": "doi:10.1038/s41587-026-03421-9",
@@ -9918,6 +10134,68 @@
         "archived_at": "2026-12-11 09:40:20"
       },
       {
+        "id": "doi:10.48550/arxiv.2612.37480",
+        "pmid": "",
+        "doi": "10.48550/arxiv.2612.37480",
+        "title": "Non-parametric diffusion models for proteins",
+        "abstract": "Most modern generative protein design methods rely on neural networks. Can new proteins instead be generated directly from data? Diffusion models offer a natural setting for non-parametric generation: recurring local geometry in proteins can guide denoising across scales without copying training structures. We introduce OracleDiff, a family of protein diffusion models that constructs an approximate denoiser from known structures. At each step, OracleDiff retrieves and averages fragments across unrelated proteins to assemble new structures. Without training, OracleDiff generates designable, novel, and diverse backbones competitive with trained models, while sampling a chain takes seconds on a CPU. The same framework extends without retraining to motif scaffolding, unseen topologies from sketches, and all-atom sequence and side-chain design. Explicit retrieval also yields approximate likelihoods and energies for ranking structures and sequences. Generating directly from data also provides an interpretable probe of protein space, showing where retrieval memorizes training structures and where it generalizes.",
+        "authors": [
+          "Wujie Wang",
+          "Junhao Xiong",
+          "Liam Bai",
+          "Rian Kormos",
+          "John Ingraham",
+          "Gevorg Grigoryan"
+        ],
+        "journal": "arXiv",
+        "pub_date": "2026-12-22",
+        "pub_types": [],
+        "oa_type": "preprint",
+        "source": "OpenAlex(学者追踪)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.48550/arxiv.2612.37480",
+        "pdf_url": "https://arxiv.org/pdf/2612.37480",
+        "force_group": "cas",
+        "tracked_scholar": {
+          "name_zh": "Gevorg Grigoryan",
+          "name_en": "Gevorg Grigoryan",
+          "institution": "达特茅斯学院 / Generate Biomedicines",
+          "line": "A线",
+          "role": "通讯/末作"
+        },
+        "primary_group": "cas",
+        "cross_groups": [
+          "protein"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 6.7,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 20.5,
+        "matched_keywords": [
+          "protein design",
+          "generative"
+        ],
+        "zh_subtopics": [
+          "蛋白设计·A线",
+          "蛋白质设计/定向进化"
+        ],
+        "zh_reason": "【预印本】命中 Cas 组追踪学者 Gevorg Grigoryan（达特茅斯学院 / Generate Biomedicines·A线·通讯/末作），方向契合「蛋白设计·A线 / 蛋白质设计/定向进化」。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《arXiv》的论文《Non-parametric diffusion models for proteins》围绕蛋白设计·A线方向开展研究，核心聚焦：Most modern generative protein design methods rely on neural networks。",
+          "innovation": "该研究属于预印本成果，重点围绕 protein design、generative 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-25 06:43:29"
+      },
+      {
         "id": "doi:10.64898/2026.12.16.774607",
         "pmid": "",
         "doi": "10.64898/2026.12.16.774607",
@@ -9934,10 +10212,11 @@
         "pub_date": "2026-12-18",
         "pub_types": [],
         "oa_type": "preprint",
-        "source": "OpenAlex+OpenAlex(学者追踪)",
+        "source": "OpenAlex(学者追踪)",
         "is_preprint": true,
         "url": "https://doi.org/10.64898/2026.12.16.774607",
         "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2026/12/18/2026.12.16.774607.full.pdf",
+        "force_group": "cas",
         "tracked_scholar": {
           "name_zh": "Bruno Correia",
           "name_en": "Bruno Correia",
@@ -9945,7 +10224,6 @@
           "line": "A线",
           "role": "通讯/末作"
         },
-        "force_group": "cas",
         "primary_group": "cas",
         "cross_groups": [
           "protein"
@@ -10577,6 +10855,64 @@
           "source": "ai"
         },
         "archived_at": "2026-12-11 09:40:20"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c06307",
+        "pmid": "43237561",
+        "doi": "10.1021/acs.analchem.6c06307",
+        "title": "A Self-Referenced Differential Logic Circuit Coupled with Temporally Decoupled Photoactivated CRISPR/Cas12a for One-Pot Analysis of Heterogeneous Biomarker Signals",
+        "abstract": "The integration of isothermal amplification with CRISPR-based detection has emerged as a powerful strategy for ultrasensitive nucleic acid diagnostics. However, in conventional one-pot amplification CRISPR systems, premature activation of CRISPR nucleases can induce non-specific degradation of amplification intermediates and competition with amplification components, leading to compromised amplification efficiency and signal attenuation. Here, we develop a one-pot molecular analysis platform by integrating enzyme-free isothermal amplification with a photoactivated CRISPR/Cas12a system. A photo-cleavable DNA strand was rationally designed to physically block crRNA accessibility, maintaining Cas12a in an inactive state during the amplification process. Upon 365 nm light stimulation, functional crRNA was precisely released to restores Cas12a activity, enabling temporal separation of amplification and CRISPR-mediated signal generation. This photo-controlled strategy effectively eliminates kinetic interference between the two modules and enhances the analytical performance of both hybridization chain reaction- and catalytic hairpin assembly-based amplification systems. Furthermore, a self-referenced differential logic circuit (DLC) was constructed to process biomarker inputs exhibiting unequal abundance relationships. By preferentially releasing free miRNA21 when its concentration exceeds that of miRNA122 within the same reaction system, the DLC converts relative biomarker abundance information into programmable molecular outputs. Coupled with the photoactivated CRISPR/Cas12a system, the DLC-CHA-HCR-pCRISPR platform enables differential analysis of HCC-associated miRNA inputs, achieving a detection limit of 15.38 fM and high sequence discrimination capability. This study establishes a proof-of-concept molecular computation framework that integrates temporal regulation with differential signal processing, providing a potential strategy for programmable analysis of relative biomarker abundance relationships.",
+        "authors": [
+          "Jiang H",
+          "Yang J",
+          "Li A",
+          "Zhang F",
+          "Lv X"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-24",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06307",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 19.25,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 69.5
+        },
+        "total_score": 74.5,
+        "matched_keywords": [
+          "cas12a",
+          "cas12",
+          "one-pot",
+          "crrna",
+          "isothermal amplification",
+          "diagnostics",
+          "crispr"
+        ],
+        "zh_subtopics": [
+          "Cas功能改造/检测工程",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程 / 生物分析/生物检测」方向，命中关键技术/靶点：cas12a、cas12、one-pot、crrna。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《A Self-Referenced Differential Logic Circuit Coupled with Temporally Decoupled Photoactivated CRISPR/Cas12a for One-Pot Analysis of Heterogeneous Biomarker Signals》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：The integration of isothermal amplification with CRISPR-based detection has emerged as a powerful strategy for ultrasensitive nucleic acid diagnostics。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、one-pot、crrna、isothermal amplification 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-25 06:43:29"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c05162",
