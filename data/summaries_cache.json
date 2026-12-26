@@ -2140,5 +2140,53 @@
     "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、one-pot、crrna、isothermal amplification 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
     "source": "rule"
+  },
+  "doi:10.48550/arxiv.2612.38435": {
+    "what": "发表于《arXiv》的论文《Post-hoc detection of AI-generated proteins from sequence alone》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Artificial intelligence tools for de novo protein design are revolutionizing biology。",
+    "innovation": "该研究属于预印本成果，重点围绕 de novo protein、protein design、rfdiffusion、proteinmpnn 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.1021/jacs.6c21640": {
+    "what": "发表于《Journal of the American Chemical Society》的论文《Directed Benzene Ring-Opening for Skeletal Reconstruction》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：Molecular skeleton editing, which reconstructs existing molecular frameworks and avoids the need for de novo synthesis, has become a powerful strategy for effic。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 near-infrared、nir-ii、aie、aggregation-induced emission 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+    "source": "rule"
+  },
+  "doi:10.1093/nar/gkag1388": {
+    "what": "发表于《Nucleic acids research》的论文《Efficient \"zero-footprint\" intracellular RNA labeling via URIL-stem replacement and triplex-guided covalent crosslinking》围绕荧光RNA结构改造方向开展研究，核心聚焦：Cell-permeable, fluorogen-tagged bifacial peptide nucleic acids (bPNAs) can selectively label uridine-rich internal loops (URILs) in intracellular RNAs and RNPs。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 rna imaging、rna labeling、fluorogen、fluorogenic 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接为探针组提供荧光 RNA（FLAPs）与 RNA 折纸（RNA origami）晶体/电镜结构解析、生色团氢键工程、修饰核苷（m1Ψ / 2'-F）适配、分体/二聚化与血清稳定纳米器件的设计范式。",
+    "source": "rule"
+  },
+  "doi:10.1126/science.aef4193": {
+    "what": "发表于《Science》的论文《Programmed mineralization of metal oxides by de novo–designed protein templates》围绕蛋白设计·A线方向开展研究，核心聚焦：We describe a coupled de novo design and screening approach to identify protein interfaces, which guide the mineralization of specific metal oxides, including t。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 核心分子工具 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1126/science.aef2946": {
+    "what": "发表于《Science》的论文《Templating and confining calcium phosphate mineralization within designed protein assemblies》围绕蛋白设计·A线方向开展研究，核心聚焦：Bone formation involves the deposition of ordered hydroxyapatite (HAp) on collagen fibrils, but the underlying molecular mechanisms remain largely unresolved, l。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 核心分子工具 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c07640": {
+    "what": "发表于《Analytical chemistry》的论文《Electrochemical Biosensor Based on Insect Sclerotization-Inspired Antifouling Film and Multifunctional Peptides: Highly Efficient Detection of Serum Annexin A1》围绕生物传感/生物传感器方向开展研究，核心聚焦：Nonspecific adsorption of non-target proteins severely compromises the sensitivity and clinical reliability of electrochemical biosensors。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06779": {
+    "what": "发表于《Analytical chemistry》的论文《Bidirectional Regulation of Nanopore Ion Transport Enhances Signal Discrimination for Ultrasensitive miR-141 Detection》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：Efficiently translating trace microRNA (miRNA) recognition into amplified iontronic readouts remains a major challenge in nanopore-based biosensing。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas13a、cas13、biosensing、crrna、microrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06727": {
+    "what": "发表于《Analytical chemistry》的论文《Coupling Molecular Swing Dynamics with Target-Modulated Electron Transfer: A New Strategy for Electrochemical Biosensing》围绕生物传感/生物传感器方向开展研究，核心聚焦：Inspired by the electrostatic assembly of [Ru(NH3)6]3+ (RuHex) with DNA duplexes, we develop a DNA molecular swing-based electrochemical biosensing platform。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }
