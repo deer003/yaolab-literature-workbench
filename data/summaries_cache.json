@@ -2188,5 +2188,17 @@
     "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
     "source": "rule"
+  },
+  "doi:10.1016/j.celrep.2026.118543": {
+    "what": "发表于《Cell reports》的论文《Phosphorylation-regulated phase separation of nemo-like kinase suppresses hepatocellular carcinoma by inactivating oncogenic ETV4》围绕RNA相分离/无膜细胞器方向开展研究，核心聚焦：Liquid-liquid phase separation (LLPS) drives biomolecular condensate assembly but its dysregulation in primary liver cancer remains unclear。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 phase separation 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可拓展探针组在哺乳动物细胞内人工 RNA 凝聚体调控、相分离动态追踪及无膜亚细胞器成像工具构建上的研究思路。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c05393": {
+    "what": "发表于《Analytical chemistry》的论文《Phage-Mediated Multivalent Activator Amplification Enables Ultrasensitive CRISPR-Cas12a Detection of Escherichia coli O157:H7》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：CRISPR/Cas12a-based biosensors show great potential for pathogen detection, but current amplification strategies primarily enhance signal output after Cas12a ac。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 trans-cleavage、cas12a、cas12、biosensor、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+    "source": "rule"
   }
 }

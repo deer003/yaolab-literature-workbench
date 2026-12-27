@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-26",
-    "updated_at": "2026-12-26 06:25:54",
-    "total_selected": 274,
+    "window_end": "2026-12-27",
+    "updated_at": "2026-12-27 06:16:38",
+    "total_selected": 276,
     "counts": {
       "cell": 30,
       "protein": 40,
-      "probe": 74,
-      "cas": 130
+      "probe": 75,
+      "cas": 131
     }
   },
   "subgroups": {
@@ -5342,6 +5342,60 @@
         "archived_at": "2026-12-17 09:55:31"
       },
       {
+        "id": "doi:10.1016/j.celrep.2026.118543",
+        "pmid": "43242726",
+        "doi": "10.1016/j.celrep.2026.118543",
+        "title": "Phosphorylation-regulated phase separation of nemo-like kinase suppresses hepatocellular carcinoma by inactivating oncogenic ETV4",
+        "abstract": "Liquid-liquid phase separation (LLPS) drives biomolecular condensate assembly but its dysregulation in primary liver cancer remains unclear. Here, we identified Nemo-like kinase (NLK) as a tumor suppressor that undergoes LLPS via its N-terminal intrinsically disordered region (IDR). We observed that the tumor-suppressive function of NLK depended on its ability to form condensates, and that the assembly of NLK condensates was dynamically regulated across physiological and pathological states. NLK phosphorylation at S522 (p-NLK(S522)), essential for condensate stability and negatively regulated by protein phosphatase 4 catalytic subunit (PPP4C), is reduced in hepatocellular carcinoma, correlating with poor prognosis and inversely with PPP4C expression. NLK condensates recruit and phosphorylate the oncogenic transcription factor ETV4, impairing its transcriptional activity on target genes such as PD-L1. Collectively, our findings demonstrate that phosphorylation-driven NLK condensate assembly confers tumor-suppressive functions in primary liver cancer.",
+        "authors": [
+          "Peng SZ",
+          "Ye GQ",
+          "Zhang F",
+          "Shen X",
+          "Yu WC",
+          "Liang JJ",
+          "Cai LJ",
+          "Wen TC"
+        ],
+        "journal": "Cell reports",
+        "pub_date": "2026-12-26",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1016/j.celrep.2026.118543",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 12.25,
+          "cas": 0.0
+        },
+        "total_score": 22.25,
+        "matched_keywords": [
+          "phase separation"
+        ],
+        "zh_subtopics": [
+          "RNA相分离/无膜细胞器"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「RNA相分离/无膜细胞器」方向，命中关键技术/靶点：phase separation。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Cell reports》的论文《Phosphorylation-regulated phase separation of nemo-like kinase suppresses hepatocellular carcinoma by inactivating oncogenic ETV4》围绕RNA相分离/无膜细胞器方向开展研究，核心聚焦：Liquid-liquid phase separation (LLPS) drives biomolecular condensate assembly but its dysregulation in primary liver cancer remains unclear。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 phase separation 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可拓展探针组在哺乳动物细胞内人工 RNA 凝聚体调控、相分离动态追踪及无膜亚细胞器成像工具构建上的研究思路。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-27 06:16:38"
+      },
+      {
         "id": "doi:10.1038/s41557-026-02289-1",
         "pmid": "43228879",
         "doi": "10.1038/s41557-026-02289-1",
@@ -8076,7 +8130,7 @@
         "pmid": "",
         "doi": "10.1126/science.aef4193",
         "title": "Programmed mineralization of metal oxides by de novo–designed protein templates",
-        "abstract": "We describe a coupled de novo design and screening approach to identify protein interfaces, which guide the mineralization of specific metal oxides, including technologically relevant materials that are not found in biological systems. We identified two interfaces promoting hematite growth in conditions typically yielding magnetite and three interfaces promoting heterogeneous zinc oxide (ZnO) nucleation under conditions in which traditional ZnO-binding peptides and control proteins are ineffective. Cryo–electron microscopy analysis of a designed nanocage with ZnO-nucleating interfaces lining interior cavities revealed atomic density, likely corresponding to growing ZnO, directly adjacent to the designed interfaces. Our findings suggest that designed proteins can template mineralization through modes beyond electrostatics, likely by ordering ions and water molecules, and provide a route to protein–metal oxide hybrid materials with tunable structure and function.",
+        "abstract": "We describe a coupled de novo design and screening approach to identify protein interfaces, which guide the mineralization of specific metal oxides, including technologically relevant materials that are not found in biological systems. We identified two interfaces promoting hematite growth in conditions typically yielding magnetite and three interfaces promoting heterogeneous zinc oxide (ZnO) nucleation under conditions in which traditional ZnO-binding peptides and control proteins are ineffective. Cryo-electron microscopy analysis of a designed nanocage with ZnO-nucleating interfaces lining interior cavities revealed atomic density, likely corresponding to growing ZnO, directly adjacent to the designed interfaces. Our findings suggest that designed proteins can template mineralization through modes beyond electrostatics, likely by ordering ions and water molecules, and provide a route to protein-metal oxide hybrid materials with tunable structure and function.",
         "authors": [
           "Amijai Saragovi",
           "Harley Pyles",
@@ -8135,7 +8189,7 @@
         "pmid": "",
         "doi": "10.1126/science.aef2946",
         "title": "Templating and confining calcium phosphate mineralization within designed protein assemblies",
-        "abstract": "Bone formation involves the deposition of ordered hydroxyapatite (HAp) on collagen fibrils, but the underlying molecular mechanisms remain largely unresolved, limiting the design of protein-apatite hybrid materials. In this study, we show that de novo designed proteins can template and confine HAp mineralization. We designed trimeric assemblies with inner surfaces chemically complementary to the HAp {010} facet and assembled these through additional interfaces into D 3 oligomers, one-dimensional nanotubes, and two-dimensional arrays. Electron microscopy revealed templated mineralization and confinement at each hierarchical level, with mineral shape guided by the underlying protein architecture. Kinetic characterization showed that the designed protein-mineral interface mediates the conversion of an initially formed amorphous phase to ordered HAp. Our results establish a framework for programmable protein-guided mineralization, providing a foundation for next-generation hybrid materials.",
+        "abstract": "Bone formation involves the deposition of ordered hydroxyapatite (HAp) on collagen fibrils, but the underlying molecular mechanisms remain largely unresolved, limiting the design of protein-apatite hybrid materials. In this study, we show that de novo designed proteins can template and confine HAp mineralization. We designed trimeric assemblies with inner surfaces chemically complementary to the HAp {010} facet and assembled these through additional interfaces into D3 oligomers, one-dimensional nanotubes, and two-dimensional arrays. Electron microscopy revealed templated mineralization and confinement at each hierarchical level, with mineral shape guided by the underlying protein architecture. Kinetic characterization showed that the designed protein-mineral interface mediates the conversion of an initially formed amorphous phase to ordered HAp. Our results establish a framework for programmable protein-guided mineralization, providing a foundation for next-generation hybrid materials.",
         "authors": [
           "Le Tracy Yu",
           "Xinqi Li",
@@ -11430,6 +11484,66 @@
           "source": "ai"
         },
         "archived_at": "2026-12-06 17:33:31"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c05393",
+        "pmid": "43242588",
+        "doi": "10.1021/acs.analchem.6c05393",
+        "title": "Phage-Mediated Multivalent Activator Amplification Enables Ultrasensitive CRISPR-Cas12a Detection of Escherichia coli O157:H7",
+        "abstract": "CRISPR/Cas12a-based biosensors show great potential for pathogen detection, but current amplification strategies primarily enhance signal output after Cas12a activation, while upstream activation amplification remains relatively unexplored. Herein, we developed a phage-enabled multivalent activator amplification strategy for ultrasensitive Cas12a biosensing of Escherichia coli O157:H7. An engineered M13 phage was constructed by displaying an E. coli O157:H7-specific peptide on P3 protein and a streptavidin-binding peptide on P8 protein. Taking advantage of the highly repetitive architecture of M13 phage, which contains approximately 2700 copies of P8 protein per particle, the engineered phage served as a biological scaffold for the multivalent assembly of biotinylated Cas12a activators through streptavidin-biotin interactions. Each phage particle carried about 6890 Cas12a activators, enabling multiple activators to be associated with a single target-bound phage and potentially facilitating the activation of multiple Cas12a activation events. The phage-assisted activators exhibited enhanced Cas12a trans-cleavage activity compared with free activators at an equivalent concentration, demonstrating the functional advantage of this strategy. Coupled with aptamer-functionalized magnetic beads, the sensor exhibited a detection limit of 14.62 cfu/mL and showed excellent specificity and applicability in milk, pork, lettuce, and tap water. This work establishes engineered phages as multivalent biological scaffolds for improving CRISPR-based biosensing sensitivity.",
+        "authors": [
+          "Yuan P",
+          "Yuan J",
+          "Chen W",
+          "Huang X",
+          "Tan J",
+          "Tao H",
+          "Li W",
+          "Wu Q"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-26",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c05393",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 57.5
+        },
+        "total_score": 62.5,
+        "matched_keywords": [
+          "trans-cleavage",
+          "cas12a",
+          "cas12",
+          "biosensor",
+          "biosensing",
+          "crispr"
+        ],
+        "zh_subtopics": [
+          "Cas功能改造/检测工程",
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程 / 生物传感/生物传感器」方向，命中关键技术/靶点：trans-cleavage、cas12a、cas12、biosensor。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Phage-Mediated Multivalent Activator Amplification Enables Ultrasensitive CRISPR-Cas12a Detection of Escherichia coli O157:H7》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：CRISPR/Cas12a-based biosensors show great potential for pathogen detection, but current amplification strategies primarily enhance signal output after Cas12a ac。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 trans-cleavage、cas12a、cas12、biosensor、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-27 06:16:38"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c06310",
