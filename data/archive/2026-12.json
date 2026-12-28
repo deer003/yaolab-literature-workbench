@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-27",
-    "updated_at": "2026-12-27 06:16:38",
-    "total_selected": 276,
+    "window_end": "2026-12-28",
+    "updated_at": "2026-12-28 07:11:01",
+    "total_selected": 282,
     "counts": {
       "cell": 30,
-      "protein": 40,
+      "protein": 41,
       "probe": 75,
-      "cas": 131
+      "cas": 136
     }
   },
   "subgroups": {
@@ -2175,6 +2175,61 @@
           "source": "ai"
         },
         "archived_at": "2026-12-06 17:33:31"
+      },
+      {
+        "id": "doi:10.1021/jacs.6c04842",
+        "pmid": "43222641",
+        "doi": "10.1021/jacs.6c04842",
+        "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA",
+        "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
+        "authors": [
+          "Mishra P",
+          "Chazin-Gray A",
+          "Lamon G",
+          "Tao K",
+          "Kim D",
+          "Baker D",
+          "Traaseth NJ"
+        ],
+        "journal": "Journal of the American Chemical Society",
+        "pub_date": "2026-12-21",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/jacs.6c04842",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [
+          "cas"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 4.5,
+          "probe": 0.0,
+          "cas": 4.5
+        },
+        "total_score": 14.5,
+        "matched_keywords": [
+          "protein design"
+        ],
+        "zh_subtopics": [
+          "AI从头设计/配体结合"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：protein design；同时交叉关联Cas 组。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "针对金黄色葡萄球菌多重耐药外排泵NorA缺乏抑制剂，结合计算蛋白设计与大肠杆菌共表达生长筛选，从86条微型蛋白库中获得先导抑制剂I-23（约7–8 kDa）。冷冻电镜结构证实I-23呈铁氧还蛋白样折叠，其β-发卡插入底物结合口袋且Arg邻近阴离子斑块，将NorA稳定于外向开放态；但其在金葡菌中尚未展现佐剂抑菌活性。",
+          "innovation": "首次以计算从头设计的微型蛋白作为细菌外排泵变构/口袋锁定抑制剂，并以高分辨cryo-EM揭示其多点界面阻断构象循环机制，同时明确指出现实瓶颈在于7–8 kDa微型蛋白穿透革兰氏阳性菌肽聚糖壁的能力。",
+          "help": "契合蛋白组（黄燕）AI蛋白从头设计与表达纯化方向。其“小型聚焦文库（86个）+大肠杆菌胞内共表达高通量筛选+冷冻电镜解析”闭环效率极高，可借鉴至膜蛋白或功能靶点微型结合蛋白的设计筛选，同时提醒关注跨膜/穿壁递送限制。",
+          "source": "ai"
+        },
+        "archived_at": "2026-12-22 06:55:18"
       },
       {
         "id": "doi:10.1038/s41586-026-11398-3",
@@ -8244,70 +8299,6 @@
         "archived_at": "2026-12-26 06:25:54"
       },
       {
-        "id": "doi:10.1021/jacs.6c04842",
-        "pmid": "43222641",
-        "doi": "10.1021/jacs.6c04842",
-        "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA",
-        "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
-        "authors": [
-          "Mishra P",
-          "Chazin-Gray A",
-          "Lamon G",
-          "Tao K",
-          "Kim D",
-          "Baker D",
-          "Traaseth NJ"
-        ],
-        "journal": "Journal of the American Chemical Society",
-        "pub_date": "2026-12-21",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex(学者追踪)",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/jacs.6c04842",
-        "pdf_url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c04842/69577031/jacs.6c04842.pdf",
-        "tracked_scholar": {
-          "name_zh": "David Baker",
-          "name_en": "David Baker",
-          "institution": "华盛顿大学蛋白质设计研究所",
-          "line": "A线",
-          "role": "通讯/末作"
-        },
-        "force_group": "cas",
-        "primary_group": "cas",
-        "cross_groups": [
-          "protein"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 4.5,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 30.0,
-        "matched_keywords": [
-          "protein design"
-        ],
-        "zh_subtopics": [
-          "蛋白设计·A线",
-          "蛋白质设计/定向进化"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】命中 Cas 组追踪学者 David Baker（华盛顿大学蛋白质设计研究所·A线·通讯/末作），方向契合「蛋白设计·A线 / 蛋白质设计/定向进化」。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对金黄色葡萄球菌多重耐药外排泵NorA缺乏抑制剂，结合计算蛋白设计与大肠杆菌共表达生长筛选，从86条微型蛋白库中获得先导抑制剂I-23（约7–8 kDa）。冷冻电镜结构证实I-23呈铁氧还蛋白样折叠，其β-发卡插入底物结合口袋且Arg邻近阴离子斑块，将NorA稳定于外向开放态；但其在金葡菌中尚未展现佐剂抑菌活性。",
-          "innovation": "首次以计算从头设计的微型蛋白作为细菌外排泵变构/口袋锁定抑制剂，并以高分辨cryo-EM揭示其多点界面阻断构象循环机制，同时明确指出现实瓶颈在于7–8 kDa微型蛋白穿透革兰氏阳性菌肽聚糖壁的能力。",
-          "help": "契合蛋白组（黄燕）AI蛋白从头设计与表达纯化方向。其“小型聚焦文库（86个）+大肠杆菌胞内共表达高通量筛选+冷冻电镜解析”闭环效率极高，可借鉴至膜蛋白或功能靶点微型结合蛋白的设计筛选，同时提醒关注跨膜/穿壁递送限制。",
-          "source": "ai"
-        },
-        "archived_at": "2026-12-22 06:55:18"
-      },
-      {
         "id": "doi:10.1038/s41467-026-80211-6",
         "pmid": "",
         "doi": "10.1038/s41467-026-80211-6",
@@ -8428,6 +8419,66 @@
           "source": "ai"
         },
         "archived_at": "2026-12-11 09:40:20"
+      },
+      {
+        "id": "doi:10.1002/anie.6230443",
+        "pmid": "43243603",
+        "doi": "10.1002/anie.6230443",
+        "title": "Topology-Gated CRISPR-Cas12a for Real-Time Topoisomerase Activity Monitoring",
+        "abstract": "CRISPR-Cas12a activity is intrinsically influenced by the mechanical and topological state of its cognate DNA substrate. However, the use of a topology-constrained DNA substrate to directly regulate Cas12a activity remains largely unexplored and mainly limited to their use as downstream signal amplifiers for ultrasensitive molecular diagnostics. Here, we designed topology-gated Cas12a systems in which enzyme-driven changes in the topology of the DNA substrate enable conditional control of Cas12a activity. We show that topoisomerase-induced relaxation of positively supercoiled DNA substrates can be transduced in activity-based Cas12a trans-cleavage. Using topology-gated Cas12a signal transduction we achieve rapid (<20 min), real-time monitoring of human and bacterial topoisomerase activities in vitro using a common sensing principle. We further demonstrate the applicability of the Cas12a platform to the screening of topoisomerase inhibitors (i.e. catalytic inhibitors, topoisomerase poisons) independently of their specific mechanism of inhibition. Beyond activity-based sensing of DNA-processing enzymes, our findings establish DNA topology as a programmable conditional layer for CRISPR systems. Our results are a substantial step toward real-time monitoring of dynamic conditional regulation of the Cas12a activity, and our approach lays the groundwork for the development of topology-responsive circuits with application in molecular diagnostics and synthetic biology.",
+        "authors": [
+          "Bagheri N",
+          "Mattossovich R",
+          "Pede ACD",
+          "Belforte E",
+          "Sinha A",
+          "Merlo R",
+          "Valenti A",
+          "Porchetta A"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-27",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.6230443",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 55.0
+        },
+        "total_score": 65.0,
+        "matched_keywords": [
+          "trans-cleavage",
+          "cas12a",
+          "cas12",
+          "molecular diagnostics",
+          "diagnostics",
+          "crispr"
+        ],
+        "zh_subtopics": [
+          "Cas功能改造/检测工程",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合Cas 组「Cas功能改造/检测工程 / 生物分析/生物检测」方向，命中关键技术/靶点：trans-cleavage、cas12a、cas12、molecular diagnostics。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Topology-Gated CRISPR-Cas12a for Real-Time Topoisomerase Activity Monitoring》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：CRISPR-Cas12a activity is intrinsically influenced by the mechanical and topological state of its cognate DNA substrate。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 trans-cleavage、cas12a、cas12、molecular diagnostics、diagnostics 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-28 07:11:01"
       },
       {
         "id": "doi:10.1002/anie.6346824",
@@ -12961,6 +13012,63 @@
         "archived_at": "2026-12-15 10:18:25"
       },
       {
+        "id": "doi:10.1021/acs.analchem.6c02049",
+        "pmid": "43242716",
+        "doi": "10.1021/acs.analchem.6c02049",
+        "title": "Hairpin-Functionalized Gold Nanoparticles as an Adaptable Platform for Detecting MicroRNA Signatures",
+        "abstract": "Early, accurate, and fast diagnosis is essential to ensure positive health outcomes, through effective treatment interventions and disease control. Liquid biopsies and point of-care (PoC) detection are valuable tools to achieve this goal, allowing the study and monitoring of a patients' molecular profile in a timely and simple manner. MicroRNAs (or miRNAs) have been proposed as biomarkers for detection in liquid biopsies, as they are stable in body fluids and their dysregulation is associated with many diseases. In this work, a sensor based on gold nanoparticles (AuNPs) functionalized with oligonucleotides is reported, aiming for the detection of nucleic acids, in particular miRNAs. This sensor is based on the recognition of target sequences by hairpin-shaped oligonucleotide probes, which allows the modulation of the colloidal stability of the AuNPs, producing color changes detectable with the naked eye. The system is used to detect a panel of miRNAs, demonstrating its versatility for the detection of relevant nucleic acid signatures. The sensor recognizes single miRNAs with good sensitivity and selectivity and, what is more, it can be used to detect several miRNAs simultaneously at low nanomolar concentrations. The system was further adapted to a lateral flow assay (LFA) format, producing a visible colored line on lateral flow test strips, and coupled with isothermal amplification to reach femtomolar detection levels. Its properties make it suitable for use in the point-of-care (PoC), contributing to fast and early detection of pathological and physiological molecular signatures.",
+        "authors": [
+          "Coutinho C",
+          "Pardo D",
+          "Lafuente-Gómez N",
+          "Iglesia I",
+          "Campos LA",
+          "Pardo I",
+          "Royes J",
+          "Bocanegra R"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-26",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c02049",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 18.75
+        },
+        "total_score": 23.75,
+        "matched_keywords": [
+          "point-of-care",
+          "isothermal amplification",
+          "lateral flow",
+          "microrna"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：point-of-care、isothermal amplification、lateral flow、microrna。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Hairpin-Functionalized Gold Nanoparticles as an Adaptable Platform for Detecting MicroRNA Signatures》围绕生物传感/生物传感器方向开展研究，核心聚焦：Early, accurate, and fast diagnosis is essential to ensure positive health outcomes, through effective treatment interventions and disease control。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 point-of-care、isothermal amplification、lateral flow、microrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-28 07:11:01"
+      },
+      {
         "id": "doi:10.1021/acs.analchem.6c04019",
         "pmid": "43202684",
         "doi": "10.1021/acs.analchem.6c04019",
@@ -13519,6 +13627,63 @@
         "archived_at": "2026-12-14 15:08:15"
       },
       {
+        "id": "doi:10.1021/acs.analchem.6c03860",
+        "pmid": "43242592",
+        "doi": "10.1021/acs.analchem.6c03860",
+        "title": "An Integrated Cu2O-Based Electrochemical Platform for Single-Use Creatinine Analysis in Blood and Urine",
+        "abstract": "Chronic kidney disease (CKD) imposes a significant global health challenge, while conventional creatinine assays remain dependent on centralized laboratory infrastructure. Here, we report a disposable, non-enzymatic electrochemical platform for creatinine analysis in microliter volumes of blood and urine. The sensing interface uses {111}-dominant Cu2O octahedra decorated with gold nanoparticles (AuNPs@Cu2O) to improve interfacial charge transfer. A Nafion overlayer is intended to limit responses from anionic electroactive interferents, while a superabsorbent-polymer (SAP) passive valve integrated in a capillary-driven microchannel supports passive fluid handling and sample confinement. Differential pulse voltammetry (DPV) in phosphate-buffered saline using a commercial electrochemical workstation yielded limits of detection (LoDs) of 32.3 μM and 0.85 mM for the blood- and urine-oriented sensors, respectively. The corresponding LoD-based working ranges were 32.3-300 μM and 0.85-40 mM, with sensitivities of 0.52 μA μM-1 cm-2 and 11.32 μA mM-1 cm-2, respectively. Flexible zinc-ion microbatteries (ZIMBs) and a wireless potentiostat were further developed as portable power and readout modules. The custom circuit was used for proof-of-concept measurements in clinical blood and urine samples, demonstrating signal acquisition in complex biological matrices. The clinical dataset was not designed as a formal method-comparison study. This work combines an AuNPs@Cu2O sensing interface with microfluidic, power, and wireless modules for future point-of-care creatinine testing.",
+        "authors": [
+          "Li Y",
+          "Kong Y",
+          "Zhu Y",
+          "Sharma A",
+          "Er SG",
+          "Dou S",
+          "Muhammad Mustafa AN",
+          "Jiang Y"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-26",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c03860",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": -4.0,
+          "cas": 10.75
+        },
+        "total_score": 15.75,
+        "matched_keywords": [
+          "point-of-care",
+          "microfluidic",
+          "electrochemical"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：point-of-care、microfluidic、electrochemical。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《An Integrated Cu2O-Based Electrochemical Platform for Single-Use Creatinine Analysis in Blood and Urine》围绕生物传感/生物传感器方向开展研究，核心聚焦：Chronic kidney disease (CKD) imposes a significant global health challenge, while conventional creatinine assays remain dependent on centralized laboratory infr。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 point-of-care、microfluidic、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-28 07:11:01"
+      },
+      {
         "id": "doi:10.1021/acs.analchem.6c07438",
         "pmid": "43164106",
         "doi": "10.1021/acs.analchem.6c07438",
@@ -13948,6 +14113,62 @@
           "source": "ai"
         },
         "archived_at": "2026-12-15 10:18:25"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c08081",
+        "pmid": "43243652",
+        "doi": "10.1021/acs.analchem.6c08081",
+        "title": "Adaptive Growth-Evolved Fern-like Fe-PB/MnOOH Nanozymes for Dual-Mode Detection of Organophosphorus Pesticides",
+        "abstract": "Organophosphorus pesticide (OP) residues pose a serious threat to the ecological environment and human health. However, the development of the cost-effective and reliable methods for monitoring OPs residues still remains challenging. Herein, we propose an adaptive growth-evolved fern-like Fe-Prussian blue (PB)/MnOOH nanozyme platform to construct colorimetric-chemiluminescence (CL) imaging dual-mode detection of OPs. Through a one-pot solvothermal adaptive growth-evolution strategy, Fe-PB evolves from octahedra with sparse active sites into fern-like architectures bearing densely packed active sites. This process simultaneously triggers the tubular-to-granular morphological conversion of MnOOH and facilitates its uniform anchoring onto the fern-like Fe-PB surface. Benefiting from the unique hierarchical architecture, multicomponent composition, and abundant yet well-dispersed active sites, the Fe-PB/MnOOH nanozymes exhibit greatly enhanced peroxidase-like activity. The nanozymes catalyze H2O2 decomposition to generate hydroxyl radicals (•OH) that simultaneously oxidize 3,3',5,5'-tetramethylbenzidine (TMB) to its blue product and promote the luminol CL emission. Taking advantage of the specific •OH-scavenging capability of pirimiphos-methyl (MPP) as the model analyte, a dual-mode detection platform for MPP was developed. It exhibits linear responses from 80 to 10,000 nM (colorimetric) and 0.1 to 90 nM (CL), with detection limits of 47.7 nM and 0.089 nM, respectively. Moreover, the detection platform exhibits good specificity and practical applicability. This research provides new insights into the design of high-performance nanozymes for sensitive multimodal monitoring of OP residues.",
+        "authors": [
+          "Han S",
+          "Zhu H",
+          "Chen Q",
+          "Wang Y",
+          "Wang X",
+          "Qin C",
+          "He S",
+          "Xue Y"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-27",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c08081",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [
+          "probe"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 4.5,
+          "cas": 5.0
+        },
+        "total_score": 10.0,
+        "matched_keywords": [
+          "one-pot"
+        ],
+        "zh_subtopics": [
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物分析/生物检测」方向，命中关键技术/靶点：one-pot；同时交叉关联探针组。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Adaptive Growth-Evolved Fern-like Fe-PB/MnOOH Nanozymes for Dual-Mode Detection of Organophosphorus Pesticides》围绕生物分析/生物检测方向开展研究，核心聚焦：Organophosphorus pesticide (OP) residues pose a serious threat to the ecological environment and human health。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 one-pot 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-28 07:11:01"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c07231",
@@ -14380,6 +14601,62 @@
         "archived_at": "2026-12-14 21:12:29"
       },
       {
+        "id": "doi:10.21203/rs.3.rs-11991477/v1",
+        "pmid": "",
+        "doi": "10.21203/rs.3.rs-11991477/v1",
+        "title": "An Engineered Whole-Cell Biosensor for Droplet Microfluidic Screening of L-Valine-Producing Escherichia coli",
+        "abstract": "Abstract Background L-Valine is an essential branched-chain amino acid widely used in clinical nutrition, infant formulas, and animal feed. Although metabolic engineering and adaptive evolution have improved microbial L-valine production in Escherichia coli , high-throughput screening of random mutant libraries remains bottlenecked by low-throughput chromatographic quantification. Existing branched-chain amino acid biosensors are predominantly derived from Corynebacterium glutamicum Lrp–P brnFE systems, whereas systematically engineered native L-valine biosensors in E. coli remain lacking. Moreover, native transcriptional sensors frequently exhibit biphasic (nonmonotonic) dose–response curves in which fluorescence declines at elevated metabolite concentrations, causing high-producing mutants to be misclassified during sorting. Results Transcriptomic profiling of E. coli MG1655 exposed to graded L-valine concentrations (0, 30, and 60 g/L) identified seven responsive native promoters (P alaA , P brnQ , P cadA , P leuA , P ldhA , P ilvG , and P ilvB ) sharing a conserved 8-bp cis -regulatory motif (ACAAAACC). Motif deletion abolished positive L-valine responsiveness across all seven promoters. Overexpressing gadE or lrp in the P brnQ background increased fluorescence output by nearly two orders of magnitude, but both constructs exhibited biphasic responses peaking near 25 g/L (GadE) and 5 g/L (Lrp). Guided by molecular docking with AlphaFold-predicted structures, alanine scanning identified a single substitution, GadE-L140A, that eliminated the high-concentration signal downturn across 0–30 g/L L-valine and yielded a 1.47-fold higher normalized response than the unmodified sensor at 30 g/L. The resulting biosensor, pSensorVal, distinguished an L-valine-producing strain (ValB4) from a non-accumulating control (Val01) with an 11.74-fold fluorescence ratio at 12 h of fermentation. Coupling pSensorVal with atmospheric and room-temperature plasma (ARTP) mutagenesis and microliter-droplet microfluidic sorting (normalized by FL/OD 600 ) enabled isolation of mutant ValG6, which produced 36.7 g/L L-valine in shake flasks and 71.4 g/L in a 5-L bioreactor. Comparative transcriptomics revealed coordinated remodeling of central carbon metabolism, L-valine biosynthesis, and the Lrp-regulated transport system in ValG6. Conclusions This study demonstrates a structure-guided strategy for converting a native E. coli regulatory pair (P brnQ –GadE) into a screening-compatible whole-cell biosensor by reshaping its dose–response curve. Integrating pSensorVal with dual-readout droplet microfluidics provides an effective high-throughput platform for screening L-valine-producing E. coli cell factories.",
+        "authors": [
+          "Zhou L",
+          "Wang Z",
+          "Zhang X",
+          "Tian Y",
+          "Sun M",
+          "Wang Z",
+          "Xu Y",
+          "Jiang J"
+        ],
+        "journal": "Research Square",
+        "pub_date": "2026-12-24",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.21203/rs.3.rs-11991477/v1",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 3.0,
+          "probe": 0.0,
+          "cas": 24.5
+        },
+        "total_score": 25.0,
+        "matched_keywords": [
+          "biosensor",
+          "microfluidic"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【预印本】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：biosensor、microfluidic。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Research Square》的论文《An Engineered Whole-Cell Biosensor for Droplet Microfluidic Screening of L-Valine-Producing Escherichia coli》围绕生物传感/生物传感器方向开展研究，核心聚焦：Abstract Background L-Valine is an essential branched-chain amino acid widely used in clinical nutrition, infant formulas, and animal feed。",
+          "innovation": "该研究属于预印本成果，重点围绕 biosensor、microfluidic 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-28 07:11:01"
+      },
+      {
         "id": "doi:10.64898/2026.12.08.772169",
         "pmid": "",
         "doi": "10.64898/2026.12.08.772169",
@@ -14645,6 +14922,58 @@
           "source": "ai"
         },
         "archived_at": "2026-12-15 10:18:25"
+      },
+      {
+        "id": "doi:10.21203/rs.3.rs-11006427/v1",
+        "pmid": "",
+        "doi": "10.21203/rs.3.rs-11006427/v1",
+        "title": "High-Sensitivity Photonic Crystal-Based BiosensingApproaches for Early Detection of Cervical Cancer",
+        "abstract": "Abstract Early detection of cervical cancer is essential for effective treatmentand improved patient outcomes, yet conventional diagnostic methodsoften face limitations in sensitivity and cost. To address this challenge, wepropose a novel two-dimensional photonic crystal (PhC) biosensor that hasa hexagonal ring resonator linked to two straight waveguides made of linedefects. The device operates by analyzing light variations that occur due tothe interaction between an analyte and the sensing element, enabling the detectionof refractive index differences between healthy and malignant cervicalcells. The plane wave expansion (PWE) method is used to obtain the structure’sphotonic band diagram, and the finite-difference time-domain (FDTD)method is used to look at how well it transmits. Simulation results reveal asignificant distinction between normal and cancerous cells, with the biosensorachieving a high quality factor of 26,180 and a sensitivity ranging from 119.16to 130 nm/RIU. The compact and cost-effective design demonstrates enhancedsensitivity and strong potential for early-stage cancer diagnosis, contributingto the advancement of reliable and efficient biomedical diagnostic technologies.",
+        "authors": [
+          "S MSB",
+          "Kolli VR",
+          "B SKK",
+          "N S",
+          "Desai U"
+        ],
+        "journal": "Research Square",
+        "pub_date": "2026-12-24",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.21203/rs.3.rs-11006427/v1",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 15.75
+        },
+        "total_score": 16.25,
+        "matched_keywords": [
+          "biosensor",
+          "biosensing"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【预印本】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensor、biosensing。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Research Square》的论文《High-Sensitivity Photonic Crystal-Based BiosensingApproaches for Early Detection of Cervical Cancer》围绕生物传感/生物传感器方向开展研究，核心聚焦：Abstract Early detection of cervical cancer is essential for effective treatmentand improved patient outcomes, yet conventional diagnostic methodsoften face lim。",
+          "innovation": "该研究属于预印本成果，重点围绕 biosensor、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-28 07:11:01"
       },
       {
         "id": "doi:10.64898/2026.12.07.771908",

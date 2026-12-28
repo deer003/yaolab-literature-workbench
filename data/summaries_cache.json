@@ -2200,5 +2200,41 @@
     "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 trans-cleavage、cas12a、cas12、biosensor、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
     "source": "rule"
+  },
+  "doi:10.1002/anie.6230443": {
+    "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《Topology-Gated CRISPR-Cas12a for Real-Time Topoisomerase Activity Monitoring》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：CRISPR-Cas12a activity is intrinsically influenced by the mechanical and topological state of its cognate DNA substrate。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 trans-cleavage、cas12a、cas12、molecular diagnostics、diagnostics 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c02049": {
+    "what": "发表于《Analytical chemistry》的论文《Hairpin-Functionalized Gold Nanoparticles as an Adaptable Platform for Detecting MicroRNA Signatures》围绕生物传感/生物传感器方向开展研究，核心聚焦：Early, accurate, and fast diagnosis is essential to ensure positive health outcomes, through effective treatment interventions and disease control。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 point-of-care、isothermal amplification、lateral flow、microrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c03860": {
+    "what": "发表于《Analytical chemistry》的论文《An Integrated Cu2O-Based Electrochemical Platform for Single-Use Creatinine Analysis in Blood and Urine》围绕生物传感/生物传感器方向开展研究，核心聚焦：Chronic kidney disease (CKD) imposes a significant global health challenge, while conventional creatinine assays remain dependent on centralized laboratory infr。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 point-of-care、microfluidic、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c08081": {
+    "what": "发表于《Analytical chemistry》的论文《Adaptive Growth-Evolved Fern-like Fe-PB/MnOOH Nanozymes for Dual-Mode Detection of Organophosphorus Pesticides》围绕生物分析/生物检测方向开展研究，核心聚焦：Organophosphorus pesticide (OP) residues pose a serious threat to the ecological environment and human health。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 one-pot 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.21203/rs.3.rs-11991477/v1": {
+    "what": "发表于《Research Square》的论文《An Engineered Whole-Cell Biosensor for Droplet Microfluidic Screening of L-Valine-Producing Escherichia coli》围绕生物传感/生物传感器方向开展研究，核心聚焦：Abstract Background L-Valine is an essential branched-chain amino acid widely used in clinical nutrition, infant formulas, and animal feed。",
+    "innovation": "该研究属于预印本成果，重点围绕 biosensor、microfluidic 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.21203/rs.3.rs-11006427/v1": {
+    "what": "发表于《Research Square》的论文《High-Sensitivity Photonic Crystal-Based BiosensingApproaches for Early Detection of Cervical Cancer》围绕生物传感/生物传感器方向开展研究，核心聚焦：Abstract Early detection of cervical cancer is essential for effective treatmentand improved patient outcomes, yet conventional diagnostic methodsoften face lim。",
+    "innovation": "该研究属于预印本成果，重点围绕 biosensor、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }
