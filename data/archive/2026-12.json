@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-28",
-    "updated_at": "2026-12-28 07:11:01",
-    "total_selected": 282,
+    "window_end": "2026-12-29",
+    "updated_at": "2026-12-29 07:31:44",
+    "total_selected": 284,
     "counts": {
       "cell": 30,
       "protein": 41,
       "probe": 75,
-      "cas": 136
+      "cas": 138
     }
   },
   "subgroups": {
@@ -1319,11 +1319,11 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acsnano.6c17482",
-        "pdf_url": "https://doi.org/10.1021/acsnano.6c17482",
+        "pdf_url": "",
         "primary_group": "cell",
         "cross_groups": [],
         "scores": {
@@ -9095,8 +9095,8 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1002/anie.5852472",
         "pdf_url": "",
@@ -11414,6 +11414,65 @@
           "source": "ai"
         },
         "archived_at": "2026-12-06 17:33:31"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c07104",
+        "pmid": "43244910",
+        "doi": "10.1021/acs.analchem.6c07104",
+        "title": "Deep-CAMERA: A Deep Learning-Integrated, CRISPR/Cas12a-Activated Multimodal Biosensor for the Rapid and Accurate Screening of Shewanella across Varying Lighting Conditions and Smartphones",
+        "abstract": "Rapid and reliable detection of specific spoilage organisms (SSOs) is important for evaluating aquatic-product freshness and quality. Here, Deep-CAMERA, a deep learning-integrated, CRISPR/Cas12a-activated multimodal biosensor for the rapid and accurate screening of Shewanella, is developed for on-site detection across varying lighting conditions and smartphones. A custom-designed Shewanella-targeting crRNA enables specific CRISPR/Cas12a recognition, while CRISPR/Cas12a-regulated magnetic separation coupled with CoOOH nanozymes generates complementary colorimetric and photothermal responses. Under optimized conditions, the platform shows desirable linear responses over 102-106 CFU/mL, with detection limits of 78 and 41 CFU/mL, respectively. Recoveries of 92.40%-113.28% are achieved in spiked fish, shrimp, and scallop samples, demonstrating good practical feasibility. For smartphone-based quantification, a multimodal YOLO26n-cls-MLP model incorporates photothermal temperature, illuminance, and device encoding to reduce quantification bias across lighting conditions and smartphones. The model is evaluated using 3240 images acquired with 3 smartphones at 10 illuminance levels ranging from 50 to 50,000 lx. Compared with the image-only model, the full multimodal model reduces the mean absolute error (MAE) from 1.0029 to 0.1553 and increases R2 from 0.5237 to 0.9841. Overall, Deep-CAMERA provides a practical strategy for consistent on-site Shewanella quantification across varying lighting conditions and smartphones.",
+        "authors": [
+          "Jiang Q",
+          "Yang J",
+          "Shen J",
+          "Zhang D",
+          "Duan M",
+          "Li X",
+          "Shen Y",
+          "Hao G"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-28",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c07104",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 61.75
+        },
+        "total_score": 66.75,
+        "matched_keywords": [
+          "cas12a",
+          "cas12",
+          "biosensor",
+          "crrna",
+          "crispr"
+        ],
+        "zh_subtopics": [
+          "Cas功能改造/检测工程",
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程 / 生物传感/生物传感器」方向，命中关键技术/靶点：cas12a、cas12、biosensor、crrna。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Deep-CAMERA: A Deep Learning-Integrated, CRISPR/Cas12a-Activated Multimodal Biosensor for the Rapid and Accurate Screening of Shewanella across Varying Lighting Conditions and Smartphones》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：Rapid and reliable detection of specific spoilage organisms (SSOs) is important for evaluating aquatic-product freshness and quality。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、biosensor、crrna、crispr 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-29 07:31:44"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c05952",
@@ -14922,6 +14981,55 @@
           "source": "ai"
         },
         "archived_at": "2026-12-15 10:18:25"
+      },
+      {
+        "id": "doi:10.21203/rs.3.rs-11519033/v1",
+        "pmid": "",
+        "doi": "10.21203/rs.3.rs-11519033/v1",
+        "title": "Polarization- and incident-angle-insensitive terahertz metamaterial biosensor based on a quadruple-opening circular ring",
+        "abstract": "Abstract A terahertz (THz) metamaterial absorber biosensor based on a quadruple-opening circular ring structure is designed, fabricated and experimentally characterized. The unit cell consists of four identical split rings arranged around a central ring on a lead-glass/analyte/lead-glass sandwich backed by a continuous copper reflection layer. With an outer radius of 33.5 µm, an inner radius of 28.5 µm (ring width of 5 µm) and an opening width of 5 µm, full-wave simulations show a resonance absorption peak at 0.318 THz with a peak absorbance of 99.99%. Surface-current, power-loss and impedance-matching analyses reveal that the near-perfect absorption originates from a magnetic resonance formed by antiparallel currents on the top resonators and the bottom reflection layer. Owing to its fourfold rotational symmetry, the absorber is insensitive to polarization over 0°–90° and maintains an absorbance above 95% for incident angles up to 35° in both TE and TM modes. When the refractive index of the analyte increases from 1.0 to 2.0, the resonance exhibits a linear redshift, yielding a sensitivity of 98.4 GHz/RIU, a Q factor of 77.86 and a figure of merit (FOM) of 10.31. The device was fabricated by magnetron sputtering, photolithography and ion-beam etching (IBE), and terahertz time-domain spectroscopy (THz-TDS) measurements on NaCl solutions of different concentrations show a monotonic redshift of the resonance, confirming its refractive-index sensing capability. The proposed metal–dielectric hybrid metamaterial provides a robust, label-free platform for refractive-index-based biomolecular detection.",
+        "authors": [
+          "Hao B",
+          "Zhang Z",
+          "Cao H"
+        ],
+        "journal": "Research Square",
+        "pub_date": "2026-12-28",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.21203/rs.3.rs-11519033/v1",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 15.75
+        },
+        "total_score": 16.25,
+        "matched_keywords": [
+          "biosensor"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【预印本】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensor。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Research Square》的论文《Polarization- and incident-angle-insensitive terahertz metamaterial biosensor based on a quadruple-opening circular ring》围绕生物传感/生物传感器方向开展研究，核心聚焦：Abstract A terahertz (THz) metamaterial absorber biosensor based on a quadruple-opening circular ring structure is designed, fabricated and experimentally chara。",
+          "innovation": "该研究属于预印本成果，重点围绕 biosensor 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-29 07:31:44"
       },
       {
         "id": "doi:10.21203/rs.3.rs-11006427/v1",

@@ -3,15 +3,15 @@ window.__YAOLAB_PAPERS__ = {
   "meta": {
     "lab": "YAO LAB",
     "title": "YAO LAB 文献情报工作台",
-    "updated_at": "2026-12-28 07:11:01",
-    "window_start": "2026-12-21",
-    "window_end": "2026-12-28",
-    "total_raw": 151,
-    "total_unique": 124,
-    "total_selected": 47,
+    "updated_at": "2026-12-29 07:31:44",
+    "window_start": "2026-12-22",
+    "window_end": "2026-12-29",
+    "total_raw": 120,
+    "total_unique": 100,
+    "total_selected": 43,
     "counts": {
-      "cell": 3,
-      "protein": 4,
+      "cell": 2,
+      "protein": 1,
       "probe": 20,
       "cas": 20
     },
@@ -20,11 +20,11 @@ window.__YAOLAB_PAPERS__ = {
     "source_stats": {
       "pubmed_queries": 12,
       "epmc_preprint_queries": 5,
-      "openalex_queries": 3,
+      "openalex_queries": 0,
       "cas_scholar_hits": 0,
       "openalex_rate_limited": true,
       "errors": [
-        "OpenAlex error (protein): HTTP 429 rate-limited for https://api.openalex.org/works?filter=from_publication_date%3A2026-12-21%2Cto_publication_date%3A202"
+        "OpenAlex error (cell): HTTP 429 rate-limited for https://api.openalex.org/works?filter=from_publication_date%3A2026-12-22%2Cto_publication_date%3A202"
       ]
     }
   },
@@ -174,59 +174,6 @@ window.__YAOLAB_PAPERS__ = {
   "papers": {
     "cell": [
       {
-        "id": "doi:10.1021/acs.nanolett.6c04783",
-        "pmid": "43222091",
-        "doi": "10.1021/acs.nanolett.6c04783",
-        "title": "Mechanical Control of Long-Range Separation and Molecular Function with a DNA Origami Jack",
-        "abstract": "The spatial separation between biomolecules strongly influences intermolecular interactions and function. Synthetic nanoscale systems that control both distance and force would provide a powerful means to manipulate these interactions. Here, we introduce a hierarchically assembled DNA origami Jack mechanism that reversibly controls attachment-site separation between a nominal 15 and 350 nm. Two independently functionalizable half-Jacks assemble into a four-arm mechanism that switches between three conformations using DNA hybridization and strand displacement. We probed the Jack's mechanical output using DNA tethers and achieved transmitted tension from 13 pN to at least 23 pN depending on the number of engineered overhangs. We used the Jack to reversibly regulate split luciferase activity and control separation between specifically coupled giant unilamellar vesicles. These results establish a programmable DNA origami actuator that combines long-range reversible spatial control, tunable pN-scale mechanical output, and functional control of interactions between independently functionalized molecules and membranes.",
-        "authors": [
-          "Houston JT",
-          "Sihorwala AZ",
-          "Mohammadi-Zerankeshi M",
-          "Wang SJ",
-          "Belardi B",
-          "Marras AE"
-        ],
-        "journal": "Nano letters",
-        "pub_date": "2026-12-21",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.nanolett.6c04783",
-        "pdf_url": "",
-        "primary_group": "cell",
-        "cross_groups": [],
-        "scores": {
-          "cell": 23.0,
-          "protein": 3.0,
-          "probe": 0.0,
-          "cas": 0.0
-        },
-        "total_score": 28.0,
-        "matched_keywords": [
-          "strand displacement",
-          "dna origami"
-        ],
-        "zh_subtopics": [
-          "适配体门控/DNA逻辑电路",
-          "DNA纳米支架/膜受体调控"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合细胞组「适配体门控/DNA逻辑电路 / DNA纳米支架/膜受体调控」方向，命中关键技术/靶点：strand displacement、dna origami。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "为同时精确调控生物分子间长程距离与力学输出，组装由两个半千斤顶构成的四臂DNA折纸千斤顶（Jack）。借DNA杂交与链置换在三种构象间可逆切换，将连接位点间距在标称15–350 nm间可逆调节；DNA系绳测得传递张力达13 pN至≥23 pN，并成功可逆调控分裂萤光素酶活性及巨型单层囊泡（GUV）间距。",
-          "innovation": "传统DNA纳米器件难以兼顾百纳米级可逆位移与十皮牛级力学输出。该分层组装四臂折纸机构通过改变悬臂链数量即可调谐pN级张力，实现分子间距、力学载荷与膜间相互作用的统一动态编程。",
-          "help": "高度契合细胞组（王洪辉）DNA纳米支架与力学传感方向。可借鉴其多构象可逆切换与悬臂数调谐张力的力学设计，构建用于调控膜受体簇集间距、机械敏感通道或免疫突触相互作用的可编程DNA折纸支架。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.1021/acsnano.6c17482",
         "pmid": "43235561",
         "doi": "10.1021/acsnano.6c17482",
@@ -242,11 +189,11 @@ window.__YAOLAB_PAPERS__ = {
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acsnano.6c17482",
-        "pdf_url": "https://doi.org/10.1021/acsnano.6c17482",
+        "pdf_url": "",
         "primary_group": "cell",
         "cross_groups": [],
         "scores": {
@@ -383,163 +330,6 @@ window.__YAOLAB_PAPERS__ = {
           "innovation": "修正了单纯依赖单体热力学平衡进行结构域交换组装的经典认知，揭示翻译期共翻译动力学与双核糖体协同可开辟全新折叠-组装通路，拓宽了蛋白质复合物的可达拓扑空间。",
           "help": "契合蛋白组（黄燕）蛋白自组装与表达纯化方向。在异源表达结构交错、易聚沉或需精确寡聚化的设计蛋白/人工酶时，除优化序列稳态外，还可考虑调节翻译速率、共翻译配对表达或分子伴侣协同策略，提升正确组装与可溶得率。",
           "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1021/jacs.6c04842",
-        "pmid": "43222641",
-        "doi": "10.1021/jacs.6c04842",
-        "title": "Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA",
-        "abstract": "Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.",
-        "authors": [
-          "Mishra P",
-          "Chazin-Gray A",
-          "Lamon G",
-          "Tao K",
-          "Kim D",
-          "Baker D",
-          "Traaseth NJ"
-        ],
-        "journal": "Journal of the American Chemical Society",
-        "pub_date": "2026-12-21",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/jacs.6c04842",
-        "pdf_url": "",
-        "primary_group": "protein",
-        "cross_groups": [
-          "cas"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 4.5,
-          "probe": 0.0,
-          "cas": 4.5
-        },
-        "total_score": 14.5,
-        "matched_keywords": [
-          "protein design"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合"
-        ],
-        "zh_reason": "【CNS / JACS / Angew】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：protein design；同时交叉关联Cas 组。",
-        "journal_tier": "S",
-        "journal_priority": 4,
-        "journal_tier_label": "CNS / JACS / Angew",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对金黄色葡萄球菌多重耐药外排泵NorA缺乏抑制剂，结合计算蛋白设计与大肠杆菌共表达生长筛选，从86条微型蛋白库中获得先导抑制剂I-23（约7–8 kDa）。冷冻电镜结构证实I-23呈铁氧还蛋白样折叠，其β-发卡插入底物结合口袋且Arg邻近阴离子斑块，将NorA稳定于外向开放态；但其在金葡菌中尚未展现佐剂抑菌活性。",
-          "innovation": "首次以计算从头设计的微型蛋白作为细菌外排泵变构/口袋锁定抑制剂，并以高分辨cryo-EM揭示其多点界面阻断构象循环机制，同时明确指出现实瓶颈在于7–8 kDa微型蛋白穿透革兰氏阳性菌肽聚糖壁的能力。",
-          "help": "契合蛋白组（黄燕）AI蛋白从头设计与表达纯化方向。其“小型聚焦文库（86个）+大肠杆菌胞内共表达高通量筛选+冷冻电镜解析”闭环效率极高，可借鉴至膜蛋白或功能靶点微型结合蛋白的设计筛选，同时提醒关注跨膜/穿壁递送限制。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.1021/acs.nanolett.6c04434",
-        "pmid": "43222422",
-        "doi": "10.1021/acs.nanolett.6c04434",
-        "title": "Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling",
-        "abstract": "Protein-protein interactions within the immunological synapse govern T-cell activation, providing targets for therapeutic modulation. De novo protein design offers smaller, stable, readily produced alternatives to traditional antibodies in terms of receptor binding. However, whether these rigid, compact proteins can also substitute for recognition typically mediated by flexible protein loops remains unclear. Here, we combine deep learning with rational interface design to generate protein binders with tunable affinities targeting CD28 and LFA-1, key immunological synapse components. The resulting binders engage their cognate receptors and for the CD28 binder, activate them. A CD28 binder exhibited affinity comparable to natural CD28 ligands and induced activation in a reporter-cell assay, while LFA-1 binders engaged the native ICAM-1-binding interface without the Mg2+ required in the natural LFA-1-ICAM-1 interaction. Together, these results show that de novo helical binders can recapitulate functional immune-receptor recognition and provide a rapid, cost-effective alternative to conventional antibody development.",
-        "authors": [
-          "Hutchings S",
-          "Stepien P",
-          "Bradford TS",
-          "Liston JD",
-          "Pal R",
-          "Bromley EHC",
-          "Heddle JG"
-        ],
-        "journal": "Nano letters",
-        "pub_date": "2026-12-21",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acs.nanolett.6c04434",
-        "pdf_url": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c04434/69576579/acs.nanolett.6c04434.pdf",
-        "primary_group": "protein",
-        "cross_groups": [
-          "cas"
-        ],
-        "scores": {
-          "cell": 0.0,
-          "protein": 32.5,
-          "probe": 0.0,
-          "cas": 20.25
-        },
-        "total_score": 37.5,
-        "matched_keywords": [
-          "de novo protein",
-          "protein design",
-          "binder"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：de novo protein、protein design、binder；同时交叉关联Cas 组。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "探索刚性紧凑的从头设计蛋白能否模拟柔性环介导的免疫突触识别。结合深度学习与理性界面设计，针对CD28与LFA-1构建亲和力可调的螺旋结合蛋白。报告细胞实验证实CD28结合蛋白亲和力与天然配体相当并能诱导激活；LFA-1结合蛋白可直接占据天然ICAM-1结合界面，且无需天然互作所依赖的Mg2+。",
-          "innovation": "突破从头螺旋束难以替代天然柔性环结合免疫受体的顾虑，在实现高亲和力与功能性激动的同时，赋予LFA-1结合蛋白不依赖二价金属离子（Mg2+）的独特识别特性，显著简化抗体替代物开发。",
-          "help": "直接助力蛋白组（黄燕）AI蛋白从头设计/配体结合方向，也为与细胞组跨组合作提供范本。其将深度学习与理性界面微调结合以获得可调亲和力、非金属依赖且具备信号激动活性的小型螺旋蛋白策略，可直接拓展至金属/受体靶向设计。",
-          "source": "ai"
-        }
-      },
-      {
-        "id": "doi:10.48550/arxiv.2612.38435",
-        "pmid": "",
-        "doi": "10.48550/arxiv.2612.38435",
-        "title": "Post-hoc detection of AI-generated proteins from sequence alone",
-        "abstract": "Artificial intelligence tools for de novo protein design are revolutionizing biology. As generation of proteins with diverse functions continues to advance, dual-use concerns of this technology for bypassing biosecurity screening become increasingly relevant. These concerns motivate methods for assessing the provenance of protein sequences. Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools. Therefore, we present ALIBI, a post-hoc screening ensemble model which detects AI-generated proteins from sequence alone. ALIBI exhibits cross-model generalization. Trained against a set of ProteinMPNN, ESM-IF, ProtGPT2 and EvoDiff sequences, it flags 98.8% and 97.5% of held-out ProteinMPNN and ESM-IF designs respectively at a 1% False Positive Rate (FPR), and 90.5% and 76.0% at a 0.1% FPR. We achieve AUROC > 0.998 across all model families except EvoDiff (0.959 and 0.968). ALIBI then generalizes without further training to other MPNN-family models (100% of SolubleMPNN designs, 100% of LigandMPNN designs), de novo backbone generation (100% of ProteinMPNN-redesigned RFdiffusion3 backbones and 98.2% of RFdiffusion3's default sequences) and to Frame2seq (96.5% of designs). At a 0.1% FPR, ALIBI flags 95% of post-2022 PDB proteins marked as designed without annotated design method (63 of 66) and none of 225 natural controls. Candidate sequences that evade ALIBI are less designable: 23.5% of unflagged candidates on de novo backbones keep the designed fold, against 66.4% of flagged ones. We anticipate that post-hoc detection will become an increasingly important complement to existing biosecurity screening methods.",
-        "authors": [
-          "Jonathan R. Ouyang"
-        ],
-        "journal": "arXiv",
-        "pub_date": "2026-12-23",
-        "pub_types": [],
-        "oa_type": "preprint",
-        "source": "OpenAlex",
-        "is_preprint": true,
-        "url": "https://doi.org/10.48550/arxiv.2612.38435",
-        "pdf_url": "https://arxiv.org/pdf/2612.38435",
-        "primary_group": "protein",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 19.0,
-          "probe": 0.0,
-          "cas": 9.0
-        },
-        "total_score": 19.5,
-        "matched_keywords": [
-          "de novo protein",
-          "protein design",
-          "rfdiffusion",
-          "proteinmpnn"
-        ],
-        "zh_subtopics": [
-          "AI从头设计/配体结合"
-        ],
-        "zh_reason": "【预印本】契合蛋白组「AI从头设计/配体结合」方向，命中关键技术/靶点：de novo protein、protein design、rfdiffusion、proteinmpnn。",
-        "journal_tier": "preprint",
-        "journal_priority": 2,
-        "journal_tier_label": "预印本",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "发表于《arXiv》的论文《Post-hoc detection of AI-generated proteins from sequence alone》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Artificial intelligence tools for de novo protein design are revolutionizing biology。",
-          "innovation": "该研究属于预印本成果，重点围绕 de novo protein、protein design、rfdiffusion、proteinmpnn 等关键技术或靶点进行设计、机理探索或性能验证。",
-          "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
-          "source": "rule"
         }
       }
     ],
@@ -1790,8 +1580,8 @@ window.__YAOLAB_PAPERS__ = {
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "article",
-        "source": "PubMed+OpenAlex",
+        "oa_type": "",
+        "source": "PubMed",
         "is_preprint": false,
         "url": "https://doi.org/10.1002/anie.5852472",
         "pdf_url": "",
@@ -2093,6 +1883,64 @@ window.__YAOLAB_PAPERS__ = {
         "zh_summary": {
           "what": "发表于《Analytical chemistry》的论文《A Self-Referenced Differential Logic Circuit Coupled with Temporally Decoupled Photoactivated CRISPR/Cas12a for One-Pot Analysis of Heterogeneous Biomarker Signals》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：The integration of isothermal amplification with CRISPR-based detection has emerged as a powerful strategy for ultrasensitive nucleic acid diagnostics。",
           "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、one-pot、crrna、isothermal amplification 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+          "source": "rule"
+        }
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c07104",
+        "pmid": "43244910",
+        "doi": "10.1021/acs.analchem.6c07104",
+        "title": "Deep-CAMERA: A Deep Learning-Integrated, CRISPR/Cas12a-Activated Multimodal Biosensor for the Rapid and Accurate Screening of Shewanella across Varying Lighting Conditions and Smartphones",
+        "abstract": "Rapid and reliable detection of specific spoilage organisms (SSOs) is important for evaluating aquatic-product freshness and quality. Here, Deep-CAMERA, a deep learning-integrated, CRISPR/Cas12a-activated multimodal biosensor for the rapid and accurate screening of Shewanella, is developed for on-site detection across varying lighting conditions and smartphones. A custom-designed Shewanella-targeting crRNA enables specific CRISPR/Cas12a recognition, while CRISPR/Cas12a-regulated magnetic separation coupled with CoOOH nanozymes generates complementary colorimetric and photothermal responses. Under optimized conditions, the platform shows desirable linear responses over 102-106 CFU/mL, with detection limits of 78 and 41 CFU/mL, respectively. Recoveries of 92.40%-113.28% are achieved in spiked fish, shrimp, and scallop samples, demonstrating good practical feasibility. For smartphone-based quantification, a multimodal YOLO26n-cls-MLP model incorporates photothermal temperature, illuminance, and device encoding to reduce quantification bias across lighting conditions and smartphones. The model is evaluated using 3240 images acquired with 3 smartphones at 10 illuminance levels ranging from 50 to 50,000 lx. Compared with the image-only model, the full multimodal model reduces the mean absolute error (MAE) from 1.0029 to 0.1553 and increases R2 from 0.5237 to 0.9841. Overall, Deep-CAMERA provides a practical strategy for consistent on-site Shewanella quantification across varying lighting conditions and smartphones.",
+        "authors": [
+          "Jiang Q",
+          "Yang J",
+          "Shen J",
+          "Zhang D",
+          "Duan M",
+          "Li X",
+          "Shen Y",
+          "Hao G"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-28",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c07104",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 0.0,
+          "cas": 61.75
+        },
+        "total_score": 66.75,
+        "matched_keywords": [
+          "cas12a",
+          "cas12",
+          "biosensor",
+          "crrna",
+          "crispr"
+        ],
+        "zh_subtopics": [
+          "Cas功能改造/检测工程",
+          "生物传感/生物传感器"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「Cas功能改造/检测工程 / 生物传感/生物传感器」方向，命中关键技术/靶点：cas12a、cas12、biosensor、crrna。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Deep-CAMERA: A Deep Learning-Integrated, CRISPR/Cas12a-Activated Multimodal Biosensor for the Rapid and Accurate Screening of Shewanella across Varying Lighting Conditions and Smartphones》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：Rapid and reliable detection of specific spoilage organisms (SSOs) is important for evaluating aquatic-product freshness and quality。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、biosensor、crrna、crispr 等关键技术或靶点进行设计、机理探索或性能验证。",
           "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
           "source": "rule"
         }
@@ -2543,60 +2391,6 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.1021/acsnano.6c15377",
-        "pmid": "43219247",
-        "doi": "10.1021/acsnano.6c15377",
-        "title": "Bidirectional Hydrogen Bond-Anchored Molecular Mirror for Early Screening and Staging of Renal Cancer",
-        "abstract": "Respiratory biomarkers provide abundant physiological and pathological information for early disease screening. Breathing behavior offers a continuous and sustainable energy source to power the detection of exhaled biomarkers. Nevertheless, existing active exhaled biomarker sensors (EBS) still exhibit significant deficiencies in the low coupling efficiency between target molecule perception and signal transduction. Herein, we developed a bidirectional hydrogen bond-anchored molecular mirror (BHAM) textile for autonomously detecting exhaled ammonia levels and respiratory dynamics. The polydopamine (PDA)-amino-based hydrogen bonds inwardly lock and stabilize the all-trans conformation of the polyvinylidene fluoride (PVDF) transducer core, while the PDA-hydroxyl-based hydrogen bonds outwardly facilitate π-π conjugation of the polyaniline (PANI) sensing shell. The construction of BHAM allows delocalized π-electrons of PANI to in situ shield the aligned dipole moment (-CH2-CF2-) within PVDF, simultaneously promoting the gas receptor function (123%), piezoelectric transducing ability (170%), and active gas-sensing responsivity (2300%). Integrated with a machine learning model, the system discriminates subjects with a renal mass from healthy volunteers under leave-one-subject-out validation, while malignant-versus-benign discrimination and tumor-stage classification were not supported at the present sample size. This work establishes a paradigm for the rational design and molecular engineering of multifunctional bioelectronics in point-of-care diagnostics.",
-        "authors": [
-          "Li W",
-          "Liu B",
-          "Yang S",
-          "Liu Y",
-          "Chen X",
-          "Zeng H",
-          "Mo R",
-          "Zhou Q"
-        ],
-        "journal": "ACS nano",
-        "pub_date": "2026-12-21",
-        "pub_types": [
-          "journal article"
-        ],
-        "oa_type": "",
-        "source": "PubMed",
-        "is_preprint": false,
-        "url": "https://doi.org/10.1021/acsnano.6c15377",
-        "pdf_url": "",
-        "primary_group": "cas",
-        "cross_groups": [],
-        "scores": {
-          "cell": 0.0,
-          "protein": 0.0,
-          "probe": 0.0,
-          "cas": 6.0
-        },
-        "total_score": 11.0,
-        "matched_keywords": [
-          "point-of-care",
-          "diagnostics"
-        ],
-        "zh_subtopics": [
-          "生物传感/生物传感器"
-        ],
-        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：point-of-care、diagnostics。",
-        "journal_tier": "A",
-        "journal_priority": 3,
-        "journal_tier_label": "ACS / 高分子 / 权威",
-        "rna_probe_focus": false,
-        "zh_summary": {
-          "what": "针对主动式呼出气生物标志物传感器中分子感知与信号换能耦合效率低的问题，作者构建双向氢键锚定分子镜（BHAM）织物用于自主监测呼出氨气与呼吸动力学。聚多巴胺（PDA）氨基氢键向内锁定PVDF全反式构象，羟基氢键向外促进聚苯胺（PANI）π-π共轭；PANI离域π电子原位屏蔽PVDF偶极，使气体受体功能提升123%、压电换能提升170%、主动传感响应提升2300%。结合机器学习在留一法交叉验证下区分肾肿物患者与健康人（现有样本量不支持良恶性与分期区分）。",
-          "innovation": "通过双向氢键分子界面工程同步稳固压电核心构象与导电传感壳层共轭，并利用π电子原位屏蔽效应高效打通化学吸附与压电能量转换的耦合通道，实现呼吸自供电的高响应度气敏传感。",
-          "help": "面向Cas组（雷春阳）生物传感与POCT器件方向，BHAM“界面氢键锚定+自供电换能”的理性分子设计理念及机器学习辅助临床队列评估规范（明确样本量边界），可启发课题组在可穿戴/无创呼吸诊断接口和微弱生物信号放大上的跨学科探索。",
-          "source": "ai"
-        }
-      },
-      {
         "id": "doi:10.1021/acs.analchem.6c08081",
         "pmid": "43243652",
         "doi": "10.1021/acs.analchem.6c08081",
@@ -2707,27 +2501,25 @@ window.__YAOLAB_PAPERS__ = {
         }
       },
       {
-        "id": "doi:10.21203/rs.3.rs-11006427/v1",
+        "id": "doi:10.21203/rs.3.rs-11519033/v1",
         "pmid": "",
-        "doi": "10.21203/rs.3.rs-11006427/v1",
-        "title": "High-Sensitivity Photonic Crystal-Based BiosensingApproaches for Early Detection of Cervical Cancer",
-        "abstract": "Abstract Early detection of cervical cancer is essential for effective treatmentand improved patient outcomes, yet conventional diagnostic methodsoften face limitations in sensitivity and cost. To address this challenge, wepropose a novel two-dimensional photonic crystal (PhC) biosensor that hasa hexagonal ring resonator linked to two straight waveguides made of linedefects. The device operates by analyzing light variations that occur due tothe interaction between an analyte and the sensing element, enabling the detectionof refractive index differences between healthy and malignant cervicalcells. The plane wave expansion (PWE) method is used to obtain the structure’sphotonic band diagram, and the finite-difference time-domain (FDTD)method is used to look at how well it transmits. Simulation results reveal asignificant distinction between normal and cancerous cells, with the biosensorachieving a high quality factor of 26,180 and a sensitivity ranging from 119.16to 130 nm/RIU. The compact and cost-effective design demonstrates enhancedsensitivity and strong potential for early-stage cancer diagnosis, contributingto the advancement of reliable and efficient biomedical diagnostic technologies.",
+        "doi": "10.21203/rs.3.rs-11519033/v1",
+        "title": "Polarization- and incident-angle-insensitive terahertz metamaterial biosensor based on a quadruple-opening circular ring",
+        "abstract": "Abstract A terahertz (THz) metamaterial absorber biosensor based on a quadruple-opening circular ring structure is designed, fabricated and experimentally characterized. The unit cell consists of four identical split rings arranged around a central ring on a lead-glass/analyte/lead-glass sandwich backed by a continuous copper reflection layer. With an outer radius of 33.5 µm, an inner radius of 28.5 µm (ring width of 5 µm) and an opening width of 5 µm, full-wave simulations show a resonance absorption peak at 0.318 THz with a peak absorbance of 99.99%. Surface-current, power-loss and impedance-matching analyses reveal that the near-perfect absorption originates from a magnetic resonance formed by antiparallel currents on the top resonators and the bottom reflection layer. Owing to its fourfold rotational symmetry, the absorber is insensitive to polarization over 0°–90° and maintains an absorbance above 95% for incident angles up to 35° in both TE and TM modes. When the refractive index of the analyte increases from 1.0 to 2.0, the resonance exhibits a linear redshift, yielding a sensitivity of 98.4 GHz/RIU, a Q factor of 77.86 and a figure of merit (FOM) of 10.31. The device was fabricated by magnetron sputtering, photolithography and ion-beam etching (IBE), and terahertz time-domain spectroscopy (THz-TDS) measurements on NaCl solutions of different concentrations show a monotonic redshift of the resonance, confirming its refractive-index sensing capability. The proposed metal–dielectric hybrid metamaterial provides a robust, label-free platform for refractive-index-based biomolecular detection.",
         "authors": [
-          "S MSB",
-          "Kolli VR",
-          "B SKK",
-          "N S",
-          "Desai U"
+          "Hao B",
+          "Zhang Z",
+          "Cao H"
         ],
         "journal": "Research Square",
-        "pub_date": "2026-12-24",
+        "pub_date": "2026-12-28",
         "pub_types": [
           "preprint"
         ],
         "oa_type": "preprint",
         "source": "EuropePMC(预印本)",
         "is_preprint": true,
-        "url": "https://doi.org/10.21203/rs.3.rs-11006427/v1",
+        "url": "https://doi.org/10.21203/rs.3.rs-11519033/v1",
         "pdf_url": "",
         "primary_group": "cas",
         "cross_groups": [],
@@ -2739,20 +2531,19 @@ window.__YAOLAB_PAPERS__ = {
         },
         "total_score": 16.25,
         "matched_keywords": [
-          "biosensor",
-          "biosensing"
+          "biosensor"
         ],
         "zh_subtopics": [
           "生物传感/生物传感器"
         ],
-        "zh_reason": "【预印本】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensor、biosensing。",
+        "zh_reason": "【预印本】契合Cas 组「生物传感/生物传感器」方向，命中关键技术/靶点：biosensor。",
         "journal_tier": "preprint",
         "journal_priority": 2,
         "journal_tier_label": "预印本",
         "rna_probe_focus": false,
         "zh_summary": {
-          "what": "发表于《Research Square》的论文《High-Sensitivity Photonic Crystal-Based BiosensingApproaches for Early Detection of Cervical Cancer》围绕生物传感/生物传感器方向开展研究，核心聚焦：Abstract Early detection of cervical cancer is essential for effective treatmentand improved patient outcomes, yet conventional diagnostic methodsoften face lim。",
-          "innovation": "该研究属于预印本成果，重点围绕 biosensor、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "what": "发表于《Research Square》的论文《Polarization- and incident-angle-insensitive terahertz metamaterial biosensor based on a quadruple-opening circular ring》围绕生物传感/生物传感器方向开展研究，核心聚焦：Abstract A terahertz (THz) metamaterial absorber biosensor based on a quadruple-opening circular ring structure is designed, fabricated and experimentally chara。",
+          "innovation": "该研究属于预印本成果，重点围绕 biosensor 等关键技术或靶点进行设计、机理探索或性能验证。",
           "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
           "source": "rule"
         }
@@ -2761,21 +2552,21 @@ window.__YAOLAB_PAPERS__ = {
   }
 };
 window.__YAOLAB_ARCHIVE_INDEX__ = {
-  "updated_at": "2026-12-28 07:11:01",
-  "total_archived": 282,
+  "updated_at": "2026-12-29 07:31:44",
+  "total_archived": 284,
   "months": [
     {
       "month": "2026-12",
       "label": "2026年12月 归档",
       "file": "data/archive/2026-12.json",
-      "total": 282,
+      "total": 284,
       "counts": {
         "cell": 30,
         "protein": 41,
         "probe": 75,
-        "cas": 136
+        "cas": 138
       },
-      "updated_at": "2026-12-28 07:11:01"
+      "updated_at": "2026-12-29 07:31:44"
     }
   ]
 };
