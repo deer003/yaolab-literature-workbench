@@ -2248,5 +2248,35 @@
     "innovation": "该研究属于预印本成果，重点围绕 biosensor 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
     "source": "rule"
+  },
+  "doi:10.1021/acsnano.6c18276": {
+    "what": "发表于《ACS nano》的论文《Enhanced Time-Gated Luminescence Detection and Imaging via Lanthanide Complexes and Super-Antenna Energy Transfer within Nanoparticles》围绕稀土/铀酰金属结合蛋白方向开展研究，核心聚焦：The need to optimize photoluminescence (PL) signal-to-background ratios for demanding applications in bioanalysis and imaging has led to an ever-growing toolbox。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 lanthanide 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "对蛋白组聚焦的 Lanmodulin、稀土元素选择性分离及海水提铀结合蛋白改造具有直接的机制参考与性能对标价值。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.11.20.767322": {
+    "what": "发表于《bioRxiv》的论文《Purification and structural characterisation of mRNA monomers, dimers, and multimers using atomic force microscopy》围绕蛋白组核心相关方向开展研究，核心聚焦：mRNA has emerged as an important new class of medicines, offering new opportunities as vaccines and therapeutics。",
+    "innovation": "该研究属于预印本成果，重点围绕 purification 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1002/anie.4153690": {
+    "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《RNA-Actuated Protein Degradation by CRISPR‒Cas7-11 for Programming Sensing and Regulatory Protein Circuits》围绕探针组核心相关方向开展研究，核心聚焦：RNA-actuating circuits that can transform RNA transcripts into programmable cellular functions would enable cell-specific imaging and therapeutic intervention。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 rna imaging 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c04902": {
+    "what": "发表于《Analytical chemistry》的论文《RNA Imaging and Spatial Distribution Analysis by Expansion Microscopy Using an All-in-One Switchable FISH Platform》围绕荧光RNA结构改造方向开展研究，核心聚焦：Expansion microscopy (ExM) enables spatially resolved RNA imaging using conventional fluorescence microscopes by physically expanding biological specimens。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 rna imaging、fluorescence switching 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接为探针组提供荧光 RNA（FLAPs）与 RNA 折纸（RNA origami）晶体/电镜结构解析、生色团氢键工程、修饰核苷（m1Ψ / 2'-F）适配、分体/二聚化与血清稳定纳米器件的设计范式。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06213": {
+    "what": "发表于《Analytical chemistry》的论文《Bipolar Electrodes Coupled with Electrochemiluminescence and Electrofluorochromism as Electrochemical-to-Optical Transducers for Bioanalysis and Imaging》围绕生物传感/生物传感器方向开展研究（当前公开数据库暂未返回完整英文摘要）。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 bioanalysis、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }

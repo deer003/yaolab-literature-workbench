@@ -4,14 +4,14 @@
     "title": "YAO LAB · 2026年12月 归档",
     "archive_month": "2026-12",
     "window_start": "2026-11-29",
-    "window_end": "2026-12-29",
-    "updated_at": "2026-12-29 07:31:44",
-    "total_selected": 284,
+    "window_end": "2026-12-30",
+    "updated_at": "2026-12-30 06:58:28",
+    "total_selected": 289,
     "counts": {
       "cell": 30,
-      "protein": 41,
-      "probe": 75,
-      "cas": 138
+      "protein": 43,
+      "probe": 77,
+      "cas": 139
     }
   },
   "subgroups": {
@@ -1319,11 +1319,11 @@
         "pub_types": [
           "journal article"
         ],
-        "oa_type": "",
-        "source": "PubMed",
+        "oa_type": "article",
+        "source": "PubMed+OpenAlex",
         "is_preprint": false,
         "url": "https://doi.org/10.1021/acsnano.6c17482",
-        "pdf_url": "",
+        "pdf_url": "https://pubs.acs.org/ancac3/article-pdf/doi/10.1021/acsnano.6c17482/69612884/acsnano.6c17482.pdf",
         "primary_group": "cell",
         "cross_groups": [],
         "scores": {
@@ -2399,6 +2399,61 @@
           "source": "ai"
         },
         "archived_at": "2026-12-14 15:08:15"
+      },
+      {
+        "id": "doi:10.1021/acsnano.6c18276",
+        "pmid": "43251467",
+        "doi": "10.1021/acsnano.6c18276",
+        "title": "Enhanced Time-Gated Luminescence Detection and Imaging via Lanthanide Complexes and Super-Antenna Energy Transfer within Nanoparticles",
+        "abstract": "The need to optimize photoluminescence (PL) signal-to-background ratios for demanding applications in bioanalysis and imaging has led to an ever-growing toolbox of light-emitting materials with diverse strengths and weaknesses. Although the long PL lifetimes of luminescent lanthanide complexes (LLCs) support time-gated measurements that reduce background to negligible levels, the low intrinsic brightness of LLCs presents challenges with signal magnitude. Here, we drew inspiration from the \"antenna\" ligand concept that underpins LLCs to enhance the signals achievable in time-gated PL detection and imaging. A fluorescent carbazole-based polymer and polystyrene-linked LLCs were coincorporated into nanoparticles (NPs), wherein photoexcited N-phenylcarbazole units transferred energy to LLCs. The fluorescent NP thus provided a multitude of primary antennae for light absorption in this \"super-antenna\" system, with the ligands of LLCs as secondary embedded antennae. The result was a far larger net absorption coefficient than otherwise possible. Using plate readers, smartphones, and microscopes as platforms for time-gated detection, superantenna NPs with terbium(III) and europium(III) complexes offered two colors of PL emission and outperformed both molecular and NP formats of conventional single-antenna systems. The comparisons were made across immunoassays, enzyme activity assays, and cellular and tissue immunolabeling with autofluorescent biological sample matrices. Improvements in detection limits and signal-to-background ratios were up to many orders of magnitude, depending on the application and sample matrix. The superantenna concept dramatically raises the performance ceiling for LLCs and renders these materials a far more competitive tool for bioanalysis and imaging.",
+        "authors": [
+          "Wang Y",
+          "Hanstock S",
+          "Cui P",
+          "Primrose WL",
+          "Kamal S",
+          "Hudson ZM",
+          "Lange D",
+          "Algar WR"
+        ],
+        "journal": "ACS nano",
+        "pub_date": "2026-12-29",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acsnano.6c18276",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 10.0,
+          "probe": -4.0,
+          "cas": 0.5
+        },
+        "total_score": 15.0,
+        "matched_keywords": [
+          "lanthanide"
+        ],
+        "zh_subtopics": [
+          "稀土/铀酰金属结合蛋白",
+          "从头酶与功能蛋白"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合蛋白组「稀土/铀酰金属结合蛋白 / 从头酶与功能蛋白」方向，命中关键技术/靶点：lanthanide。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《ACS nano》的论文《Enhanced Time-Gated Luminescence Detection and Imaging via Lanthanide Complexes and Super-Antenna Energy Transfer within Nanoparticles》围绕稀土/铀酰金属结合蛋白方向开展研究，核心聚焦：The need to optimize photoluminescence (PL) signal-to-background ratios for demanding applications in bioanalysis and imaging has led to an ever-growing toolbox。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 lanthanide 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "对蛋白组聚焦的 Lanmodulin、稀土元素选择性分离及海水提铀结合蛋白改造具有直接的机制参考与性能对标价值。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-30 06:58:28"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c06938",
@@ -4015,6 +4070,60 @@
           "source": "ai"
         },
         "archived_at": "2026-12-06 17:33:31"
+      },
+      {
+        "id": "doi:10.64898/2026.11.20.767322",
+        "pmid": "",
+        "doi": "10.64898/2026.11.20.767322",
+        "title": "Purification and structural characterisation of mRNA monomers, dimers, and multimers using atomic force microscopy",
+        "abstract": "mRNA has emerged as an important new class of medicines, offering new opportunities as vaccines and therapeutics. mRNA molecules are large, highly polar and fold into complex, higher-order structures, resulting in heterogeneity. Multimerisation (aggregation) is a critical quality attribute of mRNA and may affect translational efficiency or lipid nanoparticle formulation. However, mRNA multimerisation remains poorly studied, as robust analytical methods are required for characterisation and structurally distinct populations are difficult to isolate for downstream analysis. We have developed and utilised preparative-scale, non-denaturing ion-pair reversed-phase HPLC to purify distinct mRNA monomer, dimer and multimer populations. Downstream desalting using tangential flow filtration ensured no significant perturbation of purified mRNA populations. Further characterisation of the mRNA higher-order structures was performed using Atomic Force Microscopy and subsequent automated structural analysis. mRNA dimers/multimers formed structured higher-order assemblies rather than end-to-end elongations, with mRNAs maintaining a distinct shape, even during multimerisation. Purifying distinct mRNA monomer, dimer and multimer populations establishes a platform for detailed structural, biochemical and biophysical analysis of higher-order mRNA structures. These methodologies provide insight into complex mRNA secondary, tertiary and quaternary structures. Integrating these approaches with design strategies to enhance mRNA stability and protein expression will accelerate the development of next-generation mRNA therapeutics.",
+        "authors": [
+          "Webb ALJ",
+          "Read H",
+          "Minshull T",
+          "Welbourne EN",
+          "Bora P",
+          "Brewster L",
+          "Pohare M",
+          "Catley TE"
+        ],
+        "journal": "bioRxiv",
+        "pub_date": "2026-11-22",
+        "pub_types": [
+          "preprint"
+        ],
+        "oa_type": "preprint",
+        "source": "EuropePMC(预印本)",
+        "is_preprint": true,
+        "url": "https://doi.org/10.64898/2026.11.20.767322",
+        "pdf_url": "",
+        "primary_group": "protein",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 4.5,
+          "probe": 0.0,
+          "cas": 0.0
+        },
+        "total_score": 5.0,
+        "matched_keywords": [
+          "purification"
+        ],
+        "zh_subtopics": [
+          "蛋白组核心相关"
+        ],
+        "zh_reason": "【预印本】契合蛋白组「蛋白组核心相关」方向，命中关键技术/靶点：purification。",
+        "journal_tier": "preprint",
+        "journal_priority": 2,
+        "journal_tier_label": "预印本",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《bioRxiv》的论文《Purification and structural characterisation of mRNA monomers, dimers, and multimers using atomic force microscopy》围绕蛋白组核心相关方向开展研究，核心聚焦：mRNA has emerged as an important new class of medicines, offering new opportunities as vaccines and therapeutics。",
+          "innovation": "该研究属于预印本成果，重点围绕 purification 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-30 06:58:28"
       }
     ],
     "probe": [
@@ -5716,6 +5825,58 @@
         "archived_at": "2026-12-24 06:33:33"
       },
       {
+        "id": "doi:10.1002/anie.4153690",
+        "pmid": "43243525",
+        "doi": "10.1002/anie.4153690",
+        "title": "RNA-Actuated Protein Degradation by CRISPR‒Cas7-11 for Programming Sensing and Regulatory Protein Circuits",
+        "abstract": "RNA-actuating circuits that can transform RNA transcripts into programmable cellular functions would enable cell-specific imaging and therapeutic intervention. Here we unveil an RNA-actuated protein degradation (RAPID) mechanism in the CRISPR‒Cas7-11 system, which can function as composable components for programming RNA sensing and regulatory protein circuits. We show that RNA-activated CRISPR-associated proteolytic cleavage exposes a cryptic N-degron, inducing degradation of various fusion proteins. The degradation efficiency is enhanced via rational N-degron engineering. RAPID is further demonstrated in programming a sensing protein circuit for ratiometric RNA imaging using fluorescent protein exchange with quantitation and single-nucleotide discrimination ability. RAPID is then harnessed to compose regulatory protein circuits using protease complementation, enabling RNA-actuated control of diverse cell behaviors including protein secretion, surface display and pyroptosis induction. Our findings reveal an unrecognized mode of RNA-activated protein degradation and establish Cas7-11 as a versatile platform for programming RNA-actuated protein circuits for imaging and therapeutic applications.",
+        "authors": [
+          "Shao XJ",
+          "Zhou WJ",
+          "Yang YD",
+          "Wang F",
+          "Chu X",
+          "Jiang JH"
+        ],
+        "journal": "Angewandte Chemie (International ed. in English)",
+        "pub_date": "2026-12-26",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1002/anie.4153690",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 7.0,
+          "cas": 3.5
+        },
+        "total_score": 17.0,
+        "matched_keywords": [
+          "rna imaging"
+        ],
+        "zh_subtopics": [
+          "探针组核心相关"
+        ],
+        "zh_reason": "【CNS / JACS / Angew】契合探针组「探针组核心相关」方向，命中关键技术/靶点：rna imaging。",
+        "journal_tier": "S",
+        "journal_priority": 4,
+        "journal_tier_label": "CNS / JACS / Angew",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Angewandte Chemie (International ed. in English)》的论文《RNA-Actuated Protein Degradation by CRISPR‒Cas7-11 for Programming Sensing and Regulatory Protein Circuits》围绕探针组核心相关方向开展研究，核心聚焦：RNA-actuating circuits that can transform RNA transcripts into programmable cellular functions would enable cell-specific imaging and therapeutic intervention。",
+          "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 rna imaging 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-30 06:58:28"
+      },
+      {
         "id": "doi:10.1126/sciadv.aee7174",
         "pmid": "43138305",
         "doi": "10.1126/sciadv.aee7174",
@@ -6129,7 +6290,8 @@
         "journal": "Nucleic acids research",
         "pub_date": "2026-12-18",
         "pub_types": [
-          "journal article"
+          "journal article",
+          "research support, n.i.h., extramural"
         ],
         "oa_type": "",
         "source": "PubMed",
@@ -6279,6 +6441,63 @@
           "source": "ai"
         },
         "archived_at": "2026-12-17 09:55:31"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c04902",
+        "pmid": "43241440",
+        "doi": "10.1021/acs.analchem.6c04902",
+        "title": "RNA Imaging and Spatial Distribution Analysis by Expansion Microscopy Using an All-in-One Switchable FISH Platform",
+        "abstract": "Expansion microscopy (ExM) enables spatially resolved RNA imaging using conventional fluorescence microscopes by physically expanding biological specimens. Nevertheless, efficient RNA anchoring and background fluorescence remain important considerations for ExM-based RNA imaging. Here, we present a post-expansion fluorescent in situ hybridization strategy, termed TexFISH, for spatial imaging of RNA in cells and tissue. A multifunctional triple-helix DNA molecular switch is constructed by integrating acrylamide-mediated gel anchoring, sequence-programmable target recognition, and target-activated fluorescence switching within a unified molecular scaffold. This architecture enables modular adaptation to different RNA targets while maintaining target-dependent fluorescence activation, thereby reducing background from unbound probes. Furthermore, the accessible toehold regions of the molecular switch provide an interface for downstream signal amplification, while the modular probe design supports multiplexed RNA imaging. We applied TexFISH to fluorescence-encoded multiplexed imaging and revealed distinct subcellular distribution patterns of lncRNA and drug-induced mRNA aggregation. TexFISH provides a programmable and functionally integrated strategy for low-background spatial RNA imaging in expanded specimens, offering a complementary approach for single-cell and tissue RNA analysis.",
+        "authors": [
+          "Wan Y",
+          "Li Y",
+          "Xia W",
+          "Hu Z",
+          "Lin J",
+          "Li D",
+          "Hu W",
+          "Du S"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-25",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c04902",
+        "pdf_url": "",
+        "primary_group": "probe",
+        "cross_groups": [],
+        "scores": {
+          "cell": 4.5,
+          "protein": 0.0,
+          "probe": 37.0,
+          "cas": 0.0
+        },
+        "total_score": 42.0,
+        "matched_keywords": [
+          "rna imaging",
+          "fluorescence switching"
+        ],
+        "zh_subtopics": [
+          "荧光RNA结构改造",
+          "RNA成像/活细胞示踪",
+          "荧光RNA发现与应用"
+        ],
+        "zh_reason": "【RNA成像/探针专项】【ACS / 高分子 / 权威】契合探针组「荧光RNA结构改造 / RNA成像/活细胞示踪」方向，命中关键技术/靶点：rna imaging、fluorescence switching。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": true,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《RNA Imaging and Spatial Distribution Analysis by Expansion Microscopy Using an All-in-One Switchable FISH Platform》围绕荧光RNA结构改造方向开展研究，核心聚焦：Expansion microscopy (ExM) enables spatially resolved RNA imaging using conventional fluorescence microscopes by physically expanding biological specimens。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 rna imaging、fluorescence switching 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可直接为探针组提供荧光 RNA（FLAPs）与 RNA 折纸（RNA origami）晶体/电镜结构解析、生色团氢键工程、修饰核苷（m1Ψ / 2'-F）适配、分体/二聚化与血清稳定纳米器件的设计范式。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-30 06:58:28"
       },
       {
         "id": "doi:10.1021/acssensors.6c00869",
@@ -11854,7 +12073,8 @@
         "journal": "Nucleic acids research",
         "pub_date": "2026-12-23",
         "pub_types": [
-          "journal article"
+          "journal article",
+          "research support, non-u.s. gov't"
         ],
         "oa_type": "",
         "source": "PubMed",
@@ -13236,6 +13456,61 @@
           "source": "ai"
         },
         "archived_at": "2026-12-15 10:18:25"
+      },
+      {
+        "id": "doi:10.1021/acs.analchem.6c06213",
+        "pmid": "43252824",
+        "doi": "10.1021/acs.analchem.6c06213",
+        "title": "Bipolar Electrodes Coupled with Electrochemiluminescence and Electrofluorochromism as Electrochemical-to-Optical Transducers for Bioanalysis and Imaging",
+        "abstract": "",
+        "authors": [
+          "Li X",
+          "Cheng D",
+          "Huang S",
+          "Nie Z",
+          "Cai B"
+        ],
+        "journal": "Analytical chemistry",
+        "pub_date": "2026-12-29",
+        "pub_types": [
+          "journal article"
+        ],
+        "oa_type": "",
+        "source": "PubMed",
+        "is_preprint": false,
+        "url": "https://doi.org/10.1021/acs.analchem.6c06213",
+        "pdf_url": "",
+        "primary_group": "cas",
+        "cross_groups": [
+          "probe"
+        ],
+        "scores": {
+          "cell": 0.0,
+          "protein": 0.0,
+          "probe": 11.25,
+          "cas": 17.5
+        },
+        "total_score": 22.5,
+        "matched_keywords": [
+          "bioanalysis",
+          "electrochemical"
+        ],
+        "zh_subtopics": [
+          "生物传感/生物传感器",
+          "生物分析/生物检测"
+        ],
+        "zh_reason": "【ACS / 高分子 / 权威】契合Cas 组「生物传感/生物传感器 / 生物分析/生物检测」方向，命中关键技术/靶点：bioanalysis、electrochemical；同时交叉关联探针组。",
+        "journal_tier": "A",
+        "journal_priority": 3,
+        "journal_tier_label": "ACS / 高分子 / 权威",
+        "rna_probe_focus": false,
+        "zh_summary": {
+          "what": "发表于《Analytical chemistry》的论文《Bipolar Electrodes Coupled with Electrochemiluminescence and Electrofluorochromism as Electrochemical-to-Optical Transducers for Bioanalysis and Imaging》围绕生物传感/生物传感器方向开展研究（当前公开数据库暂未返回完整英文摘要）。",
+          "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 bioanalysis、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
+          "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+          "source": "rule"
+        },
+        "archived_at": "2026-12-30 06:58:28"
       },
       {
         "id": "doi:10.1021/acs.analchem.6c04327",
