@@ -2278,5 +2278,101 @@
     "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 bioanalysis、electrochemical 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
     "source": "rule"
+  },
+  "doi:10.1073/pnas.2613792124": {
+    "what": "发表于《Proceedings of the National Academy of Sciences of the United States of America》的论文《ApTag: Aptamer-driven ultraspecific tagging for deciphering membrane receptors in living cells》围绕适配体门控/DNA逻辑电路方向开展研究，核心聚焦：Ultraspecific labeling of native membrane receptors in living cells is essential for gain-of-dynamic-function studies, yet it remains technically challenging an。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 aptamer、receptor 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1073/pnas.2632413124": {
+    "what": "发表于《Proceedings of the National Academy of Sciences of the United States of America》的论文《Molecular basis of human UGCG-mediated glucosylceramide synthesis revealed by protein design and cryo-EM》围绕AI从头设计/配体结合方向开展研究，核心聚焦：UDP-glucose ceramide glucosyltransferase (UGCG), a Golgi-resident enzyme, catalyzes the first committed step of glycosphingolipid biosynthesis by generating glu。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 protein design、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.23.776266": {
+    "what": "发表于《bioRxiv》的论文《De Novo Ice-Binding Protein Design with Generative Deep Learning》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Design: ing de novo proteins that recognize inorganic solids represents a significant challenge for current deep learning-based protein design methods。",
+    "innovation": "该研究属于预印本成果，重点围绕 de novo protein、protein design、rfdiffusion、proteinmpnn、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.23.776405": {
+    "what": "发表于《bioRxiv》的论文《A curated atlas of protein binder candidates, assay labels and predicted interfaces》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Evaluating and training AI-driven protein binder design models requires standardized experimental benchmarks, yet public datasets frequently conflate disparate 。",
+    "innovation": "该研究属于预印本成果，重点围绕 de novo protein、protein design、binder 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.18.775033": {
+    "what": "发表于《bioRxiv》的论文《SIMUV: A Mass Spectrometry Workflow to Detect de novo Protein Proximity Networks in Heart Tissue》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Protein-protein interactions are the engines of molecular functions in cardiac tissue, such as contraction/relaxation, calcium homeostasis, and bioenergetics。",
+    "innovation": "该研究属于预印本成果，重点围绕 de novo protein 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.28.777004": {
+    "what": "发表于《bioRxiv》的论文《Steering protein sequence design models towards diverse programmable properties》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Inverse folding models have become central to protein design。",
+    "innovation": "该研究属于预印本成果，重点围绕 protein design、proteinmpnn、ligand binding 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.22.775900": {
+    "what": "发表于《bioRxiv》的论文《Design of controllable protein function with SwitchCraft》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Natural proteins exhibit diverse functions, continuously modulated by molecular interactions, yet computational protein design has largely focused on single-sta。",
+    "innovation": "该研究属于预印本成果，重点围绕 protein design、ligand binding 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "oa:W7255102532": {
+    "what": "发表于《arXiv》的论文《Parsimonious Bounded-Spectrum Diffusion for Graph Generation》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construc。",
+    "innovation": "该研究属于预印本成果，重点围绕 protein design、zero-shot 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.29.777125": {
+    "what": "发表于《bioRxiv》的论文《Selective protein persistence underlies short-term heritable memory of interferon-γ stimulation》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Stimulus-induced heritable memory is commonly attributed to chromatin modifications or transcriptional regulatory networks, while alternative mechanisms remain 。",
+    "innovation": "该研究属于预印本成果，重点围绕 de novo protein 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.22.776267": {
+    "what": "发表于《bioRxiv》的论文《Mechanistic basis for the dual hydrolysis of ester and urethane bonds by a newly identified cutinase in polyurethane depolymerization》围绕AI从头设计/配体结合方向开展研究，核心聚焦：Polyurethanes (PU) recycling is hindered by their structural heterogeneity。",
+    "innovation": "该研究属于预印本成果，重点围绕 proteinmpnn 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其计算蛋白设计管线（骨架生成、序列设计、亲和力与可溶性优化），加速蛋白组小分子或靶点结合蛋白从头设计。",
+    "source": "rule"
+  },
+  "doi:10.1039/d6sc08094d": {
+    "what": "发表于《Chemical science》的论文《A structure- and thermodynamics-guided workflow for converting riboswitches into ratiometric fluorescent sensors for imaging the intracellular folate pool》围绕荧光RNA结构改造方向开展研究，核心聚焦：Riboswitches are prime scaffolds for genetically encoded biosensors, yet converting ligand-induced RNA folding into fluorogenic output remains a profound engine。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 fluorogen、riboswitch、fluorogenic 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接为探针组提供荧光 RNA（FLAPs）与 RNA 折纸（RNA origami）晶体/电镜结构解析、生色团氢键工程、修饰核苷（m1Ψ / 2'-F）适配、分体/二聚化与血清稳定纳米器件的设计范式。",
+    "source": "rule"
+  },
+  "doi:10.1073/pnas.2628897124": {
+    "what": "发表于《Proceedings of the National Academy of Sciences of the United States of America》的论文《Ribonucleotide-regulated Cas12a activation enables programmable DNAzyme-CRISPR sensing of extracellular vesicle microRNAs》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：CRISPR/Cas12a activation is central to collateral-cleavage-based molecular sensing, yet how the chemical composition of nucleic acid activators influences this 。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 trans-cleavage、cas12a、amplification-free、cas12、microrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+    "source": "rule"
+  },
+  "doi:10.1021/acsnano.6c16609": {
+    "what": "发表于《ACS nano》的论文《CRISPR/Cas10-Integrated Graphene Field-Effect Transistor Microfluidic Platform for Amplification-Free Point-of-Care miRNA Detection in Breast Cancer》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：MicroRNAs (miRNAs) are promising liquid-biopsy biomarkers, but conventional quantification commonly requires multistep RNA extraction and target amplification, 。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 trans-cleavage、amplification-free、point-of-care、microfluidic、microrna 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c06017": {
+    "what": "发表于《Analytical chemistry》的论文《Creating Two Novel Salt-Tolerant Biosensors for Monitoring of Arsenic- and Cadmium-Polluted Hypersaline Environments》围绕生物传感/生物传感器方向开展研究，核心聚焦：The utilization of biosensors for monitoring of heavy metals in high-salinity environments is still a challenge because high concentrations of salts inhibit cel。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensor、biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c05862": {
+    "what": "发表于《Analytical chemistry》的论文《Tandem Repeat-Mediated DNA Multimerization on Gold Nanoparticles for Ultrasensitive Digital Immunoassay》围绕生物传感/生物传感器方向开展研究，核心聚焦：Ultrasensitive detection of disease-related low-abundance proteins is critical for early diagnosis。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 single-molecule、point-of-care 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.28.777132": {
+    "what": "发表于《bioRxiv》的论文《Evaluating machine-learning-guided directed evolution under practical screening budgets》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Machine-learning-guided directed evolution improves proteins across screening rounds, yet functional assays often test only tens of variants per round。",
+    "innovation": "该研究属于预印本成果，重点围绕 directed evolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }
