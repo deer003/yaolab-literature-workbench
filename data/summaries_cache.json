@@ -2434,5 +2434,23 @@
     "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 biosensing 等关键技术或靶点进行设计、机理探索或性能验证。",
     "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
     "source": "rule"
+  },
+  "doi:10.1126/sciadv.aek7884": {
+    "what": "发表于《Science advances》的论文《Physics-prior fusion learning empowers super-resolution tactile sensing with a spider-inspired array-free architecture》围绕近红外/超分辨与分子探针方向开展研究，核心聚焦：High-resolution tactile perception is essential for human-robot interaction, yet conventional dense taxel arrays often suffer from signal cross-talk, and comple。",
+    "innovation": "该研究属于CNS / JACS / Angew成果，重点围绕 super-resolution 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可借鉴其近红外生色团结构修饰、AIE/分子转子荧光开关机制或超分辨成像策略，赋能探针组新型有机探针分子研发。",
+    "source": "rule"
+  },
+  "doi:10.1021/acs.analchem.6c07615": {
+    "what": "发表于《Analytical chemistry》的论文《Aptamer-Regulated Complementary DNA Strand Release Drives CHA-CRISPR/Cas12a Cascade Amplification for ECL/FL Dual-Mode Detection of Respiratory Syncytial Virus with Ir(III)-Integrated Magnetic Luminescent Microspheres》围绕Cas功能改造/检测工程方向开展研究，核心聚焦：Efficient conversion of intact-virus recognition into an amplifiable nucleic acid signal remains a major challenge in direct virus biosensing。",
+    "innovation": "该研究属于ACS / 高分子 / 权威成果，重点围绕 cas12a、cas12、biosensing、crrna、crispr 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可直接参考其对 Cas12a/Cas13a 反式或顺式切割活性、crRNA/分体式 crRNA 架构、PAM 限制解除及非 FRET 报告体系的理性工程改造，赋能 Cas 组核心检测性能升级。",
+    "source": "rule"
+  },
+  "doi:10.64898/2026.12.17.774302": {
+    "what": "发表于《bioRxiv》的论文《Accelerating Enzyme Engineering with EnzymeOS: A Unified AI-Native Platform》围绕蛋白质设计/定向进化方向开展研究，核心聚焦：Computational protein engineering and metagenomic mining are changing how biocatalysts are found, but the work surrounding the generative step remains fragmente。",
+    "innovation": "该研究属于预印本成果，重点围绕 directed evolution、enzyme engineering 等关键技术或靶点进行设计、机理探索或性能验证。",
+    "help": "可结合摘要及原文实验细节，作为本组课题方案优化与组会子刊分析对比的参考素材。。",
+    "source": "rule"
   }
 }
